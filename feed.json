@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-11-28/#2026-11-28-gpt-6-2-models-solve-an-open-parabolic-carleson-operator-problem",
+   "url": "https://leanweekly.news/2026-11-28/#2026-11-28-gpt-6-2-models-solve-an-open-parabolic-carleson-operator-problem",
+   "title": "GPT-6.2 models solve an open parabolic Carleson operator problem in Lean",
+   "content_html": "<p>Joris Roos published <a class=\"inl\" href=\"https://github.com/roos-j/lean-parabolic-carleson\" rel=\"noopener\">a Lean 4 formalization</a> of boundedness of the parabolic Carleson operator on Lebesgue spaces, a problem the project says was open until now. GPT-6.2 Astra Ultra generated the proof and GPT-6.2 Sol Light the Lean code, which the <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000063&amp;version=1\" rel=\"noopener\">Palomar registry</a> checked with the <a class=\"inl\" href=\"https://github.com/ammkrn/nanoda_lib\" rel=\"noopener\">nanoda</a> and <a class=\"inl\" href=\"https://github.com/leanprover/con-ron\" rel=\"noopener\">con-ron</a> kernels.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000063&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/roos-j/lean-parabolic-carleson\">roos-j/lean-parabolic-carleson</a>, <a href=\"https://data.palomar-registry.org/entries/PALOMAR-2026-11-28-000063-v1.json\">data.palomar-registry.org</a></p>",
+   "date_published": "2026-11-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "ai",
+    "analysis",
+    "palomar"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-11-27/#2026-11-27-robert-d-barish-refutes-d-rer-s-conjecture-with-a-computer-assis",
    "url": "https://leanweekly.news/2026-11-27/#2026-11-27-robert-d-barish-refutes-d-rer-s-conjecture-with-a-computer-assis",
    "title": "Robert D. Barish refutes Dürer's conjecture with a computer-assisted Lean 4 proof",
@@ -640,19 +653,6 @@
     "coding agents",
     "analysis",
     "carleson"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-11-17/#2026-11-17-lean-harness-forshor-verifies-shor-s-algorithm-including-its-asy",
-   "url": "https://leanweekly.news/2026-11-17/#2026-11-17-lean-harness-forshor-verifies-shor-s-algorithm-including-its-asy",
-   "title": "Lean harness ForShor verifies Shor's algorithm, including its asymptotic gate cost",
-   "content_html": "<p>Anirudh Suresh, Joshua M. Courtney, Runzhou Tao, and Yudong Cao prove correctness and gate-count theorems once for all valid policies (Toom-Cook multiplication designs, possibly from AI agents) and publish an open challenge at <a class=\"inl\" href=\"https://github.com/VerifiedQC/ForShor\" rel=\"noopener\">forshor.ai</a>. At 2048 bits, a varying-arity policy gives about 1.685 trillion T-gates, against 1.820 trillion for the best single arity.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.20342\">arXiv:2611.20342</a>, <a href=\"https://github.com/VerifiedQC/ForShor\">VerifiedQC/ForShor</a>, <a href=\"https://paperswithlean.com/paper/2611.20342.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-11-16T12:00:00Z",
-   "tags": [
-    "Verification",
-    "quantum",
-    "shor",
-    "open challenge"
    ]
   }
  ]

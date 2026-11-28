@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [GPT-6.2 models solve an open parabolic Carleson operator problem in Lean](https://leanweekly.news/2026-11-28/#2026-11-28-gpt-6-2-models-solve-an-open-parabolic-carleson-operator-problem): AI and formalization, 2026-11-28
 - [Robert D. Barish refutes Dürer's conjecture with a computer-assisted Lean 4 proof](https://leanweekly.news/2026-11-27/#2026-11-27-robert-d-barish-refutes-d-rer-s-conjecture-with-a-computer-assis): AI and formalization, 2026-11-27
 - [Yaoling Yang formalizes the existence part of Zauner's conjecture in Lean](https://leanweekly.news/2026-11-26/#2026-11-26-yaoling-yang-formalizes-the-existence-part-of-zauner-s-conjectur): AI and formalization, 2026-11-26
 - [Anthropic researchers and Claude shorten a Lean proof of the Riemann Hypothesis](https://leanweekly.news/2026-11-25/#2026-11-25-anthropic-researchers-and-claude-shorten-a-lean-proof-of-the-rie): AI and formalization, 2026-11-25
@@ -103,7 +104,6 @@
 - [The-Anh Vu-Le registers Lean proofs of Brouwer's, Kakutani's and Schauder's fixed-point theorems](https://leanweekly.news/2026-11-10/#2026-11-10-the-anh-vu-le-registers-lean-proofs-of-brouwer-s-kakutani-s-and): AI and formalization, 2026-11-10
 - [Veil 2.0 released for verifying distributed protocols in Lean 4](https://leanweekly.news/2026-11-10/#2026-11-10-veil-2-0-released-for-verifying-distributed-protocols-in-lean-4): Verification, 2026-11-06
 - [AI-written Lean model of CPython 3.15.2 finds hundreds of bugs](https://leanweekly.news/2026-11-10/#2026-11-10-ai-written-lean-model-of-cpython-3-15-2-finds-hundreds-of-bugs): Verification, 2026-11-10
-- [Yalu Cai, Tung-Che Chang, and Santosh Nagarakatte verify an eBPF proof checker](https://leanweekly.news/2026-11-10/#2026-11-10-yalu-cai-tung-che-chang-and-santosh-nagarakatte-verify-an-ebpf-p): Verification, 2026-11-08
 
 ## Weeks (Friday to Thursday)
 
@@ -147,6 +147,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Nov 28, 2026](https://leanweekly.news/2026-11-28/items.md)
 - [Published Nov 27, 2026](https://leanweekly.news/2026-11-27/items.md)
 - [Published Nov 26, 2026](https://leanweekly.news/2026-11-26/items.md)
 - [Published Nov 25, 2026](https://leanweekly.news/2026-11-25/items.md)
