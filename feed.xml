@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>AxiomMath conditionally proves extended Riemann hypothesis for totally real fields in Lean</title>
+<link>https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/AxiomMath/erh-totally-real" rel="noopener"&gt;The proof&lt;/a&gt; shows that the Dedekind zeta function of every totally real number field, and more generally the L-function of every norm-composed Dirichlet character over a totally real or CM field, has no zeros with real part greater than 1/2. Three published theorems, on the averaged Colmez and Brumer-Stark conjectures, enter as axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/AxiomMath/erh-totally-real"&gt;AxiomMath/erh-totally-real&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Elliot Glazer and GPT-6.2 Astra complete Lean proof of ternary Goldbach</title>
 <link>https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g</link>
@@ -398,14 +406,6 @@
 <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;&amp;quot;Happy to be part of &lt;a class="inl" href="https://www.youtube.com/watch?v=zqzk43bSdDI" rel="noopener"&gt;3Blue1Brown's video on the Riemann Hypothesis&lt;/a&gt;,&amp;quot; Leo de Moura wrote in &lt;a class="inl" href="https://x.com/Leonard41111588/status/2124342108245139531" rel="noopener"&gt;a post on X&lt;/a&gt; that links to the video on YouTube.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.youtube.com/watch?v=zqzk43bSdDI"&gt;youtube.com&lt;/a&gt;, &lt;a href="https://x.com/Leonard41111588/status/2124342108245139531"&gt;@Leonard41111588 on X&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Joachim Breitner removes large elimination for recursive Prop inductives from Lean's kernel</title>
-<link>https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in</guid>
-<pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/leanprover/lean4/pull/13851" rel="noopener"&gt;merged pull request&lt;/a&gt;, part of the Lean Kernel Renovation, restricts recursors such as Acc.rec to motives in Prop, while Eq and And keep large elimination. The goal is a kernel that never has to look at a proof term, which would let tools like external checkers drop proof subterms after typechecking.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/lean4/pull/13851"&gt;lean4#13851&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

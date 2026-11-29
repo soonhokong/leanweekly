@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t",
+   "url": "https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t",
+   "title": "AxiomMath conditionally proves extended Riemann hypothesis for totally real fields in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/AxiomMath/erh-totally-real\" rel=\"noopener\">The proof</a> shows that the Dedekind zeta function of every totally real number field, and more generally the L-function of every norm-composed Dirichlet character over a totally real or CM field, has no zeros with real part greater than 1/2. Three published theorems, on the averaged Colmez and Brumer-Stark conjectures, enter as axioms.</p><p>Sources: <a href=\"https://github.com/AxiomMath/erh-totally-real\">AxiomMath/erh-totally-real</a></p>",
+   "date_published": "2026-11-29T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "riemann hypothesis",
+    "number theory",
+    "axiommath"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g",
    "url": "https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g",
    "title": "Elliot Glazer and GPT-6.2 Astra complete Lean proof of ternary Goldbach",
@@ -640,19 +653,6 @@
     "3blue1brown",
     "riemann hypothesis",
     "video"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in",
-   "url": "https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in",
-   "title": "Joachim Breitner removes large elimination for recursive Prop inductives from Lean's kernel",
-   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/leanprover/lean4/pull/13851\" rel=\"noopener\">merged pull request</a>, part of the Lean Kernel Renovation, restricts recursors such as Acc.rec to motives in Prop, while Eq and And keep large elimination. The goal is a kernel that never has to look at a proof term, which would let tools like external checkers drop proof subterms after typechecking.</p><p>Sources: <a href=\"https://github.com/leanprover/lean4/pull/13851\">lean4#13851</a></p>",
-   "date_published": "2026-11-21T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "kernel",
-    "kernel renovation",
-    "large elimination"
    ]
   }
  ]

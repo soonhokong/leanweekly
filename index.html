@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <h1 class="sr-only">Lean Weekly: the latest news</h1>
 <div class="stream">
+<article class="card c-ai" id="2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="./section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-29">Nov 29</time><button class="copy" type="button" hidden data-link="./2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">AxiomMath conditionally proves extended Riemann hypothesis for totally real fields in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/AxiomMath/erh-totally-real" rel="noopener">The proof</a> shows that the Dedekind zeta function of every totally real number field, and more generally the L-function of every norm-composed Dirichlet character over a totally real or CM field, has no zeros with real part greater than 1/2. Three published theorems, on the averaged Colmez and Brumer-Stark conjectures, enter as axioms.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/AxiomMath/erh-totally-real" rel="noopener">AxiomMath/erh-totally-real</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -242,16 +251,6 @@
     <p class="card-text"><a class="inl" href="https://s.conao3.com/blog/2026/e4f733" rel="noopener">Naoya Yamashita</a> modeled integer and bit arithmetic in Lean, where bv_decide searched for counterexamples, and tested the persistent data structures against java.util collections. The bugs, none found in Clojure's JIRA or on ask.clojure.org, include a reduce on vector-of (a primitive-array vector) that never finishes and a removal from hash-map's HAMT that hides another key.</p>
     <figure class="media"><img src="./assets/img/f914def7d9eedf29-480.webp" srcset="./assets/img/f914def7d9eedf29-480.webp 480w, ./assets/img/f914def7d9eedf29-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="I checked Clojure&#x27;s core with Lean and differential testing and found unreported bugs in HAMT and vector-of" loading="lazy" decoding="async"><figcaption class="credit">Image: s.conao3.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://s.conao3.com/blog/2026/e4f733" rel="noopener">s.conao3.com</a><span class="dot" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=50629523" rel="noopener">news.ycombinator.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-28-luca-dall-olio-s-clang-plugin-certifies-cost-bounds-with-a-lean">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="./section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-23">Nov 23</time><button class="copy" type="button" hidden data-link="./2026-11-28/#2026-11-28-luca-dall-olio-s-clang-plugin-certifies-cost-bounds-with-a-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Luca Dall'Olio's Clang plugin certifies cost bounds with a Lean-verified checker</h2>
-    <p class="card-text">For real-time C and C++ functions in a linear fragment, <a class="inl" href="https://arxiv.org/abs/2611.31449" rel="noopener">the plugin</a> emits certificates that the checker, compiled from a Lean 4 definition proved sound in <a class="inl" href="https://arxiv.org/abs/2611.31430" rel="noopener">a companion paper</a>, validates with integer arithmetic only. On 29 TACLeBench benchmark kernels, it bounds 142 of 220 loops, and 161 of 165 bounded functions receive accepted certificates.</p>
-    <figure class="media media-paper"><img src="./assets/img/51ab8ac2d15706fc-480.webp" srcset="./assets/img/51ab8ac2d15706fc-480.webp 480w, ./assets/img/51ab8ac2d15706fc-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.31449" rel="noopener">arXiv:2611.31449</a><span class="dot" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2611.31430" rel="noopener">arXiv:2611.31430</a></p>
   </div>
 </article>
 </div>
