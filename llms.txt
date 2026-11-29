@@ -4,7 +4,6 @@
 
 ## Latest items
 
-- [Google DeepMind agents find cheaper quantum algorithms and prove them in Lean](https://leanweekly.news/2026-11-28/#2026-11-28-google-deepmind-agents-find-cheaper-quantum-algorithms-and-prove): AI and formalization, 2026-11-24
 - [Elliot Glazer and GPT-6.2 Astra complete Lean proof of ternary Goldbach](https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g): AI and formalization, 2026-11-28
 - [Mahdi JafariRaviz formalizes the deterministic almost-linear-time minimum-cost flow algorithm in Lean](https://leanweekly.news/2026-11-28/#2026-11-28-mahdi-jafariraviz-formalizes-the-deterministic-almost-linear-tim): AI and formalization, 2026-11-26
 - [AI models produce and formalize a counterexample to Chowla's 1965 cosine conjecture](https://leanweekly.news/2026-11-28/#2026-11-28-ai-models-produce-and-formalize-a-counterexample-to-chowla-s-196): AI and formalization, 2026-11-26
@@ -104,6 +103,7 @@
 - [TrustBound proves in Lean how to account for payments outliving AI agents](https://leanweekly.news/2026-11-17/#2026-11-17-trustbound-proves-in-lean-how-to-account-for-payments-outliving): Verification, 2026-11-14
 - [Lean v4.36.0 released with type class resolution caching across commands](https://leanweekly.news/2026-11-16/#2026-11-16-lean-v4-36-0-released-with-type-class-resolution-caching-across): Lean core, 2026-10-14
 - [Harmonic's Aristotle now formally verifies Rust, joining C and Verilog](https://leanweekly.news/2026-11-16/#2026-11-16-harmonic-s-aristotle-now-formally-verifies-rust-joining-c-and-ve): Verification, 2026-11-16
+- [Nockchain releases a Nock zkVM with an end-to-end Lean soundness proof](https://leanweekly.news/2026-11-16/#2026-11-16-nockchain-releases-a-nock-zkvm-with-an-end-to-end-lean-soundness): Verification, 2026-11-16
 
 ## Weeks (Friday to Thursday)
 

@@ -6,19 +6,6 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
-   "id": "https://leanweekly.news/2026-11-28/#2026-11-28-google-deepmind-agents-find-cheaper-quantum-algorithms-and-prove",
-   "url": "https://leanweekly.news/2026-11-28/#2026-11-28-google-deepmind-agents-find-cheaper-quantum-algorithms-and-prove",
-   "title": "Google DeepMind agents find cheaper quantum algorithms and prove them in Lean",
-   "content_html": "<p>Google DeepMind said Gemini 4 agent teams found <a class=\"inl\" href=\"https://www.urdupoint.com/technology/en/detail/artificial-intelligence/google-deepmind-agents-find-faster-quantum-algorithms-and-prove-them-7853.html\" rel=\"noopener\">faster, cheaper quantum algorithms</a> for fusion energy, chemistry and drug design, with each result formally verified in Lean. The teams cut the computing cost of a fusion calculation by 11.8 times, and DeepMind open-sourced a Lean library for quantum algorithms and the verified solutions on GitHub.</p><p>Sources: <a href=\"https://www.urdupoint.com/technology/en/detail/artificial-intelligence/google-deepmind-agents-find-faster-quantum-algorithms-and-prove-them-7853.html\">urdupoint.com</a></p>",
-   "date_published": "2026-11-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "quantum computing",
-    "deepmind",
-    "ai agents"
-   ]
-  },
-  {
    "id": "https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g",
    "url": "https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g",
    "title": "Elliot Glazer and GPT-6.2 Astra complete Lean proof of ternary Goldbach",
@@ -653,6 +640,19 @@
     "3blue1brown",
     "riemann hypothesis",
     "video"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in",
+   "url": "https://leanweekly.news/2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in",
+   "title": "Joachim Breitner removes large elimination for recursive Prop inductives from Lean's kernel",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/leanprover/lean4/pull/13851\" rel=\"noopener\">merged pull request</a>, part of the Lean Kernel Renovation, restricts recursors such as Acc.rec to motives in Prop, while Eq and And keep large elimination. The goal is a kernel that never has to look at a proof term, which would let tools like external checkers drop proof subterms after typechecking.</p><p>Sources: <a href=\"https://github.com/leanprover/lean4/pull/13851\">lean4#13851</a></p>",
+   "date_published": "2026-11-21T12:00:00Z",
+   "tags": [
+    "Lean core",
+    "kernel",
+    "kernel renovation",
+    "large elimination"
    ]
   }
  ]
