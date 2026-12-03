@@ -30,8 +30,26 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 140 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 142 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-03">Dec 3</time><button class="copy" type="button" hidden data-link="../../2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Tripp Lyons publishes Recube, a GameCube recompiler written and proved in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/tripplyons/recube" rel="noopener">Recube</a> translates a game's PowerPC code into AArch64 assembly ahead of time, and Lean checks a proof that, in trusted machine models, the emitted code behaves as the guest code does. The Legend of Zelda: The Wind Waker and Super Smash Bros. Melee, the two games tested so far, run natively on macOS.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/tripplyons/recube" rel="noopener">tripplyons/recube</a></p>
+  </div>
+</article>
+<article class="card c-verification" id="2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-03">Dec 3</time><button class="copy" type="button" hidden data-link="../../2026-12-03/#2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">François Garillot and Brandon Kase formalize recursive FRI protocol soundness in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/bkase/splat" rel="noopener">SPLAT</a>, registered in <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000050&amp;version=1" rel="noopener">the Palomar registry</a>, formalizes the generalized subspace checks and recursive FRI soundness proof from Alex Evans and Guillermo Angeris's paper &quot;Succinct Proofs and Linear Algebra&quot;, covering arbitrary linear challenge codes and basis-aligned subspaces. It includes adaptive prover strategies and a concrete recursive Reed-Solomon instantiation, with five results selected for comparison.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000050&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/bkase/splat" rel="noopener">bkase/splat</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -244,25 +262,6 @@
     <p class="card-text"><a class="inl" href="https://s.conao3.com/blog/2026/e4f733" rel="noopener">Naoya Yamashita</a> modeled integer and bit arithmetic in Lean, where bv_decide searched for counterexamples, and tested the persistent data structures against java.util collections. The bugs, none found in Clojure's JIRA or on ask.clojure.org, include a reduce on vector-of (a primitive-array vector) that never finishes and a removal from hash-map's HAMT that hides another key.</p>
     <figure class="media"><img src="../../assets/img/f914def7d9eedf29-480.webp" srcset="../../assets/img/f914def7d9eedf29-480.webp 480w, ../../assets/img/f914def7d9eedf29-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="I checked Clojure&#x27;s core with Lean and differential testing and found unreported bugs in HAMT and vector-of" loading="lazy" decoding="async"><figcaption class="credit">Image: s.conao3.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://s.conao3.com/blog/2026/e4f733" rel="noopener">s.conao3.com</a><span class="dot" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=50629523" rel="noopener">news.ycombinator.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-28-luca-dall-olio-s-clang-plugin-certifies-cost-bounds-with-a-lean">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-23">Nov 23</time><button class="copy" type="button" hidden data-link="../../2026-11-28/#2026-11-28-luca-dall-olio-s-clang-plugin-certifies-cost-bounds-with-a-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Luca Dall'Olio's Clang plugin certifies cost bounds with a Lean-verified checker</h2>
-    <p class="card-text">For real-time C and C++ functions in a linear fragment, <a class="inl" href="https://arxiv.org/abs/2611.31449" rel="noopener">the plugin</a> emits certificates that the checker, compiled from a Lean 4 definition proved sound in <a class="inl" href="https://arxiv.org/abs/2611.31430" rel="noopener">a companion paper</a>, validates with integer arithmetic only. On 29 TACLeBench benchmark kernels, it bounds 142 of 220 loops, and 161 of 165 bounded functions receive accepted certificates.</p>
-    <figure class="media media-paper"><img src="../../assets/img/51ab8ac2d15706fc-480.webp" srcset="../../assets/img/51ab8ac2d15706fc-480.webp 480w, ../../assets/img/51ab8ac2d15706fc-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.31449" rel="noopener">arXiv:2611.31449</a><span class="dot" aria-hidden="true">·</span><a href="https://arxiv.org/abs/2611.31430" rel="noopener">arXiv:2611.31430</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-28-anatoly-yakovenko-publishes-lean-svm-a-lean-4-to-solana-compiler">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-28">Nov 28</time><button class="copy" type="button" hidden data-link="../../2026-11-28/#2026-11-28-anatoly-yakovenko-publishes-lean-svm-a-lean-4-to-solana-compiler" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Anatoly Yakovenko publishes lean-svm, a Lean 4 to Solana compiler</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/aeyakovenko/lean-svm" rel="noopener">lean-svm</a> lets developers write on-chain programs in Lean 4, prove invariants such as lamport conservation with no sorry or custom axioms, and compile the same definitions to Solana sBPF bytecode without LLVM. Its README reports smaller binaries and fewer Compute Units than hand-rolled, zero-dependency Rust compiled with LLVM 22 at -O3.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/aeyakovenko/lean-svm" rel="noopener">aeyakovenko/lean-svm</a></p>
   </div>
 </article>
 </div>

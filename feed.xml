@@ -6,7 +6,71 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>AI models prove in Lean that the turnpike problem is in P</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-ai-models-prove-in-lean-that-the-turnpike-problem-is-in-p</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-ai-models-prove-in-lean-that-the-turnpike-problem-is-in-p</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The turnpike problem asks for the positions of points on a line given the multiset of their pairwise distances; earlier exact algorithms take exponential time in the worst case. Prompted by Rares-Darius Buhai, GPT-6.2 Astra found &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000064&amp;amp;version=1" rel="noopener"&gt;the result&lt;/a&gt; and Claude Opus 5.5 &lt;a class="inl" href="https://github.com/raresbuhai/ai-papers-lean-turnpike" rel="noopener"&gt;formalized it&lt;/a&gt;, including the ellipsoid method and LLL reduction.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000064&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/raresbuhai/ai-papers-lean-turnpike"&gt;raresbuhai/ai-papers-lean-turnpike&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>David Roe formalizes a presentation of the absolute Galois group of Q_2</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-david-roe-formalizes-a-presentation-of-the-absolute-galois-group</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-david-roe-formalizes-a-presentation-of-the-absolute-galois-group</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/roed-math/gq2-lean" rel="noopener"&gt;The AI-assisted Lean 4 proof&lt;/a&gt; shows that the absolute Galois group of Q_2 (the field of 2-adic numbers) is isomorphic to a profinite group with four generators, a tame relation and one wild relation. It builds on &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and on local class field theory from &lt;a class="inl" href="https://taucetiproject.github.io/TauCeti/" rel="noopener"&gt;Tau Ceti&lt;/a&gt;, using only Lean's three standard axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000063&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/roed-math/gq2-lean"&gt;roed-math/gq2-lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Tripp Lyons publishes Recube, a GameCube recompiler written and proved in Lean</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/tripplyons/recube" rel="noopener"&gt;Recube&lt;/a&gt; translates a game's PowerPC code into AArch64 assembly ahead of time, and Lean checks a proof that, in trusted machine models, the emitted code behaves as the guest code does. The Legend of Zelda: The Wind Waker and Super Smash Bros. Melee, the two games tested so far, run natively on macOS.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/tripplyons/recube"&gt;tripplyons/recube&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>François Garillot and Brandon Kase formalize recursive FRI protocol soundness in Lean</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/bkase/splat" rel="noopener"&gt;SPLAT&lt;/a&gt;, registered in &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000050&amp;amp;version=1" rel="noopener"&gt;the Palomar registry&lt;/a&gt;, formalizes the generalized subspace checks and recursive FRI soundness proof from Alex Evans and Guillermo Angeris's paper &amp;quot;Succinct Proofs and Linear Algebra&amp;quot;, covering arbitrary linear challenge codes and basis-aligned subspaces. It includes adaptive prover strategies and a concrete recursive Reed-Solomon instantiation, with five results selected for comparison.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000050&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/bkase/splat"&gt;bkase/splat&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Paul-Olivier Dehaye and Marcel Fröhlich explore condensing parts of Lean's GRH proof</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-paul-olivier-dehaye-and-marcel-fr-hlich-explore-condensing-parts</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-paul-olivier-dehaye-and-marcel-fr-hlich-explore-condensing-parts</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>Papers and events</category>
+<description>&lt;p&gt;Aided by Lean, the authors study how parts of the proof of the generalized Riemann hypothesis (GRH) for Dirichlet L-functions, formalized in leanprover-community/riemann-hypothesis, can be condensed using a recursion on partitions by Durfee rank and by arms and legs, rather than by rows and columns. &lt;a class="inl" href="https://arxiv.org/abs/2612.04205" rel="noopener"&gt;The partial, preliminary results&lt;/a&gt; are partly formalized in DataDotFoundation/Hook-RH.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.04205"&gt;arXiv:2612.04205&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Nature publishes a guide to Lean, the software verifying AI-written proofs</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-nature-publishes-a-guide-to-lean-the-software-verifying-ai-writt</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-nature-publishes-a-guide-to-lean-the-software-verifying-ai-writt</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>Papers and events</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://www.nature.com/articles/d41586-026-03876-5" rel="noopener"&gt;The guide&lt;/a&gt; describes how Lean, once obscure, has entered the public sphere as a trusted verifier of mathematical proofs, with many mathematicians depending on it to check AI-written proofs of centuries-old problems. Kevin Buzzard cautions that Lean is still vulnerable to bugs, so Lean code needs several extra verification steps.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nature.com/articles/d41586-026-03876-5"&gt;nature.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Will Crichton compares proof-oriented programming in Verus and Lean</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-will-crichton-compares-proof-oriented-programming-in-verus-and-l</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-will-crichton-compares-proof-oriented-programming-in-verus-and-l</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>Papers and events</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://willcrichton.net/notes/verus-lean-bitset/" rel="noopener"&gt;The post&lt;/a&gt; calls Verus and Lean the two proof-oriented programming languages (in which a specification can be proven directly about its implementation) that seem poised to catch on. Its case study implements a verified bitset, a data structure for sets of numbers over a small fixed domain, in Rust with Verus and in Lean.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://willcrichton.net/notes/verus-lean-bitset/"&gt;willcrichton.net&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ahmed Bou-Rabee and William Cooperman answer a question of Bressan on mixing</title>
+<link>https://leanweekly.news/2026-12-03/#2026-12-03-ahmed-bou-rabee-and-william-cooperman-answer-a-question-of-bress</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-03/#2026-12-03-ahmed-bou-rabee-and-william-cooperman-answer-a-question-of-bress</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>Papers and events</category>
+<description>&lt;p&gt;The arXiv paper &amp;quot;&lt;a class="inl" href="https://arxiv.org/abs/2612.03858" rel="noopener"&gt;Superexponential mixing with shears and rotations&lt;/a&gt;&amp;quot; constructs an incompressible flow on the torus that mixes superexponentially fast in the L1 norm of the velocity gradient. Bressan had conjectured an exponential bound.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.03858"&gt;arXiv:2612.03858&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Axiom publishes Lean proofs of eleven LeanEval problems, including the Weil conjectures</title>
 <link>https://leanweekly.news/2026-12-02/#2026-12-02-axiom-publishes-lean-proofs-of-eleven-leaneval-problems-includin</link>
@@ -342,70 +406,6 @@
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The final theorem states that a Turing machine computes the winner of a parity game in polynomial time, as defined in &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;. &lt;a class="inl" href="https://github.com/nathanael-fijalkow/ParityGamesInPtime" rel="noopener"&gt;The project&lt;/a&gt; adds 2,150 lines on top of OpenAI's Lean development of strongly polynomial linear programming, skipping the paper's main Theorem 11 (the games theorem) for a shorter route.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/nathanael-fijalkow/ParityGamesInPtime"&gt;nathanael-fijalkow/ParityGamesInPtime&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AxiomMath conditionally proves extended Riemann hypothesis for totally real fields in Lean</title>
-<link>https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-29/#2026-11-29-axiommath-conditionally-proves-extended-riemann-hypothesis-for-t</guid>
-<pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/AxiomMath/erh-totally-real" rel="noopener"&gt;The proof&lt;/a&gt; shows that the Dedekind zeta function of every totally real number field, and more generally the L-function of every norm-composed Dirichlet character over a totally real or CM field, has no zeros with real part greater than 1/2. Three published theorems, on the averaged Colmez and Brumer-Stark conjectures, enter as axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/AxiomMath/erh-totally-real"&gt;AxiomMath/erh-totally-real&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Elliot Glazer and GPT-6.2 Astra complete Lean proof of ternary Goldbach</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-elliot-glazer-and-gpt-6-2-astra-complete-lean-proof-of-ternary-g</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Stock Lean 4.33.1 accepted the theorem that every odd integer greater than five is a sum of three primes, with no remaining hypotheses and only standard axioms. &lt;a class="inl" href="https://github.com/elliotglazer/ternary-goldbach" rel="noopener"&gt;The project&lt;/a&gt; builds on Charlie Reams's formalization of Harald Helfgott's argument, imports Levent Alpöge's proofs of the Riemann hypothesis and GRH, and verifies binary Goldbach through 564,386,325,504.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/elliotglazer/ternary-goldbach"&gt;elliotglazer/ternary-goldbach&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Mahdi JafariRaviz formalizes the deterministic almost-linear-time minimum-cost flow algorithm in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-mahdi-jafariraviz-formalizes-the-deterministic-almost-linear-tim</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-mahdi-jafariraviz-formalizes-the-deterministic-almost-linear-tim</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000009&amp;amp;version=1" rel="noopener"&gt;The Lean proof of Theorem 1.1&lt;/a&gt; of Jan van den Brand et al. shows that one program for a word RAM machine model halts with a correct answer within the time bound on every well-formed instance. &lt;a class="inl" href="https://github.com/mahdi-jfri/MinCostFlowAlmostLinear" rel="noopener"&gt;The library&lt;/a&gt;, about 1.7 million lines of Lean, proves each cited result or the step that uses it.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000009&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/mahdi-jfri/MinCostFlowAlmostLinear"&gt;mahdi-jfri/MinCostFlowAlmostLinear&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI models produce and formalize a counterexample to Chowla's 1965 cosine conjecture</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-ai-models-produce-and-formalize-a-counterexample-to-chowla-s-196</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-ai-models-produce-and-formalize-a-counterexample-to-chowla-s-196</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The AI model Astra 6.2, prompted by Shengtong Zhang, produced &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000032&amp;amp;version=1" rel="noopener"&gt;the counterexample&lt;/a&gt; and its proof; Claude Opus 5.5 agents in Cursor wrote &lt;a class="inl" href="https://github.com/shengtongz/chowla-cosine-counterexample" rel="noopener"&gt;a complete Lean formalization&lt;/a&gt;, which no human has reviewed. Its main theorem negates the statement of Erdős Problem #510 copied verbatim from Google DeepMind's formal-conjectures repository, where it is tagged &amp;quot;research open&amp;quot;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000032&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/shengtongz/chowla-cosine-counterexample"&gt;shengtongz/chowla-cosine-counterexample&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Jesse Geneson formalizes a proof of the weak Meyniel conjecture in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-jesse-geneson-formalizes-a-proof-of-the-weak-meyniel-conjecture</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-jesse-geneson-formalizes-a-proof-of-the-weak-meyniel-conjecture</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000031&amp;amp;version=1" rel="noopener"&gt;The main theorem&lt;/a&gt; bounds the cop number (the least number of cops who can force capture) of every connected graph with n vertices by n raised to an exponent of two-thirds plus a vanishing term, implying the conjecture's bound with an exponent below 1. &lt;a class="inl" href="https://github.com/jgeneson/weak-meyniel" rel="noopener"&gt;A shorter formalized proof&lt;/a&gt; gives a three-quarters bound.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000031&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/jgeneson/weak-meyniel"&gt;jgeneson/weak-meyniel&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gemini-assisted, Lean-verified proof resolves Hadwiger's covering conjecture in three dimensions</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-gemini-assisted-lean-verified-proof-resolves-hadwiger-s-covering</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-gemini-assisted-lean-verified-proof-resolves-hadwiger-s-covering</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Dror Aiger, Sariel Har-Peled and Goran Žužić prove that every three-dimensional convex body can be covered by eight smaller positive homothetic copies of itself (shrunk by a common factor and translated). &lt;a class="inl" href="https://arxiv.org/abs/2611.32334" rel="noopener"&gt;The proof&lt;/a&gt; was discovered using an experimental harness on top of Gemini 4 Carbon and formally verified in Lean 4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.32334"&gt;arXiv:2611.32334&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Luke Sernau shortens Levent Alpöge's claimed Lean proof of the Riemann Hypothesis</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-luke-sernau-shortens-levent-alp-ge-s-claimed-lean-proof-of-the-r</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-luke-sernau-shortens-levent-alp-ge-s-claimed-lean-proof-of-the-r</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The shorter proof, also covering the generalized Riemann Hypothesis for Dirichlet L-functions, runs about 76,000 lines in its compact edition and 300,000 in a readable one. &lt;a class="inl" href="https://github.com/rohanarun/alpoge-rh-replay" rel="noopener"&gt;An independent replay project&lt;/a&gt; reports that both build with Lean v4.35.0, no sorry and only the axioms propext, Classical.choice and Quot.sound; Comparator and &lt;a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener"&gt;con-leche&lt;/a&gt; runs are in progress.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/rohanarun/alpoge-rh-replay"&gt;rohanarun/alpoge-rh-replay&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Polona Durcik and Joris Roos formalize GPT-6.2 proof of open paraproduct problem</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-polona-durcik-and-joris-roos-formalize-gpt-6-2-proof-of-open-par</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-polona-durcik-and-joris-roos-formalize-gpt-6-2-proof-of-open-par</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;amp;version=1" rel="noopener"&gt;The theorem&lt;/a&gt; gives Lebesgue space bounds for higher-dimensional twisted paraproducts in the full open Banach range, previously an open problem in every dimension from 2 up (the authors' 2021 paper said no bounds were known from dimension 4 up). GPT-6.2 Astra Ultra generated the proof and blueprint; GPT-6.2 Sol Light did &lt;a class="inl" href="https://github.com/roos-j/lean-twisted" rel="noopener"&gt;the formalization&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/roos-j/lean-twisted"&gt;roos-j/lean-twisted&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
