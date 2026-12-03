@@ -6,7 +6,79 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 26 Nov 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Axiom publishes Lean proofs of eleven LeanEval problems, including the Weil conjectures</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-axiom-publishes-lean-proofs-of-eleven-leaneval-problems-includin</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-axiom-publishes-lean-proofs-of-eleven-leaneval-problems-includin</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Each proof states its problem verbatim and assumes only Lean's standard axioms. Six algebraic geometry and number theory problems, including Faltings's theorem, build on &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and the Stacks Project in Lean; five group theory problems, such as the Ore conjecture, build on the CFSG corpus, Axiom's formalization of the classification of finite simple groups.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/AxiomMath/LeanEval-solutions"&gt;AxiomMath/LeanEval-solutions&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>NVIDIA's CUDA-Oxide 0.5 previews Lean 4 verification of GPU kernels</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://linuxmint.hu/hir/2026/12/megjelent-az-nvidia-cuda-oxide-05-bizonyithatoan-biztonsagos-gpu-kerneltamogatassal" rel="noopener"&gt;CUDA-Oxide&lt;/a&gt;, NVIDIA's experimental Rust-based CUDA compiler, now brings in the Lean 4 proof assistant through #[verify] for compile-time proofs of adherence to memory bounds, freedom from race conditions, barrier uniformity, and asynchronous hardware lifecycle invariants. Version 0.5 also adds a test suite of 45 GPU synchronization bug/fix pairs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://linuxmint.hu/hir/2026/12/megjelent-az-nvidia-cuda-oxide-05-bizonyithatoan-biztonsagos-gpu-kerneltamogatassal"&gt;linuxmint.hu&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Baiying Liu posts written proof of Generalized Riemann Hypothesis for Dirichlet L-functions</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-baiying-liu-posts-written-proof-of-generalized-riemann-hypothesi</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-baiying-liu-posts-written-proof-of-generalized-riemann-hypothesi</guid>
+<pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+<category>Papers and events</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2611.38136" rel="noopener"&gt;The paper&lt;/a&gt; states that every nontrivial zero of any Dirichlet L-function has real part 1/2; its proof follows Sernau's shorter arrangement of the Alpöge construction. The complete written account, a companion to the proof's &lt;a class="inl" href="https://paperswithlean.com/paper/2611.38136.html" rel="noopener"&gt;Lean formalization&lt;/a&gt;, relies solely on results from the existing mathematical literature, without reference to any part of the formalization.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.38136"&gt;arXiv:2611.38136&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2611.38136.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Thomas Eckl confirms OpenAI's Lean formalization states Nagata's Conjecture correctly</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-thomas-eckl-confirms-openai-s-lean-formalization-states-nagata-s</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-thomas-eckl-confirms-openai-s-lean-formalization-states-nagata-s</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Thomas Eckl also presents &lt;a class="inl" href="https://arxiv.org/abs/2612.02169" rel="noopener"&gt;a self-contained proof&lt;/a&gt; following OpenAI's manuscript on the conjecture, which concerns curves through very general points in the projective plane. &lt;a class="inl" href="https://paperswithlean.com/paper/2612.02169.html" rel="noopener"&gt;The Lean code&lt;/a&gt; is correct but in places poorly generalized; the formal proof deviates from the written one, plausibly because &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; lacks line bundles, linear systems and cohomology.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.02169"&gt;arXiv:2612.02169&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.02169.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Step 5 model writes Lean proofs for an unpublished Möbius disjointness manuscript</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;An internal version of Step 5 proved the manuscript's main result, a Möbius disjointness theorem for skew products on the Heisenberg nilmanifold: along every orbit, continuous functions are asymptotically uncorrelated with the Möbius function. The &lt;a class="inl" href="https://github.com/stepfun-ai/mobius-disjointness" rel="noopener"&gt;stepfun-ai repository&lt;/a&gt; assumes seven hypotheses without proof, and the Lean &lt;a class="inl" href="https://github.com/leanprover/comparator" rel="noopener"&gt;comparator&lt;/a&gt; confirmed the proofs establish exactly the stated theorems.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/stepfun-ai/mobius-disjointness"&gt;stepfun-ai/mobius-disjointness&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Alexey Bufetov and Evgeny Obukhov formalize limit shape of alternating sign matrices</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.02173" rel="noopener"&gt;The paper&lt;/a&gt; proves that, for uniformly random alternating sign matrices (equivalently, the six-vertex model with equal weights and domain-wall boundary conditions), the rescaled height function converges to a deterministic limit shape. A complete &lt;a class="inl" href="https://github.com/evgobmm/asm-limit-shape" rel="noopener"&gt;Lean formalization&lt;/a&gt; covers this law of large numbers and the limit shape's Fredholm-determinant and Painlevé VI descriptions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.02173"&gt;arXiv:2612.02173&lt;/a&gt;, &lt;a href="https://github.com/evgobmm/asm-limit-shape"&gt;evgobmm/asm-limit-shape&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Three authors disprove the Petersen-Wilhelm conjecture, with a complete Lean proof</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-three-authors-disprove-the-petersen-wilhelm-conjecture-with-a-co</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-three-authors-disprove-the-petersen-wilhelm-conjecture-with-a-co</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Leonardo F. Cavenaghi, Bogdan Georgiev, and Llohann Dallagnol Sperança construct &lt;a class="inl" href="https://arxiv.org/abs/2612.00352" rel="noopener"&gt;positively curved metrics on S²×S²&lt;/a&gt; whose projection onto the first factor is a Riemannian submersion, refuting the conjecture that such submersions have fibers of lower dimension than the base. &lt;a class="inl" href="https://github.com/leonardofcavenaghi/PW-conjecture" rel="noopener"&gt;The Lean 4 proof&lt;/a&gt; builds on mathlib, spans 369 modules, and adds no axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.00352"&gt;arXiv:2612.00352&lt;/a&gt;, &lt;a href="https://github.com/leonardofcavenaghi/PW-conjecture"&gt;leonardofcavenaghi/PW-conjecture&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Aurora Silicon builds a safety-checking compiler for Apple's Neural Engine in Lean</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;The compiler, &lt;a class="inl" href="https://github.com/aurora-silicon/vane" rel="noopener"&gt;vane&lt;/a&gt;, targets Neural Engine hardware on Linux via the accel/ane kernel driver and statically verifies bitfield bounds, tiling legality, 2 MiB L2 SRAM footprints and multi-task hazard freedom before emitting binaries. On-device testing uses vane-runner (a zero-dependency Go device runner) and independent reference models for every supported operator.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/aurora-silicon/vane"&gt;aurora-silicon/vane&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Adnan Rashid presents an executable Lean 4 framework for general fault trees</title>
+<link>https://leanweekly.news/2026-12-02/#2026-12-02-adnan-rashid-presents-an-executable-lean-4-framework-for-general</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-02/#2026-12-02-adnan-rashid-presents-an-executable-lean-4-framework-for-general</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;Fault trees model failure propagation in safety-critical systems; &lt;a class="inl" href="https://arxiv.org/abs/2612.02057" rel="noopener"&gt;the SBMF 2026 paper&lt;/a&gt; defines executable Boolean semantics for AND, OR, NOT, NAND, and NOR gates and proves every positive (AND/OR) fault tree semantically monotone. Models of a satellite solar array's hinge subsystem and complete mechanical system (33 distinct basic events) need no model-specific monotonicity proofs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.02057"&gt;arXiv:2612.02057&lt;/a&gt;, &lt;a href="https://github.com/codeforpapers3/gftlean4"&gt;codeforpapers3/gftlean4&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Zhongpu Qiu proves rotational invariance in 3D lattice models, with Lean formalization</title>
 <link>https://leanweekly.news/2026-12-01/#2026-12-01-zhongpu-qiu-proves-rotational-invariance-in-3d-lattice-models-wi</link>
@@ -334,78 +406,6 @@
 <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;amp;version=1" rel="noopener"&gt;The theorem&lt;/a&gt; gives Lebesgue space bounds for higher-dimensional twisted paraproducts in the full open Banach range, previously an open problem in every dimension from 2 up (the authors' 2021 paper said no bounds were known from dimension 4 up). GPT-6.2 Astra Ultra generated the proof and blueprint; GPT-6.2 Sol Light did &lt;a class="inl" href="https://github.com/roos-j/lean-twisted" rel="noopener"&gt;the formalization&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/roos-j/lean-twisted"&gt;roos-j/lean-twisted&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lucas Alves de Almeida proves 1974 Loveland-Wayment conjecture, formalized in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-lucas-alves-de-almeida-proves-1974-loveland-wayment-conjecture-f</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-lucas-alves-de-almeida-proves-1974-loveland-wayment-conjecture-f</guid>
-<pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The Zenodo preprint shows that a nondegenerate compact connected metric space in which every two distinct points have exactly two equidistant points is homeomorphic to a circle. Every result of Sections 2-12 is &lt;a class="inl" href="https://github.com/LucasAlves8Sp/Double-midset-conjecture-for-metric-continua" rel="noopener"&gt;formalized in Lean 4&lt;/a&gt; with &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;; &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000025&amp;amp;version=1" rel="noopener"&gt;the work&lt;/a&gt; used extensive AI assistance, and no independent expert has yet verified the proofs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/LucasAlves8Sp/Double-midset-conjecture-for-metric-continua"&gt;LucasAlves8Sp/Double-midset-conjecture-for-metric-continua&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000025&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Nick (@nil-commits) posts unconditional Lean 4 proof of bounded prime gaps</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-nick-nil-commits-posts-unconditional-lean-4-proof-of-bounded-pri</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-nick-nil-commits-posts-unconditional-lean-4-proof-of-bounded-pri</guid>
-<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/nil-commits/maynardlean4" rel="noopener"&gt;maynardlean4 repository&lt;/a&gt; proves the Polymath8b / Maynard-Tao theorem: for every number N, there are two primes larger than N that differ by at most 246. The proof reuses Axiom Math's PrimeGapsLib unmodified, depends only on Lean's three standard axioms, and was verified by Lean's official kernel and the independent Rust kernel &lt;a class="inl" href="https://github.com/ammkrn/nanoda_lib" rel="noopener"&gt;nanoda&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/nil-commits/maynardlean4"&gt;nil-commits/maynardlean4&lt;/a&gt;, &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/maynardlean4.3A.20Unconditional.20bounded.20prime.20gaps.20.28H.20.3D.20246.29/with/642744565"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Jin-Cheng Guu formalizes the Moonshine Conjecture in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-jin-cheng-guu-formalizes-the-moonshine-conjecture-in-lean</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-jin-cheng-guu-formalizes-the-moonshine-conjecture-in-lean</guid>
-<pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/jcguu95/moonshine-conjecture" rel="noopener"&gt;The project&lt;/a&gt; connects the VOA repository with AxiomMath's CFSG repository to formalize a vertex operator algebra with graded character equal to the j-invariant minus 744 and automorphism group isomorphic to the Monster group. &lt;a class="inl" href="https://arxiv.org/abs/2611.27001" rel="noopener"&gt;Jin-Cheng Guu's paper&lt;/a&gt; argues that trusting kernel checks alone accumulates &amp;quot;semantic debt&amp;quot;: definitions with unchecked mathematical interpretations reused as foundations.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.27001"&gt;arXiv:2611.27001&lt;/a&gt;, &lt;a href="https://github.com/jcguu95/moonshine-conjecture"&gt;jcguu95/moonshine-conjecture&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Jun Yin formalizes high-dimensional random band matrix results in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-high-dimensional-random-band-matrix-results-i</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-high-dimensional-random-band-matrix-results-i</guid>
-<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/JYin80/Lean-Band8d_arXiv-2104.12048" rel="noopener"&gt;Lean 4 and Mathlib proof&lt;/a&gt; covers the main results of two papers by Fan Yang, Horng-Tzer Yau and Jun Yin, including weak delocalization of the bulk eigenvectors and quantum diffusion, in dimensions 8 and higher. It assumes no result of another work and is registered in the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-23-000026&amp;amp;version=1" rel="noopener"&gt;Palomar registry of Lean-verified mathematics&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/JYin80/Lean-Band8d_arXiv-2104.12048"&gt;JYin80/Lean-Band8d_arXiv-2104.12048&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-23-000026&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Xizhi Liu formalizes a finite 3-uniform hypergraph with transcendental Turán density</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-xizhi-liu-formalizes-a-finite-3-uniform-hypergraph-with-transcen</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-xizhi-liu-formalizes-a-finite-3-uniform-hypergraph-with-transcen</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/xliu2022/transcendental-turan-lean" rel="noopener"&gt;complete unconditional Lean proof&lt;/a&gt;, now in the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-24-000001&amp;amp;version=1" rel="noopener"&gt;Palomar registry&lt;/a&gt;, includes an executable construction of the hypergraph; it passed an axiom audit and a comparison with an independent &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;-only restatement, and the Lean and NanoDa kernels accepted it. The development used AI assistance and has not received independent human mathematical review.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-24-000001&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/xliu2022/transcendental-turan-lean"&gt;xliu2022/transcendental-turan-lean&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Jun Yin formalizes delocalization of two-dimensional random band matrices in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-delocalization-of-two-dimensional-random-band</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-delocalization-of-two-dimensional-random-band</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/JYin80/Lean-RBM2d_arxiv-2503.07606" rel="noopener"&gt;The formalization's&lt;/a&gt; entry in the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-24-000004&amp;amp;version=1" rel="noopener"&gt;Palomar registry of Lean-verified mathematics&lt;/a&gt; contains four main results of the paper by Sofiia Dubova, Kevin Yang, Horng-Tzer Yau and Jun Yin (arXiv:2503.07606), including bulk eigenvector delocalization, with no result of another work assumed. Bulk universality, proved from one external input stated as a hypothesis, falls outside the entry.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-24-000004&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/JYin80/Lean-RBM2d_arxiv-2503.07606"&gt;JYin80/Lean-RBM2d_arxiv-2503.07606&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Jun Yin formalizes random band matrix delocalization in three or more dimensions</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-random-band-matrix-delocalization-in-three-or</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-jun-yin-formalizes-random-band-matrix-delocalization-in-three-or</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-25-000003&amp;amp;version=1" rel="noopener"&gt;Palomar registry entry&lt;/a&gt; proves, in Lean and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;, four theorems of arXiv:2507.20274 by Sofiia Dubova, Fan Yang, Horng-Tzer Yau and Jun Yin: bulk eigenvector delocalization, the local law, quantum unique ergodicity and quantum diffusion, assuming no outside results. It omits bulk universality and a block Anderson model theorem, proved from one external input.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-25-000003&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/JYin80/Lean-Band3d_arXiv-2507.20274"&gt;JYin80/Lean-Band3d_arXiv-2507.20274&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>The-Anh Vu-Le fully formalizes Gabriele Cassese's preprint on Morrey's problem in Lean</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-the-anh-vu-le-fully-formalizes-gabriele-cassese-s-preprint-on-mo</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-the-anh-vu-le-fully-formalizes-gabriele-cassese-s-preprint-on-mo</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/vltanh/lean4-morrey" rel="noopener"&gt;The formalization&lt;/a&gt;, registered on &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000018&amp;amp;version=1" rel="noopener"&gt;Palomar&lt;/a&gt;, unconditionally proves every result the paper proves, including a negative answer to Morrey's problem (whether rank-one convexity implies quasiconvexity) for 2×m matrices with m at least 3, which, with Šverák's theorem, leaves only the 2×2 case open. Three new &lt;a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener"&gt;Lake&lt;/a&gt; packages prove the cited results, such as Burkholder's martingale inequalities.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000018&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/vltanh/lean4-morrey"&gt;vltanh/lean4-morrey&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Doug Phillips gives Lean-checked coprime Erdős #307 and odd Znám solutions</title>
-<link>https://leanweekly.news/2026-11-28/#2026-11-28-doug-phillips-gives-lean-checked-coprime-erd-s-307-and-odd-zn-m</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-11-28/#2026-11-28-doug-phillips-gives-lean-checked-coprime-erd-s-307-and-odd-zn-m</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The Erdős variant, listed by formal-conjectures and erdosproblems.com as having no known examples, now has a 973-element witness certified by a &lt;a class="inl" href="https://github.com/duggiephresh/palomar-unit-fractions" rel="noopener"&gt;residue checker proved sound in Lean&lt;/a&gt;. The Znám solution has 24 odd integers greater than 1, each a proper divisor of the product of the others plus 1; no all-odd solution was known.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000045&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/duggiephresh/palomar-unit-fractions"&gt;duggiephresh/palomar-unit-fractions&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

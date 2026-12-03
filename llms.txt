@@ -4,6 +4,15 @@
 
 ## Latest items
 
+- [Axiom publishes Lean proofs of eleven LeanEval problems, including the Weil conjectures](https://leanweekly.news/2026-12-02/#2026-12-02-axiom-publishes-lean-proofs-of-eleven-leaneval-problems-includin): AI and formalization, 2026-12-02
+- [NVIDIA's CUDA-Oxide 0.5 previews Lean 4 verification of GPU kernels](https://leanweekly.news/2026-12-02/#2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern): Verification, 2026-12-02
+- [Baiying Liu posts written proof of Generalized Riemann Hypothesis for Dirichlet L-functions](https://leanweekly.news/2026-12-02/#2026-12-02-baiying-liu-posts-written-proof-of-generalized-riemann-hypothesi): Papers and events, 2026-11-27
+- [Thomas Eckl confirms OpenAI's Lean formalization states Nagata's Conjecture correctly](https://leanweekly.news/2026-12-02/#2026-12-02-thomas-eckl-confirms-openai-s-lean-formalization-states-nagata-s): AI and formalization, 2026-12-01
+- [Step 5 model writes Lean proofs for an unpublished Möbius disjointness manuscript](https://leanweekly.news/2026-12-02/#2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi): AI and formalization, 2026-12-02
+- [Alexey Bufetov and Evgeny Obukhov formalize limit shape of alternating sign matrices](https://leanweekly.news/2026-12-02/#2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter): AI and formalization, 2026-12-01
+- [Three authors disprove the Petersen-Wilhelm conjecture, with a complete Lean proof](https://leanweekly.news/2026-12-02/#2026-12-02-three-authors-disprove-the-petersen-wilhelm-conjecture-with-a-co): AI and formalization, 2026-11-30
+- [Aurora Silicon builds a safety-checking compiler for Apple's Neural Engine in Lean](https://leanweekly.news/2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu): Verification, 2026-12-02
+- [Adnan Rashid presents an executable Lean 4 framework for general fault trees](https://leanweekly.news/2026-12-02/#2026-12-02-adnan-rashid-presents-an-executable-lean-4-framework-for-general): Verification, 2026-12-01
 - [Zhongpu Qiu proves rotational invariance in 3D lattice models, with Lean formalization](https://leanweekly.news/2026-12-01/#2026-12-01-zhongpu-qiu-proves-rotational-invariance-in-3d-lattice-models-wi): AI and formalization, 2026-11-26
 - [Lasse Rempe formalizes counterexamples to Eremenko's conjecture in Lean, with AI assistance](https://leanweekly.news/2026-12-01/#2026-12-01-lasse-rempe-formalizes-counterexamples-to-eremenko-s-conjecture): AI and formalization, 2026-11-30
 - [Maximilian Janisch posts AI-generated Lean 4 proof of Janisch-Lehéricy conjecture](https://leanweekly.news/2026-12-01/#2026-12-01-maximilian-janisch-posts-ai-generated-lean-4-proof-of-janisch-le): AI and formalization, 2026-11-26
@@ -95,15 +104,6 @@
 - [@rasidency publishes heresy, a Fil-C to Haskell compiler with Lean-checked output](https://leanweekly.news/2026-11-21/#2026-11-21-rasidency-publishes-heresy-a-fil-c-to-haskell-compiler-with-lean): Verification, 2026-11-21
 - [Kevin Schlegel posts a solution to the Birkhoff Problem on arXiv](https://leanweekly.news/2026-11-21/#2026-11-21-kevin-schlegel-posts-a-solution-to-the-birkhoff-problem-on-arxiv): Papers and events, 2026-11-15
 - [Cheshire Cat (@y-taka-23) posts Lean code for a book on compiler proofs](https://leanweekly.news/2026-11-21/#2026-11-21-cheshire-cat-y-taka-23-posts-lean-code-for-a-book-on-compiler-pr): Papers and events, 2026-11-21
-- [Levent Alpöge releases a Lean proof of the Riemann Hypothesis](https://leanweekly.news/2026-11-21/#2026-11-21-levent-alp-ge-releases-a-lean-proof-of-the-riemann-hypothesis): AI and formalization, 2026-11-21
-- [AlphaProof Nexus finds Lean proof of high-dimensional photonic GHZ no-go theorem](https://leanweekly.news/2026-11-21/#2026-11-21-alphaproof-nexus-finds-lean-proof-of-high-dimensional-photonic-g): AI and formalization, 2026-11-19
-- [Long Qian and André Platzer check ODE reachability proofs with Lean 4](https://leanweekly.news/2026-11-21/#2026-11-21-long-qian-and-andr-platzer-check-ode-reachability-proofs-with-le): Verification, 2026-11-18
-- [Tether monitors AI agents with security policies written in Lean 4](https://leanweekly.news/2026-11-21/#2026-11-21-tether-monitors-ai-agents-with-security-policies-written-in-lean): Verification, 2026-11-19
-- [Authors of a 3D Euler singularity paper formalize it in Lean](https://leanweekly.news/2026-11-20/#2026-11-20-authors-of-a-3d-euler-singularity-paper-formalize-it-in-lean): AI and formalization, 2026-11-20
-- [L. Alpöge and T. Buckmaster's Navier–Stokes blow-up paper comes with Lean formalization](https://leanweekly.news/2026-11-20/#2026-11-20-l-alp-ge-and-t-buckmaster-s-navier-stokes-blow-up-paper-comes-wi): AI and formalization, 2026-11-20
-- [Harry Wang formalizes the Four Color Theorem in Lean 4 without Mathlib](https://leanweekly.news/2026-11-20/#2026-11-20-harry-wang-formalizes-the-four-color-theorem-in-lean-4-without-m): AI and formalization, 2026-11-20
-- [Hannah Cairo and five coauthors formalize Mizohata-Takeuchi power-loss theorem in Lean](https://leanweekly.news/2026-11-19/#2026-11-19-hannah-cairo-and-five-coauthors-formalize-mizohata-takeuchi-powe): AI and formalization, 2026-11-19
-- [GPT-6.2 Astra formalizes Agata Smoktunowicz's gap theorem in Lean 4](https://leanweekly.news/2026-11-19/#2026-11-19-gpt-6-2-astra-formalizes-agata-smoktunowicz-s-gap-theorem-in-lea): AI and formalization, 2026-11-18
 
 ## Weeks (Friday to Thursday)
 
@@ -147,6 +147,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 2, 2026](https://leanweekly.news/2026-12-02/items.md)
 - [Published Dec 1, 2026](https://leanweekly.news/2026-12-01/items.md)
 - [Published Nov 30, 2026](https://leanweekly.news/2026-11-30/items.md)
 - [Published Nov 29, 2026](https://leanweekly.news/2026-11-29/items.md)
