@@ -6,6 +6,149 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun",
+   "title": "Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean",
+   "content_html": "<p>Hou, Wang and Yang's <a class=\"inl\" href=\"https://arxiv.org/abs/2612.04720\" rel=\"noopener\">computer-assisted proof</a> shows that infinitely many Leray-Hopf solutions of the unforced 3D Navier-Stokes equations share one initial datum. The formalization, in the open-source <a class=\"inl\" href=\"https://github.com/lean-dojo/BlowupZoo\" rel=\"noopener\">BlowupZoo library</a>, checks over 117,000 numerical certificates in Lean's kernel without trusting the compiler or runtime, and its main theorems rely only on the three standard axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.04720\">arXiv:2612.04720</a>, <a href=\"https://github.com/lean-dojo/BlowupZoo\">lean-dojo/BlowupZoo</a>, <a href=\"https://paperswithlean.com/paper/2612.04720.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-02T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "navier-stokes",
+    "pde",
+    "computer-assisted proof"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-github-user-apgoucher-publishes-lean-proof-equating-the-z-and-bm",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-github-user-apgoucher-publishes-lean-proof-equating-the-z-and-bm",
+   "title": "GitHub user apgoucher publishes Lean proof equating the Z₂ and BM4 ordinals",
+   "content_html": "<p>The Z₂ ordinal, second-order arithmetic's proof-theoretic ordinal, is the supremum of order types of recursive orders whose minimum principle Z₂ derives; the BM4 ordinal is the order type of the Bashicu matrix system's matrices under strict descent. GPT-6.2 Astra heavily assisted the <a class=\"inl\" href=\"https://github.com/apgoucher/z2_eq_bm4\" rel=\"noopener\">46,027-line proof</a>, which builds on Rachel Hunter's well-ordering proof and BMS-Well-Ordering-Lean code.</p><p>Sources: <a href=\"https://github.com/apgoucher/z2_eq_bm4\">apgoucher/z2_eq_bm4</a></p>",
+   "date_published": "2026-12-04T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "proof theory",
+    "ordinals",
+    "second-order arithmetic"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu",
+   "title": "Columbia University and CertiK researchers find 66 GPU kernel bugs with TensorLean",
+   "content_html": "<p>The researchers formally verified 2,078 production kernel instances from FlashAttention, DeepSeek DeepGEMM, and LinkedIn Liger Kernel, with <a class=\"inl\" href=\"https://explainx.ai/blog/certik-tensorlean-66-gpu-kernel-bugs-flashattention-deepgemm-december-2026\" rel=\"noopener\">TensorLean</a>'s semantics and soundness proofs mechanized in Lean 4. Standard unit tests and benchmarks did not catch the previously unknown defects; per CertiK, 57 of the bugs can corrupt outputs or crash real runs.</p><p>Sources: <a href=\"https://explainx.ai/blog/certik-tensorlean-66-gpu-kernel-bugs-flashattention-deepgemm-december-2026\">explainx.ai</a></p>",
+   "date_published": "2026-12-04T12:00:00Z",
+   "tags": [
+    "Verification",
+    "gpu kernels",
+    "tensorlean",
+    "certik"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-wenqi-zhu-and-coauthors-resolve-blekherman-dunbar-sinn-conjectur",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-wenqi-zhu-and-coauthors-resolve-blekherman-dunbar-sinn-conjectur",
+   "title": "Wenqi Zhu and coauthors resolve Blekherman–Dunbar–Sinn conjecture with Lean-checked proof",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.05189\" rel=\"noopener\">The paper</a> proves that every real ternary form of degree 2d that is a sum of squares is a sum of d+1 squares whenever d is at least 2. The main theorems are <a class=\"inl\" href=\"https://github.com/erenup/bds-ternary-pythagoras-numbers\" rel=\"noopener\">formalized in Lean 4</a> with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and kernel-checked using only standard axioms and no results from the literature as inputs.</p><p>Sources: <a href=\"https://github.com/erenup/bds-ternary-pythagoras-numbers\">erenup/bds-ternary-pythagoras-numbers</a>, <a href=\"https://arxiv.org/abs/2612.05189\">arXiv:2612.05189</a></p>",
+   "date_published": "2026-12-03T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "sums of squares",
+    "mathlib",
+    "algebraic geometry"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-carlo-perassi-registers-a-lean-proof-of-baker-s-theorem-with-pal",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-carlo-perassi-registers-a-lean-proof-of-baker-s-theorem-with-pal",
+   "title": "Carlo Perassi registers a Lean proof of Baker's theorem with Palomar",
+   "content_html": "<p>Under Carlo Perassi's direction, Claude agents wrote the <a class=\"inl\" href=\"https://github.com/carlok/baker-linear-forms-lean\" rel=\"noopener\">Lean 4 and Mathlib proof</a> of Baker's 1966 theorem on linear forms in logarithms, in its qualitative form with no lower bound. Extracted from the library diaz-modulus-lean for <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000041&amp;version=1\" rel=\"noopener\">Palomar</a>, a registry of machine-checked proofs, it follows the route of D. Bertrand and D. W. Masser (1980).</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000041&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/carlok/baker-linear-forms-lean\">carlok/baker-linear-forms-lean</a></p>",
+   "date_published": "2026-12-04T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "number theory",
+    "palomar",
+    "claude"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-wenji-fang-and-co-authors-present-leanhardware-for-verifying-llm",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-wenji-fang-and-co-authors-present-leanhardware-for-verifying-llm",
+   "title": "Wenji Fang and co-authors present LeanHardware for verifying LLM-generated Verilog in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.05355\" rel=\"noopener\">LeanHardware</a> executes Lean specifications to expose ambiguities for designer clarification, then translates generated Verilog into Lean and builds Lean-checked refinement proofs against the clarified specifications. On four benchmarks (329 designs), LeanHardware reaches 91% to 98% functional correctness, with unbounded refinement proofs for 79.0% of designs against cycle-level specifications and 92.1% against transaction-level ones.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.05355\">arXiv:2612.05355</a>, <a href=\"https://github.com/wjfang838-coder/LeanHardware\">wjfang838-coder/LeanHardware</a>, <a href=\"https://paperswithlean.com/paper/2612.05355.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-03T12:00:00Z",
+   "tags": [
+    "Verification",
+    "hardware",
+    "verilog",
+    "llm"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-quietus-uses-lean-to-find-32-dma-violations-in-linux-and-zephyr",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-quietus-uses-lean-to-find-32-dma-violations-in-linux-and-zephyr",
+   "title": "Quietus uses Lean to find 32 DMA violations in Linux and Zephyr",
+   "content_html": "<p>Samarth Narang and Brandon Reagen <a class=\"inl\" href=\"https://arxiv.org/abs/2612.04862\" rel=\"noopener\">formalize in Lean</a> when drivers can safely reuse buffers that devices read and write through direct memory access (DMA), independently of the CPU. A checker, proved sound and complete and run in the Lean kernel, found violations in 25 Linux and 4 Zephyr drivers; some were reproduced on hardware.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.04862\">arXiv:2612.04862</a>, <a href=\"https://paperswithlean.com/paper/2612.04862.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-03T12:00:00Z",
+   "tags": [
+    "Verification",
+    "dma",
+    "linux",
+    "device drivers"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro",
+   "title": "Hiroki Fukui audits four open-source dive planners with Lean-proved theorems",
+   "content_html": "<p>Hiroki Fukui built an <a class=\"inl\" href=\"https://arxiv.org/abs/2612.05016\" rel=\"noopener\">interval-arithmetic scorer</a> on <a class=\"inl\" href=\"https://github.com/hirokifukui/zhl16c-gf-verify\" rel=\"noopener\">Lean 4 theorems</a> showing when endpoint ceiling checks certify a whole constant-rate ascent. All four planners violated the gradient-factor line from their own settings (dive-deco in 372 of 720 schedules, Subsurface in 64 through a 1-mbar rounding); single code changes removed most or all violations.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.05016\">arXiv:2612.05016</a>, <a href=\"https://github.com/hirokifukui/zhl16c-gf-verify\">hirokifukui/zhl16c-gf-verify</a>, <a href=\"https://paperswithlean.com/paper/2612.05016.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-03T12:00:00Z",
+   "tags": [
+    "Verification",
+    "decompression",
+    "software audit",
+    "interval arithmetic"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-fran-ois-garillot-formalizes-zero-knowledge-results-for-starks-i",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-fran-ois-garillot-formalizes-zero-knowledge-results-for-starks-i",
+   "title": "François Garillot formalizes zero-knowledge results for STARKs in Lean 4",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/huitseeker/zk-in-starks-lean\" rel=\"noopener\">ZkStarks library</a> proves perfect honest-verifier zero-knowledge for protocols in Ulrich Haböck and Al Kindi's &quot;A note on adding zero-knowledge to STARK&quot;. The <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000010&amp;version=1\" rel=\"noopener\">Palomar registry entry</a> isolates the core of Lemma 1 for Lean's Comparator: under the paper's hypotheses, the randomized witness evaluation measure does not depend on the witness.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000010&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/huitseeker/zk-in-starks-lean\">huitseeker/zk-in-starks-lean</a></p>",
+   "date_published": "2026-12-04T12:00:00Z",
+   "tags": [
+    "Verification",
+    "zero-knowledge",
+    "cryptography",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-medlean-uses-lean-4-to-audit-llm-cancer-care-plans-against-guide",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-medlean-uses-lean-4-to-audit-llm-cancer-care-plans-against-guide",
+   "title": "MedLean uses Lean 4 to audit LLM cancer care plans against guidelines",
+   "content_html": "<p>Zhihao Tang, Chao Li, and Jun Zhao audit four guidelines (1,861 executable rules) with Z3 and prove 23 machine-checked theorems about <a class=\"inl\" href=\"https://arxiv.org/abs/2612.06157\" rel=\"noopener\">MedLean</a>'s online verification kernel; static auditing uncovers contradictions in published guidelines. Across 428 multi-cancer cases with DeepSeek-V4.1-Flash and GPT-6.2-Astra, MedLean drives high-risk releases to 0% and lifts whole-plan certification to 98.4% and 100%.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.06157\">arXiv:2612.06157</a></p>",
+   "date_published": "2026-12-03T12:00:00Z",
+   "tags": [
+    "Verification",
+    "medicine",
+    "llm safety",
+    "z3"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-petr-sos-k-shows-catalytic-p-systems-with-one-catalyst-are-compu",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-petr-sos-k-shows-catalytic-p-systems-with-one-catalyst-are-compu",
+   "title": "Petr Sosík shows catalytic P systems with one catalyst are computationally complete",
+   "content_html": "<p>With one membrane, working in the maximally parallel mode and taking results from halting computations, such systems generate every recursively enumerable set of vectors of natural numbers. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.04280\" rel=\"noopener\">The result</a> settles a question open since two catalysts were shown to suffice, and it follows that whether such a system has a halting computation is undecidable.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.04280\">arXiv:2612.04280</a></p>",
+   "date_published": "2026-12-02T12:00:00Z",
+   "tags": [
+    "Papers and events",
+    "p systems",
+    "computability",
+    "undecidability"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-03/#2026-12-03-ai-models-prove-in-lean-that-the-turnpike-problem-is-in-p",
    "url": "https://leanweekly.news/2026-12-03/#2026-12-03-ai-models-prove-in-lean-that-the-turnpike-problem-is-in-p",
    "title": "AI models prove in Lean that the turnpike problem is in P",
@@ -510,149 +653,6 @@
     "quantum computing",
     "program verification",
     "paper"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-adnan-rashid-verifies-an-executable-human-robot-collaboration-sa",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-adnan-rashid-verifies-an-executable-human-robot-collaboration-sa",
-   "title": "Adnan Rashid verifies an executable human-robot collaboration safety monitor in Lean",
-   "content_html": "<p>Built with the <a class=\"inl\" href=\"https://github.com/codeforpapers3/leansafehrc\" rel=\"noopener\">LeanSafeHRC framework</a>, the monitor assigns the runtime state one of four risk levels and selects the least restrictive action the safety policy permits. Machine-checked proofs over the same definitions used to execute it establish policy soundness, determinism, and minimal intervention, and a collaborative-assembly case study covers seven scenarios.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.37697\">arXiv:2611.37697</a>, <a href=\"https://github.com/codeforpapers3/leansafehrc\">codeforpapers3/leansafehrc</a></p>",
-   "date_published": "2026-11-27T12:00:00Z",
-   "tags": [
-    "Verification",
-    "robotics",
-    "runtime monitoring",
-    "safety"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-dev-d-goyal-releases-acpog-a-lean-verified-checker-for-model-cou",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-dev-d-goyal-releases-acpog-a-lean-verified-checker-for-model-cou",
-   "title": "Dev D. Goyal releases ACPOG, a Lean-verified checker for model counting",
-   "content_html": "<p><a class=\"inl\" href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/with/644897125\" rel=\"noopener\">ACPOG</a> checks algebraic certificates for plain, rational-weighted and complex-weighted solution counts from raw DIMACS CNF files; <a class=\"inl\" href=\"https://github.com/dvgyl/subsat\" rel=\"noopener\">a core Lean 4 proof</a> (92-line trusted kernel, no <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>) shows accepted certificates give exact weighted counts. Existing verified toolchains certify decision-DNNF circuits, which grow exponentially on some problems algebraic counters solve in polynomial time.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/with/644897125\">leanprover.zulipchat.com</a>, <a href=\"https://doi.org/10.5281/zenodo.24695219\">doi.org</a>, <a href=\"https://github.com/dvgyl/subsat\">dvgyl/subsat</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Verification",
-    "model counting",
-    "proof checking",
-    "sat"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-zksecurity-adds-a-lean-checked-midnight-network-sha-256-challeng",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-zksecurity-adds-a-lean-checked-midnight-network-sha-256-challeng",
-   "title": "zkSecurity adds a Lean-checked Midnight Network SHA-256 challenge to zkGolf",
-   "content_html": "<p><a class=\"inl\" href=\"https://cryptonews.net/news/blockchain/33834501/\" rel=\"noopener\">zkGolf</a>, a contest for optimizing zero-knowledge circuits, now asks for a cheaper version of Midnight's SHA-256 circuit, used in proofs that show a statement is true without revealing the underlying data. Human developers and AI agents can enter, and a design counts only if Lean 4 confirms it does exactly the same job.</p><p>Sources: <a href=\"https://cryptonews.net/news/blockchain/33834501/\">cryptonews.net</a></p>",
-   "date_published": "2026-12-01T12:00:00Z",
-   "tags": [
-    "Verification",
-    "zero-knowledge",
-    "cryptography",
-    "contest"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-khai-hoan-nguyen-dang-proves-the-mahlburg-ono-and-cullinan-hajir",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-khai-hoan-nguyen-dang-proves-the-mahlburg-ono-and-cullinan-hajir",
-   "title": "Khai-Hoan Nguyen-Dang proves the Mahlburg-Ono and Cullinan-Hajir conjectures",
-   "content_html": "<p>The conjectures concern, respectively, the irreducibility and Galois groups of the four Kaneko-Zagier families and the Galois groups of Legendre polynomials. Both proofs are applications of the <a class=\"inl\" href=\"https://arxiv.org/abs/2611.35364\" rel=\"noopener\">arXiv paper</a>'s study of the arithmetic of Jacobi polynomials, and the argument also recovers Deng's irreducibility theorem for Legendre polynomials.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.35364\">arXiv:2611.35364</a></p>",
-   "date_published": "2026-11-26T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "arxiv",
-    "galois groups",
-    "jacobi polynomials"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-ahmed-bou-rabee-proves-stationary-harmonic-functions-on-lattices",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-ahmed-bou-rabee-proves-stationary-harmonic-functions-on-lattices",
-   "title": "Ahmed Bou-Rabee proves stationary harmonic functions on lattices are constant",
-   "content_html": "<p>Ahmed Bou-Rabee's <a class=\"inl\" href=\"https://arxiv.org/abs/2611.39828\" rel=\"noopener\">arXiv paper</a> proves that a random harmonic function on a lattice whose law is invariant under translations is constant, by reducing the problem to a deterministic estimate. The theorem and the estimate both extend to periodic networks; for uniformly elliptic conductances, the theorem holds in dimension two but fails in higher dimensions.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.39828\">arXiv:2611.39828</a></p>",
-   "date_published": "2026-11-29T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "harmonic functions",
-    "lattices",
-    "arxiv"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-hao-chen-and-yulin-hu-prove-minh-s-conjecture-on-edge-ideals",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-hao-chen-and-yulin-hu-prove-minh-s-conjecture-on-edge-ideals",
-   "title": "Hao Chen and Yulin Hu prove Minh's conjecture on edge ideals",
-   "content_html": "<p>The conjecture states that, over any field, the ordinary and symbolic powers of the edge ideal of a finite simple graph have the same Castelnuovo-Mumford regularity at every positive exponent. The <a class=\"inl\" href=\"https://arxiv.org/abs/2611.41902\" rel=\"noopener\">arXiv paper</a> also proves that each ordinary power has the same regularity as its integral closure.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.41902\">arXiv:2611.41902</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "edge ideals",
-    "regularity",
-    "arxiv"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-kevin-hartnett-gives-harvard-book-talk-on-the-proof-in-the-code",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-kevin-hartnett-gives-harvard-book-talk-on-the-proof-in-the-code",
-   "title": "Kevin Hartnett gives Harvard book talk on The Proof in the Code",
-   "content_html": "<p>At a <a class=\"inl\" href=\"https://x.com/HarvardSciTalks/status/2127759773915574733\" rel=\"noopener\">Harvard Science Book Talks event</a> on December 1, Michael Hopkins interviewed <a class=\"inl\" href=\"https://x.com/KSHartnett/status/2127826865440088243\" rel=\"noopener\">Kevin Hartnett</a> about The Proof in the Code: How a Truth Machine Is Transforming Math and AI. The pair switched roles from an MIT event two weeks earlier.</p><p>Sources: <a href=\"https://x.com/HarvardSciTalks/status/2127759773915574733\">@HarvardSciTalks on X</a>, <a href=\"https://x.com/KSHartnett/status/2127826865440088243\">@KSHartnett on X</a></p>",
-   "date_published": "2026-12-01T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "book",
-    "talk",
-    "harvard"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-kevin-hartnett-discusses-lean-s-origins-on-gbh-news-s-curiosity",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-kevin-hartnett-discusses-lean-s-origins-on-gbh-news-s-curiosity",
-   "title": "Kevin Hartnett discusses Lean's origins on GBH News's Curiosity Desk",
-   "content_html": "<p><a class=\"inl\" href=\"https://www.youtube.com/live/RyJNheYYq08?t=747\" rel=\"noopener\">The conversation</a>, about <a class=\"inl\" href=\"https://x.com/KSHartnett/status/2127853210467508536\" rel=\"noopener\">Kevin Hartnett</a>'s book The Proof in the Code, spent much of its time on the backstory of how Lean was created, including early decisions around the kernel. It then shifted to Lean's current role in AI-driven mathematics and closed on how Lean broadens who can participate in research math.</p><p>Sources: <a href=\"https://x.com/KSHartnett/status/2127853210467508536\">@KSHartnett on X</a>, <a href=\"https://www.youtube.com/live/RyJNheYYq08?t=747\">youtube.com</a></p>",
-   "date_published": "2026-12-01T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "interview",
-    "book",
-    "history"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-vansh-sharma-and-venkat-raman-build-a-precision-atlas-using-lean",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-vansh-sharma-and-venkat-raman-build-a-precision-atlas-using-lean",
-   "title": "Vansh Sharma and Venkat Raman build a Precision Atlas using Lean proofs",
-   "content_html": "<p><a class=\"inl\" href=\"https://paperswithlean.com/paper/2611.40410.html\" rel=\"noopener\">Lean 4 proofs</a>, built on the FloatLib floating-point library, verify results such as output bounds and Euler-update nonexpansivity; <a class=\"inl\" href=\"https://arxiv.org/abs/2611.40410\" rel=\"noopener\">the atlas</a> adds 6,480 evaluations of 60 scientific kernels. In adaptive mesh refinement, rounding can tag a uniform field, producing a phantom gradient; avoiding this requires one extra significand bit per halving of mesh spacing.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.40410\">arXiv:2611.40410</a>, <a href=\"https://paperswithlean.com/paper/2611.40410.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "floating-point",
-    "mesh refinement",
-    "floatlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-srihari-maruthachalam-formalizes-dynamic-time-warping-in-lean-4",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-srihari-maruthachalam-formalizes-dynamic-time-warping-in-lean-4",
-   "title": "Srihari Maruthachalam formalizes dynamic time warping in Lean 4 with Mathlib",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2611.41065\" rel=\"noopener\">The formalization</a> of this standard dissimilarity measure for time series covers correctness of the dynamic-programming recurrence, the LB_Kim and LB_Keogh lower bounds that prune search candidates without false dismissals, and <a class=\"inl\" href=\"https://github.com/harimaruthachalam/dtw-lean\" rel=\"noopener\">an executable implementation</a> proved equal to the specification. Srihari Maruthachalam knows of no earlier formalization of dynamic time warping in a proof assistant.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.41065\">arXiv:2611.41065</a>, <a href=\"https://github.com/harimaruthachalam/dtw-lean\">harimaruthachalam/dtw-lean</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "dtw",
-    "time series",
-    "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-11-30/#2026-11-30-nathana-l-fijalkow-proves-in-lean-that-parity-games-are-polynomi",
-   "url": "https://leanweekly.news/2026-11-30/#2026-11-30-nathana-l-fijalkow-proves-in-lean-that-parity-games-are-polynomi",
-   "title": "Nathanaël Fijalkow proves in Lean that parity games are polynomial-time solvable",
-   "content_html": "<p>The final theorem states that a Turing machine computes the winner of a parity game in polynomial time, as defined in <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>. <a class=\"inl\" href=\"https://github.com/nathanael-fijalkow/ParityGamesInPtime\" rel=\"noopener\">The project</a> adds 2,150 lines on top of OpenAI's Lean development of strongly polynomial linear programming, skipping the paper's main Theorem 11 (the games theorem) for a shorter route.</p><p>Sources: <a href=\"https://github.com/nathanael-fijalkow/ParityGamesInPtime\">nathanael-fijalkow/ParityGamesInPtime</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "parity games",
-    "complexity",
-    "openai"
    ]
   }
  ]

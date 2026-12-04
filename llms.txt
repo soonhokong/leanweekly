@@ -4,6 +4,17 @@
 
 ## Latest items
 
+- [Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun): AI and formalization, 2026-12-02
+- [GitHub user apgoucher publishes Lean proof equating the Z₂ and BM4 ordinals](https://leanweekly.news/2026-12-04/#2026-12-04-github-user-apgoucher-publishes-lean-proof-equating-the-z-and-bm): AI and formalization, 2026-12-04
+- [Columbia University and CertiK researchers find 66 GPU kernel bugs with TensorLean](https://leanweekly.news/2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu): Verification, 2026-12-04
+- [Wenqi Zhu and coauthors resolve Blekherman–Dunbar–Sinn conjecture with Lean-checked proof](https://leanweekly.news/2026-12-04/#2026-12-04-wenqi-zhu-and-coauthors-resolve-blekherman-dunbar-sinn-conjectur): AI and formalization, 2026-12-03
+- [Carlo Perassi registers a Lean proof of Baker's theorem with Palomar](https://leanweekly.news/2026-12-04/#2026-12-04-carlo-perassi-registers-a-lean-proof-of-baker-s-theorem-with-pal): AI and formalization, 2026-12-04
+- [Wenji Fang and co-authors present LeanHardware for verifying LLM-generated Verilog in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-wenji-fang-and-co-authors-present-leanhardware-for-verifying-llm): Verification, 2026-12-03
+- [Quietus uses Lean to find 32 DMA violations in Linux and Zephyr](https://leanweekly.news/2026-12-04/#2026-12-04-quietus-uses-lean-to-find-32-dma-violations-in-linux-and-zephyr): Verification, 2026-12-03
+- [Hiroki Fukui audits four open-source dive planners with Lean-proved theorems](https://leanweekly.news/2026-12-04/#2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro): Verification, 2026-12-03
+- [François Garillot formalizes zero-knowledge results for STARKs in Lean 4](https://leanweekly.news/2026-12-04/#2026-12-04-fran-ois-garillot-formalizes-zero-knowledge-results-for-starks-i): Verification, 2026-12-04
+- [MedLean uses Lean 4 to audit LLM cancer care plans against guidelines](https://leanweekly.news/2026-12-04/#2026-12-04-medlean-uses-lean-4-to-audit-llm-cancer-care-plans-against-guide): Verification, 2026-12-03
+- [Petr Sosík shows catalytic P systems with one catalyst are computationally complete](https://leanweekly.news/2026-12-04/#2026-12-04-petr-sos-k-shows-catalytic-p-systems-with-one-catalyst-are-compu): Papers and events, 2026-12-02
 - [AI models prove in Lean that the turnpike problem is in P](https://leanweekly.news/2026-12-03/#2026-12-03-ai-models-prove-in-lean-that-the-turnpike-problem-is-in-p): AI and formalization, 2026-12-03
 - [David Roe formalizes a presentation of the absolute Galois group of Q_2](https://leanweekly.news/2026-12-03/#2026-12-03-david-roe-formalizes-a-presentation-of-the-absolute-galois-group): AI and formalization, 2026-12-03
 - [Tripp Lyons publishes Recube, a GameCube recompiler written and proved in Lean](https://leanweekly.news/2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p): Verification, 2026-12-03
@@ -93,20 +104,10 @@
 - [Scott Aaronson says AI companies back up proof claims with Lean certificates](https://leanweekly.news/2026-11-28/#2026-11-28-scott-aaronson-says-ai-companies-back-up-proof-claims-with-lean): Papers and events, 2026-11-25
 - [Paper finds the AJ conjecture fails for Whitehead doubles of torus knots](https://leanweekly.news/2026-11-28/#2026-11-28-paper-finds-the-aj-conjecture-fails-for-whitehead-doubles-of-tor): Papers and events, 2026-11-18
 - [Christopher Albert, Johanna Moser and Maximilian Philipp prove Stafford's 1978 conjecture](https://leanweekly.news/2026-11-28/#2026-11-28-christopher-albert-johanna-moser-and-maximilian-philipp-prove-st): Papers and events, 2026-11-18
-- [Huayi Chen and Yijun Yuan prove the Bost tensor semistability conjecture](https://leanweekly.news/2026-11-28/#2026-11-28-huayi-chen-and-yijun-yuan-prove-the-bost-tensor-semistability-co): Papers and events, 2026-11-21
-- [Vian Robotin and coauthors show limits of TEE-enabled fair blockchain transaction ordering](https://leanweekly.news/2026-11-28/#2026-11-28-vian-robotin-and-coauthors-show-limits-of-tee-enabled-fair-block): Papers and events, 2026-11-23
-- [GPT-6.2 models solve an open parabolic Carleson operator problem in Lean](https://leanweekly.news/2026-11-28/#2026-11-28-gpt-6-2-models-solve-an-open-parabolic-carleson-operator-problem): AI and formalization, 2026-11-28
-- [Robert D. Barish refutes Dürer's conjecture with a computer-assisted Lean 4 proof](https://leanweekly.news/2026-11-27/#2026-11-27-robert-d-barish-refutes-d-rer-s-conjecture-with-a-computer-assis): AI and formalization, 2026-11-27
-- [Yaoling Yang formalizes the existence part of Zauner's conjecture in Lean](https://leanweekly.news/2026-11-26/#2026-11-26-yaoling-yang-formalizes-the-existence-part-of-zauner-s-conjectur): AI and formalization, 2026-11-26
-- [Anthropic researchers and Claude shorten a Lean proof of the Riemann Hypothesis](https://leanweekly.news/2026-11-25/#2026-11-25-anthropic-researchers-and-claude-shorten-a-lean-proof-of-the-rie): AI and formalization, 2026-11-25
-- [Intrinsic Technologies verifies ten RustCrypto crates' compiled code against Lean specifications](https://leanweekly.news/2026-11-24/#2026-11-24-intrinsic-technologies-verifies-ten-rustcrypto-crates-compiled-c): Verification, 2026-11-24
-- [AI agents formalize the proof of Tadeusz Iwaniec's 1982 conjecture in Lean](https://leanweekly.news/2026-11-24/#2026-11-24-ai-agents-formalize-the-proof-of-tadeusz-iwaniec-s-1982-conjectu): AI and formalization, 2026-11-24
-- [OpenAI publishes preprint and Lean proof claiming VP and VNP differ](https://leanweekly.news/2026-11-24/#2026-11-24-openai-publishes-preprint-and-lean-proof-claiming-vp-and-vnp-dif): AI and formalization, 2026-11-24
-- [Anthropic posts claimed VP ≠ VNP proof by Claude, formalized in Lean](https://leanweekly.news/2026-11-24/#2026-11-24-anthropic-posts-claimed-vp-vnp-proof-by-claude-formalized-in-lea): AI and formalization, 2026-11-24
-- [Leo de Moura is part of 3Blue1Brown's Riemann Hypothesis video](https://leanweekly.news/2026-11-22/#2026-11-22-leo-de-moura-is-part-of-3blue1brown-s-riemann-hypothesis-video): Papers and events, 2026-11-21
 
 ## Weeks (Friday to Thursday)
 
+- [Lean news, Dec 4 to Dec 10, 2026](https://leanweekly.news/week/2026-12-10/)
 - [Lean news, Nov 27 to Dec 3, 2026](https://leanweekly.news/week/2026-12-03/)
 - [Lean news, Nov 20 to Nov 26, 2026](https://leanweekly.news/week/2026-11-26/)
 - [Lean news, Nov 13 to Nov 19, 2026](https://leanweekly.news/week/2026-11-19/)
@@ -147,6 +148,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 4, 2026](https://leanweekly.news/2026-12-04/items.md)
 - [Published Dec 3, 2026](https://leanweekly.news/2026-12-03/items.md)
 - [Published Dec 2, 2026](https://leanweekly.news/2026-12-02/items.md)
 - [Published Dec 1, 2026](https://leanweekly.news/2026-12-01/items.md)
