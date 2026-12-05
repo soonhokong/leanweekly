@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Scott Armstrong and Ahmed Bou-Rabee formalize a wave turbulence theorem in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence): AI and formalization, 2026-12-04
 - [Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun): AI and formalization, 2026-12-02
 - [GitHub user apgoucher publishes Lean proof equating the Z₂ and BM4 ordinals](https://leanweekly.news/2026-12-04/#2026-12-04-github-user-apgoucher-publishes-lean-proof-equating-the-z-and-bm): AI and formalization, 2026-12-04
 - [Columbia University and CertiK researchers find 66 GPU kernel bugs with TensorLean](https://leanweekly.news/2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu): Verification, 2026-12-04
@@ -103,7 +104,6 @@
 - [Kevin Bogner shows linear entanglement suffices for f-routing, with a Lean formalization](https://leanweekly.news/2026-11-28/#2026-11-28-kevin-bogner-shows-linear-entanglement-suffices-for-f-routing-wi): Papers and events, 2026-11-23
 - [Scott Aaronson says AI companies back up proof claims with Lean certificates](https://leanweekly.news/2026-11-28/#2026-11-28-scott-aaronson-says-ai-companies-back-up-proof-claims-with-lean): Papers and events, 2026-11-25
 - [Paper finds the AJ conjecture fails for Whitehead doubles of torus knots](https://leanweekly.news/2026-11-28/#2026-11-28-paper-finds-the-aj-conjecture-fails-for-whitehead-doubles-of-tor): Papers and events, 2026-11-18
-- [Christopher Albert, Johanna Moser and Maximilian Philipp prove Stafford's 1978 conjecture](https://leanweekly.news/2026-11-28/#2026-11-28-christopher-albert-johanna-moser-and-maximilian-philipp-prove-st): Papers and events, 2026-11-18
 
 ## Weeks (Friday to Thursday)
 

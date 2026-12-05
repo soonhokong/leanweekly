@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 3</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-30">Nov 30</time><button class="copy" type="button" hidden data-link="../../2026-12-01/#2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Konstantinos Karagiannis machine-checks Grover attack costs on AES and SHA-2 in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.41529" rel="noopener">The paper</a>, built on DeepMind's Lean 4 formal-quantum-computation library, bounds Grover search costs when a depth cap (NIST's MAXDEPTH) forces attackers to parallelise, and shows recent AI-discovered parallel-search protocols give no gain for single-target key search. It verifies the Boyar-Peralta AES S-box against the FIPS-197 table on all 256 inputs; no proof uses sorry.</p>
+    <figure class="media media-paper"><img src="../../assets/img/397f89e88cd849c4-480.webp" srcset="../../assets/img/397f89e88cd849c4-480.webp 480w, ../../assets/img/397f89e88cd849c4-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.41529" rel="noopener">arXiv:2611.41529</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -248,16 +258,6 @@
     <h2 class="card-title">Nick (@nil-commits) posts unconditional Lean 4 proof of bounded prime gaps</h2>
     <p class="card-text">The <a class="inl" href="https://github.com/nil-commits/maynardlean4" rel="noopener">maynardlean4 repository</a> proves the Polymath8b / Maynard-Tao theorem: for every number N, there are two primes larger than N that differ by at most 246. The proof reuses Axiom Math's PrimeGapsLib unmodified, depends only on Lean's three standard axioms, and was verified by Lean's official kernel and the independent Rust kernel <a class="inl" href="https://github.com/ammkrn/nanoda_lib" rel="noopener">nanoda</a>.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/nil-commits/maynardlean4" rel="noopener">nil-commits/maynardlean4</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/maynardlean4.3A.20Unconditional.20bounded.20prime.20gaps.20.28H.20.3D.20246.29/with/642744565" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-11-28-jin-cheng-guu-formalizes-the-moonshine-conjecture-in-lean">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-20">Nov 20</time><button class="copy" type="button" hidden data-link="../../2026-11-28/#2026-11-28-jin-cheng-guu-formalizes-the-moonshine-conjecture-in-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Jin-Cheng Guu formalizes the Moonshine Conjecture in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/jcguu95/moonshine-conjecture" rel="noopener">The project</a> connects the VOA repository with AxiomMath's CFSG repository to formalize a vertex operator algebra with graded character equal to the j-invariant minus 744 and automorphism group isomorphic to the Monster group. <a class="inl" href="https://arxiv.org/abs/2611.27001" rel="noopener">Jin-Cheng Guu's paper</a> argues that trusting kernel checks alone accumulates &quot;semantic debt&quot;: definitions with unchecked mathematical interpretations reused as foundations.</p>
-    <figure class="media media-paper"><img src="../../assets/img/3860e8cbf1f64dc6-480.webp" srcset="../../assets/img/3860e8cbf1f64dc6-480.webp 480w, ../../assets/img/3860e8cbf1f64dc6-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.27001" rel="noopener">arXiv:2611.27001</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/jcguu95/moonshine-conjecture" rel="noopener">jcguu95/moonshine-conjecture</a></p>
   </div>
 </article>
 </div>

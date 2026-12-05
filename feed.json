@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence",
+   "url": "https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence",
+   "title": "Scott Armstrong and Ahmed Bou-Rabee formalize a wave turbulence theorem in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/scottnarmstrong/WaveTurbulence-dev\" rel=\"noopener\">The code</a>, written by AI agents, proves Yu Deng and Zaher Hani's Theorem 1.1 for the full range of its scaling exponent (linking box size to nonlinearity strength), formalizing everything the proof relies on. For exponents of at most 1/2, the printed proof uses a false counting proposition; <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000014&amp;version=1\" rel=\"noopener\">the formalization</a> proves a repaired argument.</p><p>Sources: <a href=\"https://github.com/scottnarmstrong/WaveTurbulence-dev\">scottnarmstrong/WaveTurbulence-dev</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000014&amp;version=1\">palomar-registry.org</a></p>",
+   "date_published": "2026-12-04T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "ai agents",
+    "wave turbulence",
+    "mathlib"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun",
    "url": "https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun",
    "title": "Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean",
@@ -640,19 +653,6 @@
     "llm agents",
     "x86-64",
     "kraken"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-zhao-yun-chen-and-coauthors-verify-quantum-oracle-bindings-in-le",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-zhao-yun-chen-and-coauthors-verify-quantum-oracle-bindings-in-le",
-   "title": "Zhao-Yun Chen and coauthors verify quantum oracle bindings in Lean",
-   "content_html": "<p>Oracle-based quantum algorithms are proved correct before oracle implementations are chosen (late binding). <a class=\"inl\" href=\"https://paperswithlean.com/paper/2611.36277.html\" rel=\"noopener\">The paper</a> proves in Lean that an accepted binding transfers the caller's proof when implementations meet public matrix contracts and return private workspace to zero; the accompanying <a class=\"inl\" href=\"https://github.com/quantum-atlas-ai/OracqVerify\" rel=\"noopener\">OracqVerify checker</a> is demonstrated on Grover search, with checks scaling to 4,096 iterations.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2611.36277.html\">paperswithlean.com</a>, <a href=\"https://github.com/quantum-atlas-ai/OracqVerify\">quantum-atlas-ai/OracqVerify</a></p>",
-   "date_published": "2026-11-26T12:00:00Z",
-   "tags": [
-    "Verification",
-    "quantum computing",
-    "program verification",
-    "paper"
    ]
   }
  ]

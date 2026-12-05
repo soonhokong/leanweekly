@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Scott Armstrong and Ahmed Bou-Rabee formalize a wave turbulence theorem in Lean</title>
+<link>https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/scottnarmstrong/WaveTurbulence-dev" rel="noopener"&gt;The code&lt;/a&gt;, written by AI agents, proves Yu Deng and Zaher Hani's Theorem 1.1 for the full range of its scaling exponent (linking box size to nonlinearity strength), formalizing everything the proof relies on. For exponents of at most 1/2, the printed proof uses a false counting proposition; &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000014&amp;amp;version=1" rel="noopener"&gt;the formalization&lt;/a&gt; proves a repaired argument.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/scottnarmstrong/WaveTurbulence-dev"&gt;scottnarmstrong/WaveTurbulence-dev&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000014&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean</title>
 <link>https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun</link>
@@ -398,14 +406,6 @@
 <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;The agents wrote &lt;a class="inl" href="https://github.com/kiranandcode/fastest-fizzbuzz" rel="noopener"&gt;buzzsaw&lt;/a&gt;, 1,053 lines of x86-64 assembly, and proved the binary correct; it prints FizzBuzz at 336 GB/s on a Ryzen 9 9950X, against the 224 GB/s human record. The proof trusts Kraken's x86-64 instruction semantics plus an agent-ported encoding of x86-TSO (the standard model of x86 multiprocessors) and the Linux pipe.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://kirancodes.me/posts/log-fizzbuzz-frontier.html"&gt;kirancodes.me&lt;/a&gt;, &lt;a href="https://github.com/kiranandcode/fastest-fizzbuzz"&gt;kiranandcode/fastest-fizzbuzz&lt;/a&gt;, &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Fastest.20Fizzbuzz.3A.20Case.20Study.20in.20Verified.20Super.20Optimization/with/645294989"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Zhao-Yun Chen and coauthors verify quantum oracle bindings in Lean</title>
-<link>https://leanweekly.news/2026-12-01/#2026-12-01-zhao-yun-chen-and-coauthors-verify-quantum-oracle-bindings-in-le</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-01/#2026-12-01-zhao-yun-chen-and-coauthors-verify-quantum-oracle-bindings-in-le</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;Oracle-based quantum algorithms are proved correct before oracle implementations are chosen (late binding). &lt;a class="inl" href="https://paperswithlean.com/paper/2611.36277.html" rel="noopener"&gt;The paper&lt;/a&gt; proves in Lean that an accepted binding transfers the caller's proof when implementations meet public matrix contracts and return private workspace to zero; the accompanying &lt;a class="inl" href="https://github.com/quantum-atlas-ai/OracqVerify" rel="noopener"&gt;OracqVerify checker&lt;/a&gt; is demonstrated on Grover search, with checks scaling to 4,096 iterations.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://paperswithlean.com/paper/2611.36277.html"&gt;paperswithlean.com&lt;/a&gt;, &lt;a href="https://github.com/quantum-atlas-ai/OracqVerify"&gt;quantum-atlas-ai/OracqVerify&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

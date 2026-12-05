@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-02">Dec 2</time><button class="copy" type="button" hidden data-link="../../2026-12-02/#2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Step 5 model writes Lean proofs for an unpublished Möbius disjointness manuscript</h2>
+    <p class="card-text">An internal version of Step 5 proved the manuscript's main result, a Möbius disjointness theorem for skew products on the Heisenberg nilmanifold: along every orbit, continuous functions are asymptotically uncorrelated with the Möbius function. The <a class="inl" href="https://github.com/stepfun-ai/mobius-disjointness" rel="noopener">stepfun-ai repository</a> assumes seven hypotheses without proof, and the Lean <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a> confirmed the proofs establish exactly the stated theorems.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/stepfun-ai/mobius-disjointness" rel="noopener">stepfun-ai/mobius-disjointness</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -257,16 +266,6 @@
     <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.40661" rel="noopener">CoreFi</a>, derived from Communicating Sequential Processes, models bounded shared-memory channels and is instantiated on the verified microkernel seL4 and its MicroKit framework. The <a class="inl" href="https://github.com/fiducia-lang/fidus" rel="noopener">Apache-licensed Lean 4 proofs</a>, built on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> and <a class="inl" href="https://github.com/leanprover/cslib" rel="noopener">CSLib</a> with a coding agent's help, show every well-formed system (acyclic dependencies, partitioned guarded choices) is deadlock-free and deterministic.</p>
     <figure class="media media-paper"><img src="../../assets/img/cecca677f8d9549e-480.webp" srcset="../../assets/img/cecca677f8d9549e-480.webp 480w, ../../assets/img/cecca677f8d9549e-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.40661" rel="noopener">arXiv:2611.40661</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/fiducia-lang/fidus" rel="noopener">fiducia-lang/fidus</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-30">Nov 30</time><button class="copy" type="button" hidden data-link="../../2026-12-01/#2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Konstantinos Karagiannis machine-checks Grover attack costs on AES and SHA-2 in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.41529" rel="noopener">The paper</a>, built on DeepMind's Lean 4 formal-quantum-computation library, bounds Grover search costs when a depth cap (NIST's MAXDEPTH) forces attackers to parallelise, and shows recent AI-discovered parallel-search protocols give no gain for single-target key search. It verifies the Boyar-Peralta AES S-box against the FIPS-197 table on all 256 inputs; no proof uses sorry.</p>
-    <figure class="media media-paper"><img src="../../assets/img/397f89e88cd849c4-480.webp" srcset="../../assets/img/397f89e88cd849c4-480.webp 480w, ../../assets/img/397f89e88cd849c4-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.41529" rel="noopener">arXiv:2611.41529</a></p>
   </div>
 </article>
 </div>
