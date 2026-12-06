@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor",
+   "url": "https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor",
+   "title": "Google DeepMind releases AI-generated Lean formalizations of more than 20,000 papers",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/google-deepmind/formal-papers/blob/main/README.md\" rel=\"noopener\">Formal Papers</a> splits the mathematics and computer science works by publication period into repositories such as <a class=\"inl\" href=\"https://github.com/google-deepmind/formal-papers-2024\" rel=\"noopener\">formal-papers-2024</a>, all built on PaperLib, a shared library on top of <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and other libraries. Lean's kernel checks every proof, but Google DeepMind says to expect mistakes: definitions and theorem statements can diverge from the intended mathematics.</p><p>Sources: <a href=\"https://github.com/google-deepmind/formal-papers/blob/main/README.md\">google-deepmind/formal-papers</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Formal.20Papers/with/647413073\">leanprover.zulipchat.com</a>, <a href=\"https://google-deepmind.github.io/formal-papers\">google-deepmind.github.io</a>, <a href=\"https://github.com/google-deepmind/formal-papers-2024\">google-deepmind/formal-papers-2024</a>, <a href=\"https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/\">officechai.com</a></p>",
+   "date_published": "2026-12-05T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "autoformalization",
+    "deepmind",
+    "paperlib"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence",
    "url": "https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence",
    "title": "Scott Armstrong and Ahmed Bou-Rabee formalize a wave turbulence theorem in Lean",
@@ -640,19 +653,6 @@
     "quantum",
     "cryptography",
     "aes"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea",
-   "title": "Kiran Gopinathan's LLM agents build a Lean-verified FizzBuzz beating the human record",
-   "content_html": "<p>The agents wrote <a class=\"inl\" href=\"https://github.com/kiranandcode/fastest-fizzbuzz\" rel=\"noopener\">buzzsaw</a>, 1,053 lines of x86-64 assembly, and proved the binary correct; it prints FizzBuzz at 336 GB/s on a Ryzen 9 9950X, against the 224 GB/s human record. The proof trusts Kraken's x86-64 instruction semantics plus an agent-ported encoding of x86-TSO (the standard model of x86 multiprocessors) and the Linux pipe.</p><p>Sources: <a href=\"https://kirancodes.me/posts/log-fizzbuzz-frontier.html\">kirancodes.me</a>, <a href=\"https://github.com/kiranandcode/fastest-fizzbuzz\">kiranandcode/fastest-fizzbuzz</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Fastest.20Fizzbuzz.3A.20Case.20Study.20in.20Verified.20Super.20Optimization/with/645294989\">leanprover.zulipchat.com</a></p>",
-   "date_published": "2026-12-01T12:00:00Z",
-   "tags": [
-    "Verification",
-    "llm agents",
-    "x86-64",
-    "kraken"
    ]
   }
  ]
