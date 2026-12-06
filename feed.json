@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit",
+   "url": "https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit",
+   "title": "Peter Scholze announces a Lean proof of resolution of singularities",
+   "content_html": "<p>Peter Scholze wrote in the <a class=\"inl\" href=\"https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/Resolution.20of.20Singularities/with/647558040\" rel=\"noopener\">#General announcements channel</a> on the <a class=\"inl\" href=\"https://leanprover.zulipchat.com/\" rel=\"noopener\">Lean Zulip</a> that there is a Lean proof of resolution of singularities in positive and mixed characteristic, linking to a page at math.ias.edu. Kevin Buzzard pointed to a discussion thread in the #general channel.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/Resolution.20of.20Singularities/with/647558040\">leanprover.zulipchat.com</a></p>",
+   "date_published": "2026-12-06T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "resolution of singularit",
+    "mathematics"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor",
    "url": "https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor",
    "title": "Google DeepMind releases AI-generated Lean formalizations of more than 20,000 papers",
@@ -640,19 +653,6 @@
     "embedded systems",
     "sel4",
     "coding agents"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a",
-   "title": "Konstantinos Karagiannis machine-checks Grover attack costs on AES and SHA-2 in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2611.41529\" rel=\"noopener\">The paper</a>, built on DeepMind's Lean 4 formal-quantum-computation library, bounds Grover search costs when a depth cap (NIST's MAXDEPTH) forces attackers to parallelise, and shows recent AI-discovered parallel-search protocols give no gain for single-target key search. It verifies the Boyar-Peralta AES S-box against the FIPS-197 table on all 256 inputs; no proof uses sorry.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.41529\">arXiv:2611.41529</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Verification",
-    "quantum",
-    "cryptography",
-    "aes"
    ]
   }
  ]
