@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 3</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-01-daniela-kaufmann-and-pedro-saccomani-prove-multiplier-circuits-c">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-27">Nov 27</time><button class="copy" type="button" hidden data-link="../../2026-12-01/#2026-12-01-daniela-kaufmann-and-pedro-saccomani-prove-multiplier-circuits-c" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Daniela Kaufmann and Pedro Saccomani prove multiplier circuits correct in Lean</h2>
+    <p class="card-text">Checked separately, PAC (algebraic) and LRAT (SAT) certificates from multiplier verifiers AMulet2 and TalisMan2 do not establish circuit correctness. <a class="inl" href="https://arxiv.org/abs/2611.37210" rel="noopener">The paper</a> composes them into one Lean 4 correctness theorem for the circuit in the input AIGER file; all 192 AOKI multipliers with 64-bit operands are certified, each theorem checked in under seven minutes.</p>
+    <figure class="media media-paper"><img src="../../assets/img/bd4291c227df6cd6-480.webp" srcset="../../assets/img/bd4291c227df6cd6-480.webp 480w, ../../assets/img/bd4291c227df6cd6-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.37210" rel="noopener">arXiv:2611.37210</a><span class="dot" aria-hidden="true">·</span><a href="https://doi.org/10.5281/zenodo.24584511" rel="noopener">doi.org</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2611.37210.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-01-researchers-verify-the-greatgramma-grammar-constrained-decoding">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -251,15 +261,6 @@
     <h2 class="card-title">Luke Sernau shortens Levent Alpöge's claimed Lean proof of the Riemann Hypothesis</h2>
     <p class="card-text">The shorter proof, also covering the generalized Riemann Hypothesis for Dirichlet L-functions, runs about 76,000 lines in its compact edition and 300,000 in a readable one. <a class="inl" href="https://github.com/rohanarun/alpoge-rh-replay" rel="noopener">An independent replay project</a> reports that both build with Lean v4.35.0, no sorry and only the axioms propext, Classical.choice and Quot.sound; Comparator and <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a> runs are in progress.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/rohanarun/alpoge-rh-replay" rel="noopener">rohanarun/alpoge-rh-replay</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-11-28-polona-durcik-and-joris-roos-formalize-gpt-6-2-proof-of-open-par">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-26">Nov 26</time><button class="copy" type="button" hidden data-link="../../2026-11-28/#2026-11-28-polona-durcik-and-joris-roos-formalize-gpt-6-2-proof-of-open-par" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Polona Durcik and Joris Roos formalize GPT-6.2 proof of open paraproduct problem</h2>
-    <p class="card-text"><a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;version=1" rel="noopener">The theorem</a> gives Lebesgue space bounds for higher-dimensional twisted paraproducts in the full open Banach range, previously an open problem in every dimension from 2 up (the authors' 2021 paper said no bounds were known from dimension 4 up). GPT-6.2 Astra Ultra generated the proof and blueprint; GPT-6.2 Sol Light did <a class="inl" href="https://github.com/roos-j/lean-twisted" rel="noopener">the formalization</a>.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000019&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/roos-j/lean-twisted" rel="noopener">roos-j/lean-twisted</a></p>
   </div>
 </article>
 </div>

@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals",
+   "url": "https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals",
+   "title": "Wentao Li registers Lean proof that the Köthe conjecture is false",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000015&amp;version=1\" rel=\"noopener\">Palomar entry</a> gives a nil two-sided ideal and a non-nilpotent 2 × 2 matrix with entries in it; with Krempa's implications, this refutes all five forms of the conjecture stated in Formal Conjectures. It ports Tom Adamczewski's Lean proof, written by a pre-release version of GPT-6 Astra in an Epoch AI evaluation run.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000015&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/VictorLiwentao/fc-palomar-proofs\">VictorLiwentao/fc-palomar-proofs</a></p>",
+   "date_published": "2026-12-06T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "ring theory",
+    "formal conjectures",
+    "palomar"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit",
    "url": "https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit",
    "title": "Peter Scholze announces a Lean proof of resolution of singularities",
@@ -640,19 +653,6 @@
     "llm",
     "constrained-decoding",
     "automata"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-yan-liu-and-alex-potanin-formalize-corefi-a-calculus-for-embedde",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-yan-liu-and-alex-potanin-formalize-corefi-a-calculus-for-embedde",
-   "title": "Yan Liu and Alex Potanin formalize CoreFi, a calculus for embedded systems",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2611.40661\" rel=\"noopener\">CoreFi</a>, derived from Communicating Sequential Processes, models bounded shared-memory channels and is instantiated on the verified microkernel seL4 and its MicroKit framework. The <a class=\"inl\" href=\"https://github.com/fiducia-lang/fidus\" rel=\"noopener\">Apache-licensed Lean 4 proofs</a>, built on <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and <a class=\"inl\" href=\"https://github.com/leanprover/cslib\" rel=\"noopener\">CSLib</a> with a coding agent's help, show every well-formed system (acyclic dependencies, partitioned guarded choices) is deadlock-free and deterministic.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.40661\">arXiv:2611.40661</a>, <a href=\"https://github.com/fiducia-lang/fidus\">fiducia-lang/fidus</a></p>",
-   "date_published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "Verification",
-    "embedded systems",
-    "sel4",
-    "coding agents"
    ]
   }
  ]

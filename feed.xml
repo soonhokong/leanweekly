@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Wentao Li registers Lean proof that the Köthe conjecture is false</title>
+<link>https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals</guid>
+<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000015&amp;amp;version=1" rel="noopener"&gt;Palomar entry&lt;/a&gt; gives a nil two-sided ideal and a non-nilpotent 2 × 2 matrix with entries in it; with Krempa's implications, this refutes all five forms of the conjecture stated in Formal Conjectures. It ports Tom Adamczewski's Lean proof, written by a pre-release version of GPT-6 Astra in an Epoch AI evaluation run.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000015&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/VictorLiwentao/fc-palomar-proofs"&gt;VictorLiwentao/fc-palomar-proofs&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Peter Scholze announces a Lean proof of resolution of singularities</title>
 <link>https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit</guid>
@@ -398,14 +406,6 @@
 <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;Grammar-constrained decoding restricts a language model's next-token choices so its output remains extendable to a string accepted by a user-provided grammar. Manu Bhat, Arnav Dandu, Kanghee Park, and Loris D'Antoni prove &lt;a class="inl" href="https://arxiv.org/abs/2611.38514" rel="noopener"&gt;GreatGramma's executable checker&lt;/a&gt; sound and complete under explicit assumptions, and the formalization found an end-of-stream bug in the published lexer construction.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.38514"&gt;arXiv:2611.38514&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Yan Liu and Alex Potanin formalize CoreFi, a calculus for embedded systems</title>
-<link>https://leanweekly.news/2026-12-01/#2026-12-01-yan-liu-and-alex-potanin-formalize-corefi-a-calculus-for-embedde</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-01/#2026-12-01-yan-liu-and-alex-potanin-formalize-corefi-a-calculus-for-embedde</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2611.40661" rel="noopener"&gt;CoreFi&lt;/a&gt;, derived from Communicating Sequential Processes, models bounded shared-memory channels and is instantiated on the verified microkernel seL4 and its MicroKit framework. The &lt;a class="inl" href="https://github.com/fiducia-lang/fidus" rel="noopener"&gt;Apache-licensed Lean 4 proofs&lt;/a&gt;, built on &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and &lt;a class="inl" href="https://github.com/leanprover/cslib" rel="noopener"&gt;CSLib&lt;/a&gt; with a coding agent's help, show every well-formed system (acyclic dependencies, partitioned guarded choices) is deadlock-free and deterministic.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.40661"&gt;arXiv:2611.40661&lt;/a&gt;, &lt;a href="https://github.com/fiducia-lang/fidus"&gt;fiducia-lang/fidus&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
