@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar",
+   "url": "https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar",
+   "title": "Levent Alpöge produces Lean counterexample to smooth 4D Poincaré conjecture with Claude",
+   "content_html": "<p>Levent Alpöge produced the code at Anthropic using an internal version of Claude; a group of topologists posted it in <a class=\"inl\" href=\"https://github.com/manolesc/ExoticFourSphere\" rel=\"noopener\">Ciprian Manolescu's GitHub repository</a> with a Claude-produced outline and full write-up that the group does not yet claim to understand. Like OpenAI's monopole argument, the approach uses monopoles but constructs the exotic 4-sphere differently.</p><p>Sources: <a href=\"https://github.com/manolesc/ExoticFourSphere\">manolesc/ExoticFourSphere</a></p>",
+   "date_published": "2026-12-08T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "claude",
+    "topology",
+    "poincaré conjecture"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals",
    "url": "https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals",
    "title": "Wentao Li registers Lean proof that the Köthe conjecture is false",
@@ -640,19 +653,6 @@
     "hardware",
     "sat",
     "certificates"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-01/#2026-12-01-researchers-verify-the-greatgramma-grammar-constrained-decoding",
-   "url": "https://leanweekly.news/2026-12-01/#2026-12-01-researchers-verify-the-greatgramma-grammar-constrained-decoding",
-   "title": "Researchers verify the GreatGramma grammar-constrained decoding algorithm in Lean 4",
-   "content_html": "<p>Grammar-constrained decoding restricts a language model's next-token choices so its output remains extendable to a string accepted by a user-provided grammar. Manu Bhat, Arnav Dandu, Kanghee Park, and Loris D'Antoni prove <a class=\"inl\" href=\"https://arxiv.org/abs/2611.38514\" rel=\"noopener\">GreatGramma's executable checker</a> sound and complete under explicit assumptions, and the formalization found an end-of-stream bug in the published lexer construction.</p><p>Sources: <a href=\"https://arxiv.org/abs/2611.38514\">arXiv:2611.38514</a></p>",
-   "date_published": "2026-11-28T12:00:00Z",
-   "tags": [
-    "Verification",
-    "llm",
-    "constrained-decoding",
-    "automata"
    ]
   }
  ]

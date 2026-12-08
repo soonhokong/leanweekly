@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Levent Alpöge produces Lean counterexample to smooth 4D Poincaré conjecture with Claude](https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar): AI and formalization, 2026-12-08
 - [Wentao Li registers Lean proof that the Köthe conjecture is false](https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals): AI and formalization, 2026-12-06
 - [Peter Scholze announces a Lean proof of resolution of singularities](https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit): AI and formalization, 2026-12-06
 - [Google DeepMind releases AI-generated Lean formalizations of more than 20,000 papers](https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor): AI and formalization, 2026-12-05
@@ -103,7 +104,6 @@
 - [Anatoly Yakovenko publishes percolator-lean, a formally verified Solana perpetuals DEX](https://leanweekly.news/2026-11-28/#2026-11-28-anatoly-yakovenko-publishes-percolator-lean-a-formally-verified): Verification, 2026-11-28
 - [Supun Manathunga's StatClaim checks statistical claims about study designs in Lean](https://leanweekly.news/2026-11-28/#2026-11-28-supun-manathunga-s-statclaim-checks-statistical-claims-about-stu): Verification, 2026-11-23
 - [Erat Demo publishes Grounding, a Lean toolkit for reasoning over hardware models](https://leanweekly.news/2026-11-28/#2026-11-28-erat-demo-publishes-grounding-a-lean-toolkit-for-reasoning-over): Verification, 2026-11-28
-- [Marc Huisinga merges an extensible auto-formatter into Lean](https://leanweekly.news/2026-11-28/#2026-11-28-marc-huisinga-merges-an-extensible-auto-formatter-into-lean): Lean core, 2026-11-23
 
 ## Weeks (Friday to Thursday)
 
@@ -148,6 +148,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 8, 2026](https://leanweekly.news/2026-12-08/items.md)
 - [Published Dec 6, 2026](https://leanweekly.news/2026-12-06/items.md)
 - [Published Dec 4, 2026](https://leanweekly.news/2026-12-04/items.md)
 - [Published Dec 3, 2026](https://leanweekly.news/2026-12-03/items.md)

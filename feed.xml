@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Levent Alpöge produces Lean counterexample to smooth 4D Poincaré conjecture with Claude</title>
+<link>https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Levent Alpöge produced the code at Anthropic using an internal version of Claude; a group of topologists posted it in &lt;a class="inl" href="https://github.com/manolesc/ExoticFourSphere" rel="noopener"&gt;Ciprian Manolescu's GitHub repository&lt;/a&gt; with a Claude-produced outline and full write-up that the group does not yet claim to understand. Like OpenAI's monopole argument, the approach uses monopoles but constructs the exotic 4-sphere differently.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/manolesc/ExoticFourSphere"&gt;manolesc/ExoticFourSphere&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Wentao Li registers Lean proof that the Köthe conjecture is false</title>
 <link>https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;Checked separately, PAC (algebraic) and LRAT (SAT) certificates from multiplier verifiers AMulet2 and TalisMan2 do not establish circuit correctness. &lt;a class="inl" href="https://arxiv.org/abs/2611.37210" rel="noopener"&gt;The paper&lt;/a&gt; composes them into one Lean 4 correctness theorem for the circuit in the input AIGER file; all 192 AOKI multipliers with 64-bit operands are certified, each theorem checked in under seven minutes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.37210"&gt;arXiv:2611.37210&lt;/a&gt;, &lt;a href="https://doi.org/10.5281/zenodo.24584511"&gt;doi.org&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2611.37210.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Researchers verify the GreatGramma grammar-constrained decoding algorithm in Lean 4</title>
-<link>https://leanweekly.news/2026-12-01/#2026-12-01-researchers-verify-the-greatgramma-grammar-constrained-decoding</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-01/#2026-12-01-researchers-verify-the-greatgramma-grammar-constrained-decoding</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;Grammar-constrained decoding restricts a language model's next-token choices so its output remains extendable to a string accepted by a user-provided grammar. Manu Bhat, Arnav Dandu, Kanghee Park, and Loris D'Antoni prove &lt;a class="inl" href="https://arxiv.org/abs/2611.38514" rel="noopener"&gt;GreatGramma's executable checker&lt;/a&gt; sound and complete under explicit assumptions, and the formalization found an end-of-stream bug in the published lexer construction.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2611.38514"&gt;arXiv:2611.38514&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

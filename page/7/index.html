@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 7</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-11-19-julia-himmel-reimplements-lean-s-io-process-spawn-using-libuv">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-16">Nov 16</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-julia-himmel-reimplements-lean-s-io-process-spawn-using-libuv" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Julia Himmel reimplements Lean's IO.Process.spawn using libuv</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/16418" rel="noopener">The merged pull request</a> fixes a number of bugs on all platforms and makes spawning much faster in processes that use a lot of memory. In a breaking change, spawn now throws an error if the command cannot be started; previously, on POSIX platforms, spawn succeeded and the child exited with code 255.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16418" rel="noopener">lean4#16418</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-11-19-lean-s-ci-now-builds-and-tests-lean-beam-on-every-linux-run">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -248,16 +257,6 @@
     <p class="card-text"><a class="inl" href="https://www.harmonic.fun/news/aristotle-rust-verification/" rel="noopener">Aristotle</a> can prove that Rust code has no undefined behavior and does exactly what its spec says, even inside unsafe blocks (code the compiler does not check), and that C rewritten in Rust matches the original. On <a class="inl" href="https://www.harmonic.fun/aristotle/case-studies/manifest/" rel="noopener">Manifest</a>, an open-source Solana order book, Aristotle proved 28 results and found a rounding bug, since fixed.</p>
     <figure class="media"><img src="../../assets/img/0f78b5aa5e2a9cee-480.webp" srcset="../../assets/img/0f78b5aa5e2a9cee-480.webp 480w, ../../assets/img/0f78b5aa5e2a9cee-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="The title “Aristotle Expands Into Rust” in blue with the picture of the article, the date and the Harmonic logo" loading="lazy" decoding="async"><figcaption class="credit">Image: harmonic.fun</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://www.harmonic.fun/news/aristotle-rust-verification/" rel="noopener">harmonic.fun</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/Aristotle.20Agent.20is.20Now.20Live/with/640844645" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-16-okcontract-labs-releases-zean-for-proving-zig-functions-in-lean">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-16">Nov 16</time><button class="copy" type="button" hidden data-link="../../2026-11-16/#2026-11-16-okcontract-labs-releases-zean-for-proving-zig-functions-in-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">OKcontract Labs releases Zean for proving Zig functions in Lean</h2>
-    <p class="card-text">The <a class="inl" href="https://okcontract.com/blog/introducing-zean-write-zig-and-prove-it-in-lean/" rel="noopener">open-source toolkit</a> translates supported Zig functions into executable Lean models, working from Zig's analyzed intermediate representation (AIR); an included copy-loop example proves its model avoids invalid accesses and uninitialized reads. Lean checks the translated model under its stated assumptions, so the proofs do not establish correctness of the final native binary.</p>
-    <figure class="media"><img src="../../assets/img/7c6060e83c07c4b6-480.webp" srcset="../../assets/img/7c6060e83c07c4b6-480.webp 480w, ../../assets/img/7c6060e83c07c4b6-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="672" alt="Introducing Zean: Write Zig and prove it in Lean" loading="lazy" decoding="async"><figcaption class="credit">Image: okcontract.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://okcontract.com/blog/introducing-zean-write-zig-and-prove-it-in-lean/" rel="noopener">okcontract.com</a></p>
   </div>
 </article>
 </div>
