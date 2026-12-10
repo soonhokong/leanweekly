@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-08-princeton-and-rutgers-researchers-release-goedel-prover-v3-an-op">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-20">Oct 20</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-princeton-and-rutgers-researchers-release-goedel-prover-v3-an-op" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Princeton and Rutgers researchers release Goedel-Prover-V3, an open-source single-GPU Lean agent</h2>
+    <p class="card-text"><a class="inl" href="https://princeton-pli.github.io/Goedel-Prover-V3/" rel="noopener">The 27B model</a> runs locally on one 80GB GPU for proof development, using bash to search <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a>, edit proof files and run Lean. It proved 665 of 672 PutnamBench undergraduate competition problems (four attempts each) and 17 of 46 research-level ArXivLean theorems (one attempt each); the release includes model weights and inference code.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://princeton-pli.github.io/Goedel-Prover-V3/" rel="noopener">princeton-pli.github.io</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Goedel-Prover-V3/with/646924085" rel="noopener">leanprover.zulipchat.com</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-08-ai-systems-generate-lean-proof-that-microtransitive-banach-space">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -246,16 +255,6 @@
     <p class="card-text">The <a class="inl" href="https://github.com/adithya-urban/lean4-dns-compress" rel="noopener">minimal codec and message parser</a> are written in core Lean 4 with zero external Lean packages; decoding and message parsing are formally verified using leanchecker, covering termination and bounds safety. The CLI and string operations are tested using dnspython and real DNS data, and pre-built binaries are on GitHub Releases.</p>
     <figure class="media"><img src="../../assets/img/61f73941a03ce38d-480.webp" srcset="../../assets/img/61f73941a03ce38d-480.webp 480w, ../../assets/img/61f73941a03ce38d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="600" alt="Formally verified RFC 1035 DNS domain-name codec and message owner-name walker in core Lean 4 - adithya-urban/lean4-dns-compress" loading="lazy" decoding="async"><figcaption class="credit">Image: github.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/adithya-urban/lean4-dns-compress" rel="noopener">adithya-urban/lean4-dns-compress</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/lean4-dns-compress/with/648018692" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-papers" id="2026-12-08-vesa-halava-and-ville-salo-prove-four-pair-post-correspondence-u">
-  <span class="avatar" aria-hidden="true">¶</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/papers/">Papers and events</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-06">Dec 6</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-vesa-halava-and-ville-salo-prove-four-pair-post-correspondence-u" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Vesa Halava and Ville Salo prove four-pair Post Correspondence undecidability in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.09469" rel="noopener">The paper's</a> new simulation of cyclic tag systems by binary tag systems controls symbol positions so that every match in the resulting four-pair instance starts in the intended configuration, yielding undecidability for exactly four distinct pairs of nonempty binary words. The computable reduction and the undecidability theorem are formalized in Lean 4.35.0.</p>
-    <figure class="media media-paper"><img src="../../assets/img/abb2004bb05f6e88-480.webp" srcset="../../assets/img/abb2004bb05f6e88-480.webp 480w, ../../assets/img/abb2004bb05f6e88-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.09469" rel="noopener">arXiv:2612.09469</a></p>
   </div>
 </article>
 </div>

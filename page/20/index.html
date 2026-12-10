@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 20</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-07-23-lean4web-enables-deflate-compression-for-large-websocket-message">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-16">Jul 16</time><button class="copy" type="button" hidden data-link="../../2026-07-23/#2026-07-23-lean4web-enables-deflate-compression-for-large-websocket-message" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">lean4web enables deflate compression for large websocket messages</h2>
+    <p class="card-text">A <a class="inl" href="https://github.com/leanprover-community/lean4web/pull/133" rel="noopener">merged pull request</a> by Jason (@jcreedcmu) enables per-message deflate compression for messages larger than 16MB in the websocket server behind lean4web, aiming to improve responsiveness of <a class="inl" href="https://live.lean-lang.org/" rel="noopener">live.lean-lang.org</a>. Full completions with <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> imported produce 20-40MB jsonrpc responses, which compress by a factor of 8-9x.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover-community/lean4web/pull/133" rel="noopener">lean4web#133</a></p>
+  </div>
+</article>
 <article class="card c-papers" id="2026-07-23-son-ho-speaks-at-the-3rd-lean-in-munich-meetup">
   <span class="avatar" aria-hidden="true">¶</span>
   <div class="card-main">
@@ -241,15 +250,6 @@
     <h2 class="card-title">Lean enables respectTransparency.types by default, a breaking change</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13895" rel="noopener">Paul Reichert's merged pull request</a> makes Lean compare metavariable types at implicit transparency instead of default, building on Kim Morrison's <a class="inl" href="https://github.com/leanprover/lean4/pull/13637" rel="noopener">split of transparency into implicit and instances levels</a> (merged on 2026-06-19). Some lemmas may stop applying in simp or <a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a>; set_option backward.isDefEq.respectTransparency.types false restores the old behavior.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13895" rel="noopener">lean4#13895</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13637" rel="noopener">lean4#13637</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-06-25-sebastian-ullrich-speeds-up-lean-s-test-suite-with-shared-header">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-06-20">Jun 20</time><button class="copy" type="button" hidden data-link="../../2026-06-25/#2026-06-25-sebastian-ullrich-speeds-up-lean-s-test-suite-with-shared-header" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Ullrich speeds up Lean's test suite with shared header snapshots</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14077" rel="noopener">A merged pull request</a> lets about 389 elab tests that use <code>import Lean</code> reuse one pre-built snapshot, cutting CPU time by 26.0% (2222 s to 1645 s), with CI test wall-clock speedups of about 10-40% depending on platform. Related pull requests speed up <code>.olean</code> and snapshot serialization, one cutting snapshot save time by about 28%.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14077" rel="noopener">lean4#14077</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14109" rel="noopener">lean4#14109</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14122" rel="noopener">lean4#14122</a></p>
   </div>
 </article>
 </div>

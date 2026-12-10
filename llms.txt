@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Google Research releases Gemini-assisted Lean 4 proof of symmetric q-stability conjecture](https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr): AI and formalization, 2026-12-09
 - [Google DeepMind researchers use Gemini agents to prove open conjectures in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj): AI and formalization, 2026-12-09
 - [Rory Stolzenberg posts Claude-produced, Lean-checked proof of the sausage conjecture](https://leanweekly.news/2026-12-09/#2026-12-09-rory-stolzenberg-posts-claude-produced-lean-checked-proof-of-the): AI and formalization, 2026-12-07
 - [Amar Deep Sarkar proves analytic capacity is subadditive, with a Lean formalization](https://leanweekly.news/2026-12-09/#2026-12-09-amar-deep-sarkar-proves-analytic-capacity-is-subadditive-with-a): AI and formalization, 2026-12-08
@@ -103,7 +104,6 @@
 - [Anatoly Yakovenko publishes a Lean-verified JIT compiler for Solana sBPF](https://leanweekly.news/2026-12-01/#2026-12-01-anatoly-yakovenko-publishes-a-lean-verified-jit-compiler-for-sol): Verification, 2026-12-01
 - [Hugo Cardoso releases SABRINA, a kernel-verified OWL 2 DL reasoner in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-hugo-cardoso-releases-sabrina-a-kernel-verified-owl-2-dl-reasone): Verification, 2026-12-01
 - [Nanyang Technological University's LEAP checks robot actions against Lean specifications before execution](https://leanweekly.news/2026-12-01/#2026-12-01-nanyang-technological-university-s-leap-checks-robot-actions-aga): Verification, 2026-11-26
-- [Dominik Mascherbauer and Bernhard K. Aichernig verify an L* implementation in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-dominik-mascherbauer-and-bernhard-k-aichernig-verify-an-l-implem): Verification, 2026-11-26
 
 ## Weeks (Friday to Thursday)
 

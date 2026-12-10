@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 19</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-08-15-guide-explains-how-to-validate-and-report-lean-kernel-soundness">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-15">Aug 15</time><button class="copy" type="button" hidden data-link="../../2026-08-15/#2026-08-15-guide-explains-how-to-validate-and-report-lean-kernel-soundness" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Guide explains how to validate and report Lean kernel soundness bugs</h2>
+    <p class="card-text">A &quot;<a class="inl" href="https://hackmd.io/@f6l0w8kXTciyFFqVRXVh5A/rJActgtIMx" rel="noopener">Kernel bug hunt</a>&quot; document explains what counts as a Lean kernel soundness bug and how to validate a candidate before reporting it, using lake check, <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a> (the validation tool) or its web interface. Starting with Lean v4.35.0, the distribution bundles four additional kernels, two of them formally verified.</p>
+    <figure class="media"><img src="../../assets/img/155f46d5e27bbc17-480.webp" srcset="../../assets/img/155f46d5e27bbc17-480.webp 480w, ../../assets/img/155f46d5e27bbc17-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Kernel bug hunt - HackMD" loading="lazy" decoding="async"><figcaption class="credit">Image: hackmd.io</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://hackmd.io/@f6l0w8kXTciyFFqVRXVh5A/rJActgtIMx" rel="noopener">hackmd.io</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-08-15-sebastian-graf-extends-lean-s-def-contracts-and-vcgen-loop-verif">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -243,15 +253,6 @@
     <h2 class="card-title">Leo de Moura merges grind discharger support for Sym.simp and three fixes</h2>
     <p class="card-text">Leo de Moura <a class="inl" href="https://github.com/leanprover/lean4/pull/14425" rel="noopener">merged pull requests</a> letting <a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a> discharge hypotheses in conditional Sym.simp theorems, preventing grind timeouts on definitional equality checks for match-expression conditions, fixing a canonicalizer bug that made grind miss valid contradictions, and fixing grind dropping E-matching theorems from custom grind attributes.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14425" rel="noopener">lean4#14425</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14444" rel="noopener">lean4#14444</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14439" rel="noopener">lean4#14439</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14426" rel="noopener">lean4#14426</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-07-23-lean4web-enables-deflate-compression-for-large-websocket-message">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-16">Jul 16</time><button class="copy" type="button" hidden data-link="../../2026-07-23/#2026-07-23-lean4web-enables-deflate-compression-for-large-websocket-message" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">lean4web enables deflate compression for large websocket messages</h2>
-    <p class="card-text">A <a class="inl" href="https://github.com/leanprover-community/lean4web/pull/133" rel="noopener">merged pull request</a> by Jason (@jcreedcmu) enables per-message deflate compression for messages larger than 16MB in the websocket server behind lean4web, aiming to improve responsiveness of <a class="inl" href="https://live.lean-lang.org/" rel="noopener">live.lean-lang.org</a>. Full completions with <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> imported produce 20-40MB jsonrpc responses, which compress by a factor of 8-9x.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover-community/lean4web/pull/133" rel="noopener">lean4web#133</a></p>
   </div>
 </article>
 </div>

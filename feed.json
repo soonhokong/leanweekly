@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr",
+   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr",
+   "title": "Google Research releases Gemini-assisted Lean 4 proof of symmetric q-stability conjecture",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/google-research/symmetric-q-stability-lean\" rel=\"noopener\">The proof</a> covers balanced functions on the discrete cube for every exponent q from 1/2 to 9 and formalizes the main results of a paper by Adel Javanmard, Vahab Mirrokni and David P. Woodruff. Its 1,781,952,636 lines are mostly machine-generated numerical certificates checked by Lean's kernel.</p><p>Sources: <a href=\"https://github.com/google-research/symmetric-q-stability-lean\">google-research/symmetric-q-stability-lean</a>, <a href=\"https://x.com/AlexKontorovich/status/2130839586737680746\">@AlexKontorovich on X</a></p>",
+   "date_published": "2026-12-09T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "gemini",
+    "google research"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj",
    "url": "https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj",
    "title": "Google DeepMind researchers use Gemini agents to prove open conjectures in Lean",
@@ -640,19 +653,6 @@
     "approximation algorithms",
     "complexity theory",
     "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-08/#2026-12-08-kevin-hartnett-s-book-the-proof-in-the-code-tells-lean-s-story",
-   "url": "https://leanweekly.news/2026-12-08/#2026-12-08-kevin-hartnett-s-book-the-proof-in-the-code-tells-lean-s-story",
-   "title": "Kevin Hartnett's book The Proof in the Code tells Lean's story",
-   "content_html": "<p><a class=\"inl\" href=\"https://www.amazon.com/Proof-Code-Truth-Machine-Transforming/dp/0374620059\" rel=\"noopener\">The book</a>, from Quanta Books, follows Lean from a bug-checking program at Microsoft Research, developed by Leo de Moura, to a tool that drew in mathematicians Peter Scholze and Terence Tao and is used by Google DeepMind and Meta AI. It is one of The Wall Street Journal's 10 Best Books of 2026.</p><p>Sources: <a href=\"https://www.amazon.com/Proof-Code-Truth-Machine-Transforming/dp/0374620059\">amazon.com</a></p>",
-   "date_published": "2026-12-08T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "book",
-    "history",
-    "journalism"
    ]
   }
  ]

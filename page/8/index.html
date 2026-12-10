@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 8</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-21">Nov 21</time><button class="copy" type="button" hidden data-link="../../2026-11-21/#2026-11-21-joachim-breitner-removes-large-elimination-for-recursive-prop-in" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Joachim Breitner removes large elimination for recursive Prop inductives from Lean's kernel</h2>
+    <p class="card-text">The <a class="inl" href="https://github.com/leanprover/lean4/pull/13851" rel="noopener">merged pull request</a>, part of the Lean Kernel Renovation, restricts recursors such as Acc.rec to motives in Prop, while Eq and And keep large elimination. The goal is a kernel that never has to look at a proof term, which would let tools like external checkers drop proof subterms after typechecking.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13851" rel="noopener">lean4#13851</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-11-21-certik-and-columbia-university-researchers-formally-verify-gpu-k">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -248,16 +257,6 @@
     <p class="card-text">Hardware descriptions and operating rules are compiler inputs, so one theorem covers every candidate design: compiled code preserves program behavior and obeys those rules. <a class="inl" href="https://arxiv.org/abs/2611.23469" rel="noopener">QCCDCert</a> provably avoids 11 defects found in three previous compilers, and an AI agent proposing devices from checked compilation results beats the fastest fixed design on 71 of 75 benchmark programs.</p>
     <figure class="media media-paper"><img src="../../assets/img/10b9d41c03eba06f-480.webp" srcset="../../assets/img/10b9d41c03eba06f-480.webp 480w, ../../assets/img/10b9d41c03eba06f-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.23469" rel="noopener">arXiv:2611.23469</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2611.23469.html" rel="noopener">paperswithlean.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-19-bowen-zhu-and-jian-wu-certify-plasma-solver-outputs-with-lean-pr">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-15">Nov 15</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-bowen-zhu-and-jian-wu-certify-plasma-solver-outputs-with-lean-pr" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Bowen Zhu and Jian Wu certify plasma solver outputs with Lean proofs</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.23319" rel="noopener">The paper</a> reuses a machine-generated lemma from OpenAI's Lean 4 relativistic Vlasov-Maxwell library: initial fields determine the field at an outside point until plasma signals reach it. <a class="inl" href="https://github.com/tomzhu0225/vlasov-maxwell-pic-benchmark" rel="noopener">Eleven new Lean modules</a> build on it, and the certified references exposed boundary and initialization errors in WarpX and Smilei that global energy checks missed.</p>
-    <figure class="media media-paper"><img src="../../assets/img/af1df77259c828c2-480.webp" srcset="../../assets/img/af1df77259c828c2-480.webp 480w, ../../assets/img/af1df77259c828c2-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.23319" rel="noopener">arXiv:2611.23319</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2611.23319.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/tomzhu0225/vlasov-maxwell-pic-benchmark" rel="noopener">tomzhu0225/vlasov-maxwell-pic-benchmark</a></p>
   </div>
 </article>
 </div>

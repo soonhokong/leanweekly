@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Google Research releases Gemini-assisted Lean 4 proof of symmetric q-stability conjecture</title>
+<link>https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/google-research/symmetric-q-stability-lean" rel="noopener"&gt;The proof&lt;/a&gt; covers balanced functions on the discrete cube for every exponent q from 1/2 to 9 and formalizes the main results of a paper by Adel Javanmard, Vahab Mirrokni and David P. Woodruff. Its 1,781,952,636 lines are mostly machine-generated numerical certificates checked by Lean's kernel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/google-research/symmetric-q-stability-lean"&gt;google-research/symmetric-q-stability-lean&lt;/a&gt;, &lt;a href="https://x.com/AlexKontorovich/status/2130839586737680746"&gt;@AlexKontorovich on X&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Google DeepMind researchers use Gemini agents to prove open conjectures in Lean</title>
 <link>https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj</guid>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.07662" rel="noopener"&gt;The paper&lt;/a&gt; shows that the best polynomial-time approximation ratio for k-Set Packing (choosing disjoint sets of size at most k, maximizing weight) is about k/4 unless NP is contained in BPP; previous best ratios were about k/3 for unit weights and 0.4226k for general weights. Its acknowledgments state all results were verified in Lean.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.07662"&gt;arXiv:2612.07662&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.07662.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Kevin Hartnett's book The Proof in the Code tells Lean's story</title>
-<link>https://leanweekly.news/2026-12-08/#2026-12-08-kevin-hartnett-s-book-the-proof-in-the-code-tells-lean-s-story</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-08/#2026-12-08-kevin-hartnett-s-book-the-proof-in-the-code-tells-lean-s-story</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<category>Papers and events</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://www.amazon.com/Proof-Code-Truth-Machine-Transforming/dp/0374620059" rel="noopener"&gt;The book&lt;/a&gt;, from Quanta Books, follows Lean from a bug-checking program at Microsoft Research, developed by Leo de Moura, to a tool that drew in mathematicians Peter Scholze and Terence Tao and is used by Google DeepMind and Meta AI. It is one of The Wall Street Journal's 10 Best Books of 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.amazon.com/Proof-Code-Truth-Machine-Transforming/dp/0374620059"&gt;amazon.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
