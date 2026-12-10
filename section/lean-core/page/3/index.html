@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 3</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 170 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 3</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-08-27-lean-fro-publishes-postmortem-of-kernel-soundness-bug-hunt-with">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-24">Aug 24</time><button class="copy" type="button" hidden data-link="../../../../2026-08-27/#2026-08-27-lean-fro-publishes-postmortem-of-kernel-soundness-bug-hunt-with" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean FRO publishes postmortem of kernel soundness bug hunt with OpenAI models</h2>
+    <p class="card-text">Daniel Selsam used OpenAI internal models to <a class="inl" href="https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt" rel="noopener">find soundness issues in the official Lean kernel and runtime</a> from July 30 to August 20, and Lean v4.33.1, released August 21, fixes all of them. Starting with Lean v4.35.0, lake check will export and recheck projects using lean4checker.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt" rel="noopener">leodemoura.github.io</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-08-27-lean-fro-publishes-six-month-roadmap-for-september-2026-to-febru">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -240,15 +249,6 @@
     <h2 class="card-title">Patrick Hulin reports a kernel check gap allowing a proof of False</h2>
     <p class="card-text">In <a class="inl" href="https://github.com/leanprover/lean4/issues/14484" rel="noopener">leanprover/lean4#14484</a>, Patrick Hulin reports that the kernel does not reject free variables in opaque declaration bodies, letting an adversarial metaprogram prove False with no axiom dependencies. The report, largely generated with AI, suggests applying the closure check used for definitions and theorems, and the issue is now closed.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/issues/14484" rel="noopener">lean4#14484</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-07-23-sebastian-ullrich-proposes-prefix-trees-in-oleans-to-speed-up-le">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-11">Jul 11</time><button class="copy" type="button" hidden data-link="../../../../2026-07-23/#2026-07-23-sebastian-ullrich-proposes-prefix-trees-in-oleans-to-speed-up-le" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Ullrich proposes prefix trees in oleans to speed up Lean imports</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14362" rel="noopener">An open pull request</a> by Sebastian Ullrich replaces hash maps built at import time with per-module prefix trees precomputed when oleans are written, cutting <code>import Lean</code> wall clock by 28% and mathlib's import phase by 21%, for about 6% larger stdlib oleans. A separate pull request by Sebastian Ullrich <a class="inl" href="https://github.com/leanprover/lean4/pull/7786" rel="noopener">upgrading Lean to mimalloc 3</a> was merged.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14362" rel="noopener">lean4#14362</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/7786" rel="noopener">lean4#7786</a></p>
   </div>
 </article>
 </div>

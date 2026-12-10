@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 5</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 170 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 5</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-06-25-henrik-b-ving-makes-lean-s-get-task-state-core-thread-safe">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-06-18">Jun 18</time><button class="copy" type="button" hidden data-link="../../../../2026-06-25/#2026-06-25-henrik-b-ving-makes-lean-s-get-task-state-core-thread-safe" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Henrik Böving makes Lean's get_task_state_core thread safe</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14108" rel="noopener">A merged pull request</a> by Henrik Böving changes the m_imp field of lean_task to an atomic. get_task_state_core read m_imp to check whether a task had finished before taking the mutex, so that memory access was undefined behavior (UB).</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14108" rel="noopener">lean4#14108</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-06-25-lake-now-deduplicates-artifact-transfers-to-and-from-its-cache">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -237,15 +246,6 @@
     <h2 class="card-title">Mac Malone extends Lean-to-Python module initialization in Nerodia</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/nerodia/pull/3" rel="noopener">Mac Malone's merged pull request</a> lets a Lean-written initializer add a constant to the Python module, adds Lean-side argument validation, and adds a Lean-to-Python-to-Lean test. <a class="inl" href="https://github.com/leanprover/nerodia/pull/4" rel="noopener">A second merged change</a> splits the global Python state (g_py_main) from the per-use GIL context (py_context).</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/nerodia/pull/3" rel="noopener">nerodia#3</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/nerodia/pull/4" rel="noopener">nerodia#4</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-05-07-wojciech-nawrocki-adds-a-vscode-extension-to-lean-workbench">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-05">May 5</time><button class="copy" type="button" hidden data-link="../../../../2026-05-07/#2026-05-07-wojciech-nawrocki-adds-a-vscode-extension-to-lean-workbench" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Wojciech Nawrocki adds a VSCode extension to lean-workbench</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean-workbench/pull/9" rel="noopener">A pull request by Wojciech Nawrocki</a>, merged on 2026-05-05, adds a VSCode extension to integrate it with the workbench in the leanprover/lean-workbench repository. The change also adds a launch target and server endpoint to debug the extension.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-workbench/pull/9" rel="noopener">lean-workbench#9</a></p>
   </div>
 </article>
 </div>

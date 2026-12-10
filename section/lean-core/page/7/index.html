@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 7</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 170 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 7</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-02-19-leo-de-moura-adds-a-cache-for-isdefeqi-results-in-sym">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-02-15">Feb 15</time><button class="copy" type="button" hidden data-link="../../../../2026-02-19/#2026-02-19-leo-de-moura-adds-a-cache-for-isdefeqi-results-in-sym" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Leo de Moura adds a cache for isDefEqI results in Sym</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/12486" rel="noopener">A merged Lean 4 pull request</a> by Leo de Moura caches isDefEqI results in Sym, since symbolic computation such as VC generators finds the same instances repeatedly. On the vcgen_deep_add_sub_cancel benchmark, speedups range from 30% to 37%, with goal_1000 dropping from 1663.1 ms to 1141.9 ms.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/12486" rel="noopener">lean4#12486</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-02-19-kim-morrison-proposes-making-mathlib-s-orderdual-a-structure-pre">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -238,15 +247,6 @@
     <h2 class="card-title">Leo de Moura adds option to run grind on Sym.simp normalizer</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/15464" rel="noopener">A merged Lean pull request</a> adds backward.<a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a>.normalizer, which switches grind to the Sym.simp-based normalizer when set to false (the default behavior is unchanged). Related changes add <a class="inl" href="https://github.com/leanprover/lean4/pull/15375" rel="noopener">grind_norm</a>, a debugging tactic whose check mode runs both normalizers and fails when results differ, and <a class="inl" href="https://github.com/leanprover/lean4/pull/15378" rel="noopener">fix negation-pushing rewrites</a> that had been dead code since #9271.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15464" rel="noopener">lean4#15464</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15375" rel="noopener">lean4#15375</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15378" rel="noopener">lean4#15378</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-10-15-sebastian-ullrich-merges-two-fixes-to-how-lean-modules-export-th">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-09">Oct 9</time><button class="copy" type="button" hidden data-link="../../../../2026-10-15/#2026-10-15-sebastian-ullrich-merges-two-fixes-to-how-lean-modules-export-th" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Ullrich merges two fixes to how Lean modules export theorems</h2>
-    <p class="card-text">In Lean, an <a class="inl" href="https://github.com/leanprover/lean4/pull/15559" rel="noopener">asynchronously elaborated theorem's exported info</a> in a <code>module</code> is now available as soon as its signature is, instead of after its proof is elaborated. <a class="inl" href="https://github.com/leanprover/lean4/pull/15563" rel="noopener">A second change</a> stops modules from exporting constants such as <code>foo.eq_1</code> realized only inside a proof, so such proofs no longer trigger downstream rebuilds.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15559" rel="noopener">lean4#15559</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15563" rel="noopener">lean4#15563</a></p>
   </div>
 </article>
 </div>

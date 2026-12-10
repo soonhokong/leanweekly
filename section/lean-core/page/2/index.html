@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 170 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-10-22-leo-de-moura-adds-three-lia-changes-that-avoid-large-case-splits">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-21">Oct 21</time><button class="copy" type="button" hidden data-link="../../../../2026-10-22/#2026-10-22-leo-de-moura-adds-three-lia-changes-that-avoid-large-case-splits" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Leo de Moura adds three <code>lia</code> changes that avoid large case splits</h2>
+    <p class="card-text">The pull requests, merged October 20 and 21, add <a class="inl" href="https://github.com/leanprover/lean4/pull/15835" rel="noopener">dynamic variable reordering</a> before large Cooper splits (case splits with as many cases as a variable's coefficient), <a class="inl" href="https://github.com/leanprover/lean4/pull/15838" rel="noopener">exact elimination of equations without unit coefficients</a>, and <a class="inl" href="https://github.com/leanprover/lean4/pull/15827" rel="noopener">divisibility normalization</a>. Chains of such equations from <code>/</code> and <code>%</code> definitions no longer yield Cooper splits with thousands of cases.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15835" rel="noopener">lean4#15835</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15838" rel="noopener">lean4#15838</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15827" rel="noopener">lean4#15827</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-10-22-sebastian-ullrich-proposes-precomputed-prefix-trees-to-speed-up">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -240,15 +249,6 @@
     <h2 class="card-title">Alex Meiburg adds eink0rn, a Haskell Lean 4 kernel, to the arena</h2>
     <p class="card-text">Alex Meiburg's <a class="inl" href="https://github.com/leanprover/lean-kernel-arena/pull/177" rel="noopener">eink0rn</a>, a clean-room Lean 4 kernel in Haskell generated mostly by Claude, was merged into the <a class="inl" href="https://arena.lean-lang.org/" rel="noopener">Lean Kernel Arena</a>, which tests and benchmarks proof checkers for Lean. In the current round it answers all 72 invalid and 136 valid tests correctly and checks the mathlib test in 28.4 minutes.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-kernel-arena/pull/177" rel="noopener">lean-kernel-arena#177</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/" rel="noopener">arena.lean-lang.org</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-08-27-lean-fro-publishes-postmortem-of-kernel-soundness-bug-hunt-with">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-24">Aug 24</time><button class="copy" type="button" hidden data-link="../../../../2026-08-27/#2026-08-27-lean-fro-publishes-postmortem-of-kernel-soundness-bug-hunt-with" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Lean FRO publishes postmortem of kernel soundness bug hunt with OpenAI models</h2>
-    <p class="card-text">Daniel Selsam used OpenAI internal models to <a class="inl" href="https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt" rel="noopener">find soundness issues in the official Lean kernel and runtime</a> from July 30 to August 20, and Lean v4.33.1, released August 21, fixes all of them. Starting with Lean v4.35.0, lake check will export and recheck projects using lean4checker.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt" rel="noopener">leodemoura.github.io</a></p>
   </div>
 </article>
 </div>

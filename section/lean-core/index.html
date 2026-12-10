@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 170 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-09">Dec 9</time><button class="copy" type="button" hidden data-link="../../2026-12-09/#2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Yoichi Hirai adds con-panqueque, a verified checker, to Lean Kernel Arena</h2>
+    <p class="card-text"><a class="inl" href="https://arena.lean-lang.org/checker/con-panqueque/" rel="noopener">con-panqueque</a> ports <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>, a verified Lean 4 kernel checker, to Pancake (CakeML's low-level language), with a Lean proof that it accepts only what con-leche's pure checker accepts. The proof rests on stated assumptions, including Flapjack's model of Pancake semantics matching the CakeML compiler; Claude, an AI, wrote <a class="inl" href="https://github.com/flamingoponderado/con-panqueque" rel="noopener">the experimental code</a> under human guidance.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arena.lean-lang.org/checker/con-panqueque/" rel="noopener">arena.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/flamingoponderado/con-panqueque" rel="noopener">flamingoponderado/con-panqueque</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean-kernel-arena/pull/439" rel="noopener">lean-kernel-arena#439</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-11-28-marc-huisinga-merges-an-extensible-auto-formatter-into-lean">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -240,15 +249,6 @@
     <h2 class="card-title">Joachim Breitner releases con-agua, a Lean checker with verified x86 assembly</h2>
     <p class="card-text">Written by AI under Joachim Breitner's supervision, <a class="inl" href="https://github.com/leanprover/con-agua/" rel="noopener">con-agua</a> is an <a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">x86 assembly port</a> of the external Lean checker <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a> and requires the Kraken x86 semantics to be correct in place of the Lean compiler and runtime. A 5MB assembly file and a 200-line main.c, plus one data file, are all it needs.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/con-agua/" rel="noopener">leanprover/con-agua</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-10-22-leo-de-moura-adds-three-lia-changes-that-avoid-large-case-splits">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-21">Oct 21</time><button class="copy" type="button" hidden data-link="../../2026-10-22/#2026-10-22-leo-de-moura-adds-three-lia-changes-that-avoid-large-case-splits" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo de Moura adds three <code>lia</code> changes that avoid large case splits</h2>
-    <p class="card-text">The pull requests, merged October 20 and 21, add <a class="inl" href="https://github.com/leanprover/lean4/pull/15835" rel="noopener">dynamic variable reordering</a> before large Cooper splits (case splits with as many cases as a variable's coefficient), <a class="inl" href="https://github.com/leanprover/lean4/pull/15838" rel="noopener">exact elimination of equations without unit coefficients</a>, and <a class="inl" href="https://github.com/leanprover/lean4/pull/15827" rel="noopener">divisibility normalization</a>. Chains of such equations from <code>/</code> and <code>%</code> definitions no longer yield Cooper splits with thousands of cases.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15835" rel="noopener">lean4#15835</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15838" rel="noopener">lean4#15838</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15827" rel="noopener">lean4#15827</a></p>
   </div>
 </article>
 </div>
