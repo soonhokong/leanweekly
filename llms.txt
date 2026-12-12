@@ -54,7 +54,6 @@
 - [Sankalp Gambhir proves word equations with length constraints undecidable via Lean-verified reduction](https://leanweekly.news/2026-12-09/#2026-12-09-sankalp-gambhir-proves-word-equations-with-length-constraints-un): Papers and events, 2026-12-08
 - [Bowen Deng proves a 5/6-approximation for General Weighted MAX-SAT, checked in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-bowen-deng-proves-a-5-6-approximation-for-general-weighted-max-s): Papers and events, 2026-12-09
 - [AI systems find solution to Chern's spherical Bernstein problem in odd dimensions](https://leanweekly.news/2026-12-08/#2026-12-08-ai-systems-find-solution-to-chern-s-spherical-bernstein-problem): AI and formalization, 2026-12-07
-- [Google DeepMind publishes AI-generated, machine-checked Lean 4 formalizations of research papers](https://leanweekly.news/2026-12-08/#2026-12-08-google-deepmind-publishes-ai-generated-machine-checked-lean-4-fo): AI and formalization, 2026-12-08
 - [Lua Viana Reis formalizes negative answer to Hilbert-space invariant subset problem](https://leanweekly.news/2026-12-08/#2026-12-08-lua-viana-reis-formalizes-negative-answer-to-hilbert-space-invar): AI and formalization, 2026-12-05
 - [Princeton and Rutgers researchers release Goedel-Prover-V3, an open-source single-GPU Lean agent](https://leanweekly.news/2026-12-08/#2026-12-08-princeton-and-rutgers-researchers-release-goedel-prover-v3-an-op): AI and formalization, 2026-10-20
 - [AI systems generate Lean proof that microtransitive Banach spaces are Hilbert spaces](https://leanweekly.news/2026-12-08/#2026-12-08-ai-systems-generate-lean-proof-that-microtransitive-banach-space): AI and formalization, 2026-12-05
@@ -82,7 +81,6 @@
 - [Adithya Srivatsa publishes a verified RFC 1035 DNS codec in Lean 4](https://leanweekly.news/2026-12-08/#2026-12-08-adithya-srivatsa-publishes-a-verified-rfc-1035-dns-codec-in-lean): Verification, 2026-12-08
 - [Vesa Halava and Ville Salo prove four-pair Post Correspondence undecidability in Lean](https://leanweekly.news/2026-12-08/#2026-12-08-vesa-halava-and-ville-salo-prove-four-pair-post-correspondence-u): Papers and events, 2026-12-06
 - [MohammadTaghi Hajiaghayi and Danny Mittal report Lean-verified results settling k-Set Packing approximability](https://leanweekly.news/2026-12-08/#2026-12-08-mohammadtaghi-hajiaghayi-and-danny-mittal-report-lean-verified-r): Papers and events, 2026-12-04
-- [Kevin Hartnett's book The Proof in the Code tells Lean's story](https://leanweekly.news/2026-12-08/#2026-12-08-kevin-hartnett-s-book-the-proof-in-the-code-tells-lean-s-story): Papers and events, 2026-12-08
 - [Thibault Dardinier, Matej Martinček, and Peter Müller present Relational Hyper Hoare Logic](https://leanweekly.news/2026-12-08/#2026-12-08-thibault-dardinier-matej-martin-ek-and-peter-m-ller-present-rela): Papers and events, 2026-12-04
 - [Levent Alpöge produces Lean counterexample to smooth 4D Poincaré conjecture with Claude](https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar): AI and formalization, 2026-12-08
 - [Wentao Li registers Lean proof that the Köthe conjecture is false](https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals): AI and formalization, 2026-12-06
@@ -104,6 +102,8 @@
 - [David Roe formalizes a presentation of the absolute Galois group of Q_2](https://leanweekly.news/2026-12-03/#2026-12-03-david-roe-formalizes-a-presentation-of-the-absolute-galois-group): AI and formalization, 2026-12-03
 - [Tripp Lyons publishes Recube, a GameCube recompiler written and proved in Lean](https://leanweekly.news/2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p): Verification, 2026-12-03
 - [François Garillot and Brandon Kase formalize recursive FRI protocol soundness in Lean](https://leanweekly.news/2026-12-03/#2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto): Verification, 2026-12-03
+- [Paul-Olivier Dehaye and Marcel Fröhlich explore condensing parts of Lean's GRH proof](https://leanweekly.news/2026-12-03/#2026-12-03-paul-olivier-dehaye-and-marcel-fr-hlich-explore-condensing-parts): Papers and events, 2026-12-02
+- [Nature publishes a guide to Lean, the software verifying AI-written proofs](https://leanweekly.news/2026-12-03/#2026-12-03-nature-publishes-a-guide-to-lean-the-software-verifying-ai-writt): Papers and events, 2026-12-03
 
 ## Weeks (Friday to Thursday)
 

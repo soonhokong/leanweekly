@@ -52,15 +52,6 @@
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.11652" rel="noopener">arXiv:2612.11652</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/qinz1yang/SphericalBernstein" rel="noopener">qinz1yang/SphericalBernstein</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.11652.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
-<article class="card c-ai" id="2026-12-08-google-deepmind-publishes-ai-generated-machine-checked-lean-4-fo">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-08">Dec 8</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-google-deepmind-publishes-ai-generated-machine-checked-lean-4-fo" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Google DeepMind publishes AI-generated, machine-checked Lean 4 formalizations of research papers</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/google-deepmind/formal-papers" rel="noopener">Formal Papers</a>, generated autonomously (Google DeepMind expects mistakes), uses PaperLib, a shared library that builds on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a>, TauCeti, cslib, and cslib-frontier but is broader and less curated. Well-known theorems needing substantial missing theory become &quot;megatheorems&quot; backed by Lean axioms, so each paper's dependence on them is tracked and disappears once they are proved.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/google-deepmind/formal-papers" rel="noopener">google-deepmind/formal-papers</a></p>
-  </div>
-</article>
 <article class="card c-ai" id="2026-12-08-lua-viana-reis-formalizes-negative-answer-to-hilbert-space-invar">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -253,6 +244,16 @@
     <h2 class="card-title">Kiran shares Mochi, an LLM-written, verified version control system in Lean</h2>
     <p class="card-text">Its core is verified against a pijul/darcs-style specification: merges provably keep every edit, and after a crash the store recovers everything it acknowledged. Built for many agents landing changes at once, <a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Mochi.20A.20Verified.20Agentic.20VCS/with/647748164" rel="noopener">Mochi</a> keeps the first of two proofs of a theorem instead of a conflict and queues open sorries for agents to claim.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Mochi.20A.20Verified.20Agentic.20VCS/with/647748164" rel="noopener">leanprover.zulipchat.com</a></p>
+  </div>
+</article>
+<article class="card c-verification" id="2026-12-08-xiang-gao-formalizes-integer-division-laws-for-compilers-in-lean">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-06">Dec 6</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-xiang-gao-formalizes-integer-division-laws-for-compilers-in-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Xiang Gao formalizes integer division laws for compilers in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.09449" rel="noopener">The paper</a> proves, in a public Lean package, fourteen law families for quotient and remainder across Euclidean, truncating, floor, and ceiling division. An audit of LLVM, MLIR, TVM, GCC, HotSpot, and Binaryen produces 30 proposed changes (8 correctness repairs, 22 optimizations), and the algebra underpins the scalar simplifier of nvFuser, a GPU tensor compiler.</p>
+    <figure class="media media-paper"><img src="../../assets/img/f4a63d6b2ea508af-480.webp" srcset="../../assets/img/f4a63d6b2ea508af-480.webp 480w, ../../assets/img/f4a63d6b2ea508af-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.09449" rel="noopener">arXiv:2612.09449</a></p>
   </div>
 </article>
 </div>
