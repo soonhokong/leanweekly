@@ -4,6 +4,34 @@
 
 ## Latest items
 
+- [Holt uses AI agents to prove etcd's Raft library linearizable in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-holt-uses-ai-agents-to-prove-etcd-s-raft-library-linearizable-in): Verification, 2026-12-09
+- [Matthew J. Colbrook formalizes a counterexample to Viana's conjecture in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-matthew-j-colbrook-formalizes-a-counterexample-to-viana-s-conjec): AI and formalization, 2026-12-10
+- [Gabriel Dahia formalizes upper bounds for multicolour Ramsey numbers in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-gabriel-dahia-formalizes-upper-bounds-for-multicolour-ramsey-num): AI and formalization, 2026-12-11
+- [Skyler Niedzielski formalizes Ball-Rivoal: infinitely many odd zeta values are irrational](https://leanweekly.news/2026-12-12/#2026-12-12-skyler-niedzielski-formalizes-ball-rivoal-infinitely-many-odd-ze): AI and formalization, 2026-12-11
+- [Sorrachai Yingchareonthawornchai and Goran Zuzic prove constant-time dynamic dictionaries need randomness](https://leanweekly.news/2026-12-12/#2026-12-12-sorrachai-yingchareonthawornchai-and-goran-zuzic-prove-constant): AI and formalization, 2026-12-09
+- [Nico Pelleriti and Sebastian Pokutta prove spanning tree polytope bound in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-nico-pelleriti-and-sebastian-pokutta-prove-spanning-tree-polytop): AI and formalization, 2026-12-09
+- [Paper proves Farber's 1968 spherical cap conjecture, with Lean 4 formalization](https://leanweekly.news/2026-12-12/#2026-12-12-paper-proves-farber-s-1968-spherical-cap-conjecture-with-lean-4): AI and formalization, 2026-12-03
+- [Filip Najman and coauthors release Lean 4 formalization of unbounded denominators theorem](https://leanweekly.news/2026-12-12/#2026-12-12-filip-najman-and-coauthors-release-lean-4-formalization-of-unbou): AI and formalization, 2026-12-10
+- [Skyler Niedzielski formalizes John Edensor Littlewood's 1914 oscillation theorem in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-skyler-niedzielski-formalizes-john-edensor-littlewood-s-1914-osc): AI and formalization, 2026-12-11
+- [Karsten Kreh formalizes parts of German federal law in Lean 4](https://leanweekly.news/2026-12-12/#2026-12-12-karsten-kreh-formalizes-parts-of-german-federal-law-in-lean-4): AI and formalization, 2026-12-10
+- [Pramaana's AI system completes tax returns backed by readable Lean proofs](https://leanweekly.news/2026-12-12/#2026-12-12-pramaana-s-ai-system-completes-tax-returns-backed-by-readable-le): AI and formalization, 2026-12-04
+- [Ian Hsiao formalizes Taiwan's Constitution in Lean 4](https://leanweekly.news/2026-12-12/#2026-12-12-ian-hsiao-formalizes-taiwan-s-constitution-in-lean-4): AI and formalization, 2026-12-12
+- [Diffo finds 148 distinct errors across 34 public Lean models of code](https://leanweekly.news/2026-12-12/#2026-12-12-diffo-finds-148-distinct-errors-across-34-public-lean-models-of): Verification, 2026-12-09
+- [Qinyu Xu and coauthors verify vCheck, an LLM training checkpointer, in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-qinyu-xu-and-coauthors-verify-vcheck-an-llm-training-checkpointe): Verification, 2026-12-09
+- [Huawei Switzerland's OptiLean accepts only Lean-verified hardware designs from LLM agents](https://leanweekly.news/2026-12-12/#2026-12-12-huawei-switzerland-s-optilean-accepts-only-lean-verified-hardwar): Verification, 2026-12-10
+- [Tacit Research releases Lean on Lanes, a framework for verified web applications](https://leanweekly.news/2026-12-12/#2026-12-12-tacit-research-releases-lean-on-lanes-a-framework-for-verified-w): Verification, 2026-12-11
+- [Google releases lean-virtio, an executable Lean 4 specification of VIRTIO 1.4](https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o): Verification, 2026-12-10
+- [Ruben de Groot uses Lean to check cross-references in Dutch law](https://leanweekly.news/2026-12-12/#2026-12-12-ruben-de-groot-uses-lean-to-check-cross-references-in-dutch-law): Verification, 2026-12-12
+- [eightman's jp-law-lean checks 1,202,757 cross-references in Japanese law with Lean](https://leanweekly.news/2026-12-12/#2026-12-12-eightman-s-jp-law-lean-checks-1-202-757-cross-references-in-japa): Verification, 2026-12-12
+- [GitHub user maria-rcks encodes Chile's constitution as a Lean 4 program](https://leanweekly.news/2026-12-12/#2026-12-12-github-user-maria-rcks-encodes-chile-s-constitution-as-a-lean-4): Verification, 2026-12-12
+- [Ye Yang has AI agents write QuantLib changes and Lean proof companions](https://leanweekly.news/2026-12-12/#2026-12-12-ye-yang-has-ai-agents-write-quantlib-changes-and-lean-proof-comp): Verification, 2026-12-10
+- [Yejin HONG's KrLaw checks Korean statutes for errors with Lean 4](https://leanweekly.news/2026-12-12/#2026-12-12-yejin-hong-s-krlaw-checks-korean-statutes-for-errors-with-lean-4): Verification, 2026-12-11
+- [Volodymyr Pavlyshyn publishes hareL4, a Lean 4 library for proving statechart properties](https://leanweekly.news/2026-12-12/#2026-12-12-volodymyr-pavlyshyn-publishes-harel4-a-lean-4-library-for-provin): Verification, 2026-12-12
+- [sneek's checkmate validates contification with a checker proved sound in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-sneek-s-checkmate-validates-contification-with-a-checker-proved): Verification, 2026-12-12
+- [sneek verifies CPS compilation for a language with closures and recursion](https://leanweekly.news/2026-12-12/#2026-12-12-sneek-verifies-cps-compilation-for-a-language-with-closures-and): Verification, 2026-12-12
+- [GitHub user sneek verifies dead store elimination for a small imperative language](https://leanweekly.news/2026-12-12/#2026-12-12-github-user-sneek-verifies-dead-store-elimination-for-a-small-im): Verification, 2026-12-12
+- [Leo de Moura gives NeurIPS 2026 talk on scaling Lean](https://leanweekly.news/2026-12-12/#2026-12-12-leo-de-moura-gives-neurips-2026-talk-on-scaling-lean): Papers and events, 2026-11-20
+- [Mariia Matveeva and Alexei Miasnikov outline free Burnside group bound of 413](https://leanweekly.news/2026-12-12/#2026-12-12-mariia-matveeva-and-alexei-miasnikov-outline-free-burnside-group): Papers and events, 2026-12-10
 - [Google Research releases Gemini-assisted Lean 4 proof of symmetric q-stability conjecture](https://leanweekly.news/2026-12-09/#2026-12-09-google-research-releases-gemini-assisted-lean-4-proof-of-symmetr): AI and formalization, 2026-12-09
 - [Google DeepMind researchers use Gemini agents to prove open conjectures in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-google-deepmind-researchers-use-gemini-agents-to-prove-open-conj): AI and formalization, 2026-12-09
 - [Rory Stolzenberg posts Claude-produced, Lean-checked proof of the sausage conjecture](https://leanweekly.news/2026-12-09/#2026-12-09-rory-stolzenberg-posts-claude-produced-lean-checked-proof-of-the): AI and formalization, 2026-12-07
@@ -76,37 +104,10 @@
 - [David Roe formalizes a presentation of the absolute Galois group of Q_2](https://leanweekly.news/2026-12-03/#2026-12-03-david-roe-formalizes-a-presentation-of-the-absolute-galois-group): AI and formalization, 2026-12-03
 - [Tripp Lyons publishes Recube, a GameCube recompiler written and proved in Lean](https://leanweekly.news/2026-12-03/#2026-12-03-tripp-lyons-publishes-recube-a-gamecube-recompiler-written-and-p): Verification, 2026-12-03
 - [François Garillot and Brandon Kase formalize recursive FRI protocol soundness in Lean](https://leanweekly.news/2026-12-03/#2026-12-03-fran-ois-garillot-and-brandon-kase-formalize-recursive-fri-proto): Verification, 2026-12-03
-- [Paul-Olivier Dehaye and Marcel Fröhlich explore condensing parts of Lean's GRH proof](https://leanweekly.news/2026-12-03/#2026-12-03-paul-olivier-dehaye-and-marcel-fr-hlich-explore-condensing-parts): Papers and events, 2026-12-02
-- [Nature publishes a guide to Lean, the software verifying AI-written proofs](https://leanweekly.news/2026-12-03/#2026-12-03-nature-publishes-a-guide-to-lean-the-software-verifying-ai-writt): Papers and events, 2026-12-03
-- [Will Crichton compares proof-oriented programming in Verus and Lean](https://leanweekly.news/2026-12-03/#2026-12-03-will-crichton-compares-proof-oriented-programming-in-verus-and-l): Papers and events, 2026-12-02
-- [Ahmed Bou-Rabee and William Cooperman answer a question of Bressan on mixing](https://leanweekly.news/2026-12-03/#2026-12-03-ahmed-bou-rabee-and-william-cooperman-answer-a-question-of-bress): Papers and events, 2026-12-02
-- [Axiom publishes Lean proofs of eleven LeanEval problems, including the Weil conjectures](https://leanweekly.news/2026-12-02/#2026-12-02-axiom-publishes-lean-proofs-of-eleven-leaneval-problems-includin): AI and formalization, 2026-12-02
-- [NVIDIA's CUDA-Oxide 0.5 previews Lean 4 verification of GPU kernels](https://leanweekly.news/2026-12-02/#2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern): Verification, 2026-12-02
-- [Baiying Liu posts written proof of Generalized Riemann Hypothesis for Dirichlet L-functions](https://leanweekly.news/2026-12-02/#2026-12-02-baiying-liu-posts-written-proof-of-generalized-riemann-hypothesi): Papers and events, 2026-11-27
-- [Thomas Eckl confirms OpenAI's Lean formalization states Nagata's Conjecture correctly](https://leanweekly.news/2026-12-02/#2026-12-02-thomas-eckl-confirms-openai-s-lean-formalization-states-nagata-s): AI and formalization, 2026-12-01
-- [Step 5 model writes Lean proofs for an unpublished Möbius disjointness manuscript](https://leanweekly.news/2026-12-02/#2026-12-02-step-5-model-writes-lean-proofs-for-an-unpublished-m-bius-disjoi): AI and formalization, 2026-12-02
-- [Alexey Bufetov and Evgeny Obukhov formalize limit shape of alternating sign matrices](https://leanweekly.news/2026-12-02/#2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter): AI and formalization, 2026-12-01
-- [Three authors disprove the Petersen-Wilhelm conjecture, with a complete Lean proof](https://leanweekly.news/2026-12-02/#2026-12-02-three-authors-disprove-the-petersen-wilhelm-conjecture-with-a-co): AI and formalization, 2026-11-30
-- [Aurora Silicon builds a safety-checking compiler for Apple's Neural Engine in Lean](https://leanweekly.news/2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu): Verification, 2026-12-02
-- [Adnan Rashid presents an executable Lean 4 framework for general fault trees](https://leanweekly.news/2026-12-02/#2026-12-02-adnan-rashid-presents-an-executable-lean-4-framework-for-general): Verification, 2026-12-01
-- [Zhongpu Qiu proves rotational invariance in 3D lattice models, with Lean formalization](https://leanweekly.news/2026-12-01/#2026-12-01-zhongpu-qiu-proves-rotational-invariance-in-3d-lattice-models-wi): AI and formalization, 2026-11-26
-- [Lasse Rempe formalizes counterexamples to Eremenko's conjecture in Lean, with AI assistance](https://leanweekly.news/2026-12-01/#2026-12-01-lasse-rempe-formalizes-counterexamples-to-eremenko-s-conjecture): AI and formalization, 2026-11-30
-- [Maximilian Janisch posts AI-generated Lean 4 proof of Janisch-Lehéricy conjecture](https://leanweekly.news/2026-12-01/#2026-12-01-maximilian-janisch-posts-ai-generated-lean-4-proof-of-janisch-le): AI and formalization, 2026-11-26
-- [Jihao Liu, Chaoyang Qin and Xiaoming Sun prove Lean-formalized Hilbert-number lower bound](https://leanweekly.news/2026-12-01/#2026-12-01-jihao-liu-chaoyang-qin-and-xiaoming-sun-prove-lean-formalized-hi): AI and formalization, 2026-11-27
-- [TheoremV's LLM agents prove RTL designs equivalent to reference models in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-theoremv-s-llm-agents-prove-rtl-designs-equivalent-to-reference): Verification, 2026-11-27
-- [Hantao Lou and Alok Singh port Flocq to Lean with LLM agents](https://leanweekly.news/2026-12-01/#2026-12-01-hantao-lou-and-alok-singh-port-flocq-to-lean-with-llm-agents): AI and formalization, 2026-11-30
-- [Elias Judin and Stefano Rocca lower Burnside bound to 491 in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-elias-judin-and-stefano-rocca-lower-burnside-bound-to-491-in-lea): AI and formalization, 2026-11-29
-- [Emaan Hariri proves optimal matrix completion bounds in Lean with AI assistance](https://leanweekly.news/2026-12-01/#2026-12-01-emaan-hariri-proves-optimal-matrix-completion-bounds-in-lean-wit): AI and formalization, 2026-11-30
-- [Jorge A. Borrego-Morell posts a short elementary proof of Sendov's conjecture](https://leanweekly.news/2026-12-01/#2026-12-01-jorge-a-borrego-morell-posts-a-short-elementary-proof-of-sendov): AI and formalization, 2026-11-27
-- [Nidhal Mghirbi and Seth Douglas answer Kourovka Problem 1.5 in positive characteristic](https://leanweekly.news/2026-12-01/#2026-12-01-nidhal-mghirbi-and-seth-douglas-answer-kourovka-problem-1-5-in-p): AI and formalization, 2026-11-26
-- [Saeed Amiri proves disjoint shortest paths polynomial for fixed k, in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-saeed-amiri-proves-disjoint-shortest-paths-polynomial-for-fixed): AI and formalization, 2026-11-26
-- [Guchan Li and Hongning Wang benchmark agents verifying Rust programs in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-guchan-li-and-hongning-wang-benchmark-agents-verifying-rust-prog): AI and formalization, 2026-11-27
-- [Anatoly Yakovenko publishes a Lean-verified JIT compiler for Solana sBPF](https://leanweekly.news/2026-12-01/#2026-12-01-anatoly-yakovenko-publishes-a-lean-verified-jit-compiler-for-sol): Verification, 2026-12-01
-- [Hugo Cardoso releases SABRINA, a kernel-verified OWL 2 DL reasoner in Lean](https://leanweekly.news/2026-12-01/#2026-12-01-hugo-cardoso-releases-sabrina-a-kernel-verified-owl-2-dl-reasone): Verification, 2026-12-01
-- [Nanyang Technological University's LEAP checks robot actions against Lean specifications before execution](https://leanweekly.news/2026-12-01/#2026-12-01-nanyang-technological-university-s-leap-checks-robot-actions-aga): Verification, 2026-11-26
 
 ## Weeks (Friday to Thursday)
 
+- [Lean news, Dec 11 to Dec 17, 2026](https://leanweekly.news/week/2026-12-17/)
 - [Lean news, Dec 4 to Dec 10, 2026](https://leanweekly.news/week/2026-12-10/)
 - [Lean news, Nov 27 to Dec 3, 2026](https://leanweekly.news/week/2026-12-03/)
 - [Lean news, Nov 20 to Nov 26, 2026](https://leanweekly.news/week/2026-11-26/)
@@ -148,6 +149,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 12, 2026](https://leanweekly.news/2026-12-12/items.md)
 - [Published Dec 9, 2026](https://leanweekly.news/2026-12-09/items.md)
 - [Published Dec 8, 2026](https://leanweekly.news/2026-12-08/items.md)
 - [Published Dec 6, 2026](https://leanweekly.news/2026-12-06/items.md)
