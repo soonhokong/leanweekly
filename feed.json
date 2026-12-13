@@ -6,6 +6,71 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit",
+   "url": "https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit",
+   "title": "Beneficial AI Foundation publishes LeanTLS, a TLS 1.3 library with Lean proofs",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/Beneficial-AI-Foundation/leantls\" rel=\"noopener\">LeanTLS</a>, an MIT-licensed TLS 1.3 client and server library written from scratch in Lean 4, compiles to C and underpins LeanBrowse, a terminal web browser. The library's protocol logic, certificate checks and cryptographic primitives come with proofs that lake build checks, and tests are written as proofs; the README calls it unaudited research code.</p><p>Sources: <a href=\"https://github.com/Beneficial-AI-Foundation/leantls\">Beneficial-AI-Foundation/leantls</a>, <a href=\"https://reservoir.lean-lang.org/@Beneficial-AI-Foundation/leantls\">reservoir.lean-lang.org</a></p>",
+   "date_published": "2026-12-12T12:00:00Z",
+   "tags": [
+    "Verification",
+    "tls",
+    "cryptography",
+    "security"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-13/#2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe",
+   "url": "https://leanweekly.news/2026-12-13/#2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe",
+   "title": "Wenlan Wei formalizes Jake Brukhman's proof of Thomassé's directed path conjecture",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/weiwenlan/thomasse-directed-path-lean\" rel=\"noopener\">Lean 4 formalization</a>, registered on <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000019&amp;version=1\" rel=\"noopener\">Palomar</a>, covers the preprint's whole argument that every finite nonempty oriented graph (no arcs in both directions) of minimum outdegree at least d contains a directed path of length 2d. It was AI-generated with the GitHub Copilot CLI agent running Claude Opus 5.5 and is not human-refereed.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000019&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/weiwenlan/thomasse-directed-path-lean\">weiwenlan/thomasse-directed-path-lean</a></p>",
+   "date_published": "2026-12-13T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "graph theory",
+    "ai-generated",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-13/#2026-12-13-qedit-releases-keal-for-formal-verification-of-rust-in-lean-4",
+   "url": "https://leanweekly.news/2026-12-13/#2026-12-13-qedit-releases-keal-for-formal-verification-of-rust-in-lean-4",
+   "title": "QEDIT releases Keal for formal verification of Rust in Lean 4",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/QED-it/keal\" rel=\"noopener\">experimental tool</a> orchestrates Charon and <a class=\"inl\" href=\"https://github.com/AeneasVerif/aeneas\" rel=\"noopener\">Aeneas</a> (which translate Rust to Lean), pins the source and toolchain by commit, and rechecks the Lean models in CI on every push. Code outside Aeneas's supported subset surfaces as named holes in a committed gap report, each closed by a patch, hand-written fill or trusted axiom.</p><p>Sources: <a href=\"https://github.com/QED-it/keal\">QED-it/keal</a></p>",
+   "date_published": "2026-12-13T12:00:00Z",
+   "tags": [
+    "Verification",
+    "rust",
+    "aeneas",
+    "tooling"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-13/#2026-12-13-verified-systems-engineering-lab-s-tamalean-verifies-tamarin-mod",
+   "url": "https://leanweekly.news/2026-12-13/#2026-12-13-verified-systems-engineering-lab-s-tamalean-verifies-tamarin-mod",
+   "title": "Verified Systems Engineering Lab's Tamalean verifies Tamarin-modelled security protocols in Lean",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/verse-lab/tamalean\" rel=\"noopener\">library</a>, by Linard Arquint, Yueyang Feng and Ilya Sergey, states each lemma of a Tamarin model as a Lean proposition over all protocol traces. Its certify tactic runs an untrusted search, and the Lean kernel checks the result: a proof plan, through a checker proved sound in Lean, or an attack trace.</p><p>Sources: <a href=\"https://github.com/verse-lab/tamalean\">verse-lab/tamalean</a>, <a href=\"https://reservoir.lean-lang.org/@verse-lab/tamalean\">reservoir.lean-lang.org</a></p>",
+   "date_published": "2026-12-12T12:00:00Z",
+   "tags": [
+    "Verification",
+    "security protocols",
+    "tamarin",
+    "automation"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-13/#2026-12-13-meta-research-publishes-provenchance-a-lean-4-library-for-random",
+   "url": "https://leanweekly.news/2026-12-13/#2026-12-13-meta-research-publishes-provenchance-a-lean-4-library-for-random",
+   "title": "Meta Research publishes ProvenChance, a Lean 4 library for randomized algorithms",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/facebookresearch/ProvenChance\" rel=\"noopener\">ProvenChance</a> proves probability distributions, numerical error bounds and statistical guarantees, many about 64-bit floating-point arithmetic, for count-min sketches, stochastic rounding and LLM watermarks. Recorded runs of its native command-line tool can become Lean proofs that the proved model gives exactly the same result, checked by two independent proof checkers: Lean's kernel and <a class=\"inl\" href=\"https://github.com/ammkrn/nanoda_lib\" rel=\"noopener\">nanoda</a>.</p><p>Sources: <a href=\"https://github.com/facebookresearch/ProvenChance\">facebookresearch/ProvenChance</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/ProvenChance-.20Randomized.20Algo.20in.20Lean.204/with/649664828\">leanprover.zulipchat.com</a></p>",
+   "date_published": "2026-12-13T12:00:00Z",
+   "tags": [
+    "Verification",
+    "randomized algorithms",
+    "floating point",
+    "meta"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-12/#2026-12-12-holt-uses-ai-agents-to-prove-etcd-s-raft-library-linearizable-in",
    "url": "https://leanweekly.news/2026-12-12/#2026-12-12-holt-uses-ai-agents-to-prove-etcd-s-raft-library-linearizable-in",
    "title": "Holt uses AI agents to prove etcd's Raft library linearizable in Lean",
@@ -588,71 +653,6 @@
     "mcp",
     "databases",
     "software verification"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-chunhui-shi-checks-authorization-policy-compilation-across-data",
-   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-chunhui-shi-checks-authorization-policy-compilation-across-data",
-   "title": "Chunhui Shi checks authorization policy compilation across data platforms with Lean",
-   "content_html": "<p>Chunhui Shi's <a class=\"inl\" href=\"https://arxiv.org/abs/2612.14398\" rel=\"noopener\">4BAC</a> uses Lean-verified checkers that re-derive Cedar policy decisions and prove that translated authorization models for Apache Ranger, PostgreSQL, Snowflake, and Unity Catalog preserve them. Ranger agreed with the expected decisions on all 122,880 generated requests, and a fault study rejected all 157 injected faulty artifacts.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.14398\">arXiv:2612.14398</a>, <a href=\"https://paperswithlean.com/paper/2612.14398.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-09T12:00:00Z",
-   "tags": [
-    "Verification",
-    "authorization",
-    "cedar",
-    "data platforms"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne",
-   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne",
-   "title": "Yoichi Hirai adds con-panqueque, a verified checker, to Lean Kernel Arena",
-   "content_html": "<p><a class=\"inl\" href=\"https://arena.lean-lang.org/checker/con-panqueque/\" rel=\"noopener\">con-panqueque</a> ports <a class=\"inl\" href=\"https://github.com/leanprover/con-leche\" rel=\"noopener\">con-leche</a>, a verified Lean 4 kernel checker, to Pancake (CakeML's low-level language), with a Lean proof that it accepts only what con-leche's pure checker accepts. The proof rests on stated assumptions, including Flapjack's model of Pancake semantics matching the CakeML compiler; Claude, an AI, wrote <a class=\"inl\" href=\"https://github.com/flamingoponderado/con-panqueque\" rel=\"noopener\">the experimental code</a> under human guidance.</p><p>Sources: <a href=\"https://arena.lean-lang.org/checker/con-panqueque/\">arena.lean-lang.org</a>, <a href=\"https://github.com/flamingoponderado/con-panqueque\">flamingoponderado/con-panqueque</a>, <a href=\"https://github.com/leanprover/lean-kernel-arena/pull/439\">lean-kernel-arena#439</a></p>",
-   "date_published": "2026-12-09T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "kernel checker",
-    "cakeml",
-    "lean kernel arena"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-sankalp-gambhir-proves-word-equations-with-length-constraints-un",
-   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-sankalp-gambhir-proves-word-equations-with-length-constraints-un",
-   "title": "Sankalp Gambhir proves word equations with length constraints undecidable via Lean-verified reduction",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.13897\" rel=\"noopener\">The result</a> holds over the binary alphabet, even for a single word equation with length equalities, and answers a long-standing open problem that matters for SMT string solving. Sankalp Gambhir implements <a class=\"inl\" href=\"https://doi.org/10.5281/zenodo.24983990\" rel=\"noopener\">the reduction from Diophantine satisfiability</a> in Lean 4 and proves it satisfiability-preserving, using only the standard library and no non-standard axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.13897\">arXiv:2612.13897</a>, <a href=\"https://doi.org/10.5281/zenodo.24983990\">doi.org</a>, <a href=\"https://paperswithlean.com/paper/2612.13897.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-08T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "undecidability",
-    "smt",
-    "word equations"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-bowen-deng-proves-a-5-6-approximation-for-general-weighted-max-s",
-   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-bowen-deng-proves-a-5-6-approximation-for-general-weighted-max-s",
-   "title": "Bowen Deng proves a 5/6-approximation for General Weighted MAX-SAT, checked in Lean",
-   "content_html": "<p>Bowen Deng's <a class=\"inl\" href=\"https://arxiv.org/abs/2612.14603\" rel=\"noopener\">4/5- and 5/6-approximation algorithms</a> achieve expected ratios of at least 0.801 and 0.833334, improving on 0.7968, the best rigorously proved ratio since 2005. Both expected-ratio theorems are machine-checked in Lean 4.27.0 using only standard axioms, including 150,992 exact-integer certificates checked in Lean's kernel; the full verification package is forthcoming.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.14603\">arXiv:2612.14603</a>, <a href=\"https://paperswithlean.com/paper/2612.14603.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-09T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "max-sat",
-    "approximation algorithms",
-    "certificates"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-08/#2026-12-08-ai-systems-find-solution-to-chern-s-spherical-bernstein-problem",
-   "url": "https://leanweekly.news/2026-12-08/#2026-12-08-ai-systems-find-solution-to-chern-s-spherical-bernstein-problem",
-   "title": "AI systems find solution to Chern's spherical Bernstein problem in odd dimensions",
-   "content_html": "<p>Ziyang Qin, Tongrui Wang and Xin Zhou report <a class=\"inl\" href=\"https://arxiv.org/abs/2612.11652\" rel=\"noopener\">embedded minimal hyperspheres other than equators</a> in round spheres of every odd dimension from nine up, completing the problem's solution. An <a class=\"inl\" href=\"https://github.com/qinz1yang/SphericalBernstein\" rel=\"noopener\">AI-written Lean 4 proof</a> covers the deformation of almost minimal spheres into minimal ones, conditional on fourteen statements verified by interval-arithmetic programs.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.11652\">arXiv:2612.11652</a>, <a href=\"https://github.com/qinz1yang/SphericalBernstein\">qinz1yang/SphericalBernstein</a>, <a href=\"https://paperswithlean.com/paper/2612.11652.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-07T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "ai",
-    "geometry",
-    "mathlib"
    ]
   }
  ]
