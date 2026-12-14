@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro",
+   "url": "https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro",
+   "title": "Rupert Levene formalizes the failure of the Connes embedding property in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/levene-math/connes-embedding-lean\" rel=\"noopener\">The formalization</a> proves that some separable II₁ factor has no trace-preserving embedding into R^ω, the tracial ultrapower of the hyperfinite II₁ factor, for any nonprincipal ultrafilter ω, and that some tracial state's moments on finitely many elements cannot be approximated by normalized matrix traces. AI coding agents assisted; no independent human review is claimed.</p><p>Sources: <a href=\"https://github.com/levene-math/connes-embedding-lean\">levene-math/connes-embedding-lean</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000048&amp;version=1\">palomar-registry.org</a></p>",
+   "date_published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "operator algebras",
+    "connes embedding",
+    "mip*=re"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit",
    "url": "https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit",
    "title": "Beneficial AI Foundation publishes LeanTLS, a TLS 1.3 library with Lean proofs",
@@ -640,19 +653,6 @@
     "law",
     "montreal",
     "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-09/#2026-12-09-goutham-reddy-aenugu-shares-mathlib-free-lean-proofs-for-mcp-and",
-   "url": "https://leanweekly.news/2026-12-09/#2026-12-09-goutham-reddy-aenugu-shares-mathlib-free-lean-proofs-for-mcp-and",
-   "title": "Goutham Reddy Aenugu shares Mathlib-free Lean proofs for MCP and database systems",
-   "content_html": "<p>Pinned to Lean v4.35.0, the repositories are a <a class=\"inl\" href=\"https://github.com/gouthamaenugu/pg-mcp-governance-guard\" rel=\"noopener\">PostgreSQL 18 SQL governance guard</a> (22 theorems), an <a class=\"inl\" href=\"https://github.com/gouthamaenugu/geode-diagnostics-mcp\" rel=\"noopener\">Apache Geode diagnostics server</a> (23) proving timed-out hosts never yield a HEALTHY verdict, a <a class=\"inl\" href=\"https://github.com/gouthamaenugu/pg-failover-verify\" rel=\"noopener\">failover verifier</a> (30) and a cache invalidation protocol (21). Also shared: qcert v0.2.0, which compiles OpenQASM 3 circuits to and from Lean 4.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/with/648671813\">leanprover.zulipchat.com</a>, <a href=\"https://github.com/gouthamaenugu/pg-mcp-governance-guard\">gouthamaenugu/pg-mcp-governance-guard</a>, <a href=\"https://github.com/gouthamaenugu/geode-diagnostics-mcp\">gouthamaenugu/geode-diagnostics-mcp</a>, <a href=\"https://github.com/gouthamaenugu/pg-failover-verify\">gouthamaenugu/pg-failover-verify</a>, <a href=\"https://github.com/gouthamaenugu/pg-valkey-invalidation\">gouthamaenugu/pg-valkey-invalidation</a>, <a href=\"https://github.com/gouthamaenugu/qcert\">gouthamaenugu/qcert</a></p>",
-   "date_published": "2026-12-09T12:00:00Z",
-   "tags": [
-    "Verification",
-    "mcp",
-    "databases",
-    "software verification"
    ]
   }
  ]

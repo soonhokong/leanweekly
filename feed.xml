@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Rupert Levene formalizes the failure of the Connes embedding property in Lean</title>
+<link>https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/levene-math/connes-embedding-lean" rel="noopener"&gt;The formalization&lt;/a&gt; proves that some separable II₁ factor has no trace-preserving embedding into R^ω, the tracial ultrapower of the hyperfinite II₁ factor, for any nonprincipal ultrafilter ω, and that some tracial state's moments on finitely many elements cannot be approximated by normalized matrix traces. AI coding agents assisted; no independent human review is claimed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/levene-math/connes-embedding-lean"&gt;levene-math/connes-embedding-lean&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000048&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Beneficial AI Foundation publishes LeanTLS, a TLS 1.3 library with Lean proofs</title>
 <link>https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;Lean proves that one borough's two first-offence fine ranges for riding a motorcycle on a bike path ($100 to $200, $30 to $50) share no amount. Python checks cover the bylaw catalogue's nearly 30,000 entries, and &lt;a class="inl" href="https://github.com/hristovassilev/lean-montreal-law" rel="noopener"&gt;hristovassilev&lt;/a&gt; has found no case where obeying one binding rule forces someone to break another.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/hristovassilev/lean-montreal-law"&gt;hristovassilev/lean-montreal-law&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Goutham Reddy Aenugu shares Mathlib-free Lean proofs for MCP and database systems</title>
-<link>https://leanweekly.news/2026-12-09/#2026-12-09-goutham-reddy-aenugu-shares-mathlib-free-lean-proofs-for-mcp-and</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-09/#2026-12-09-goutham-reddy-aenugu-shares-mathlib-free-lean-proofs-for-mcp-and</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;Pinned to Lean v4.35.0, the repositories are a &lt;a class="inl" href="https://github.com/gouthamaenugu/pg-mcp-governance-guard" rel="noopener"&gt;PostgreSQL 18 SQL governance guard&lt;/a&gt; (22 theorems), an &lt;a class="inl" href="https://github.com/gouthamaenugu/geode-diagnostics-mcp" rel="noopener"&gt;Apache Geode diagnostics server&lt;/a&gt; (23) proving timed-out hosts never yield a HEALTHY verdict, a &lt;a class="inl" href="https://github.com/gouthamaenugu/pg-failover-verify" rel="noopener"&gt;failover verifier&lt;/a&gt; (30) and a cache invalidation protocol (21). Also shared: qcert v0.2.0, which compiles OpenQASM 3 circuits to and from Lean 4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/with/648671813"&gt;leanprover.zulipchat.com&lt;/a&gt;, &lt;a href="https://github.com/gouthamaenugu/pg-mcp-governance-guard"&gt;gouthamaenugu/pg-mcp-governance-guard&lt;/a&gt;, &lt;a href="https://github.com/gouthamaenugu/geode-diagnostics-mcp"&gt;gouthamaenugu/geode-diagnostics-mcp&lt;/a&gt;, &lt;a href="https://github.com/gouthamaenugu/pg-failover-verify"&gt;gouthamaenugu/pg-failover-verify&lt;/a&gt;, &lt;a href="https://github.com/gouthamaenugu/pg-valkey-invalidation"&gt;gouthamaenugu/pg-valkey-invalidation&lt;/a&gt;, &lt;a href="https://github.com/gouthamaenugu/qcert"&gt;gouthamaenugu/qcert&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
