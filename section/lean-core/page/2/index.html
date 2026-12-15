@@ -30,8 +30,35 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 174 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-10-29-mac-malone-opens-lake-pull-request-to-reduce-build-store-content">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-20">Oct 20</time><button class="copy" type="button" hidden data-link="../../../../2026-10-29/#2026-10-29-mac-malone-opens-lake-pull-request-to-reduce-build-store-content" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Mac Malone opens Lake pull request to reduce build-store contention</h2>
+    <p class="card-text">The pending change (<a class="inl" href="https://github.com/leanprover/lean4/pull/15805" rel="noopener">#15805</a>) has <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a> first fetch transitive artifacts from a single build-store snapshot, falling back to the real build store only when an artifact is missing. Mac Malone also opened <a class="inl" href="https://github.com/leanprover/lean4/pull/16083" rel="noopener">#16083</a> to benchmark Lake's module setup computation, which experiments show is a significant scalability chokepoint in projects with thousands of modules.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15805" rel="noopener">lean4#15805</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16083" rel="noopener">lean4#16083</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-26">Oct 26</time><button class="copy" type="button" hidden data-link="../../../../2026-10-26/#2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">cedar-policy publishes lean-parser-generator, which generates validated LR(1) parsers in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">The tool</a> turns an LR(1) grammar in a .lig file into a compiled Lean parser, plus certificates that Lean checks to prove the parser agrees with a generated dependent specification. It follows the a-posteriori validation architecture also used by Menhir's verified back end, so the automaton construction and code generator need not be trusted.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">cedar-policy/lean-parser-generator</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-10-25-joachim-breitner-releases-con-agua-a-lean-checker-with-verified">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-25">Oct 25</time><button class="copy" type="button" hidden data-link="../../../../2026-10-25/#2026-10-25-joachim-breitner-releases-con-agua-a-lean-checker-with-verified" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Joachim Breitner releases con-agua, a Lean checker with verified x86 assembly</h2>
+    <p class="card-text">Written by AI under Joachim Breitner's supervision, <a class="inl" href="https://github.com/leanprover/con-agua/" rel="noopener">con-agua</a> is an <a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">x86 assembly port</a> of the external Lean checker <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a> and requires the Kraken x86 semantics to be correct in place of the Lean compiler and runtime. A 5MB assembly file and a 200-line main.c, plus one data file, are all it needs.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/con-agua/" rel="noopener">leanprover/con-agua</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">leanprover.zulipchat.com</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-10-22-leo-de-moura-adds-three-lia-changes-that-avoid-large-case-splits">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -222,33 +249,6 @@
     <h2 class="card-title">Lean runtime now compiles mimalloc in and trims elaboration overhead</h2>
     <p class="card-text">Julia Markus Himmel merged a change that <a class="inl" href="https://github.com/leanprover/lean4/pull/15017" rel="noopener">compiles mimalloc as part of the Lean runtime</a>, and Sebastian Ullrich <a class="inl" href="https://github.com/leanprover/lean4/pull/14982" rel="noopener">moved rarely-updated Core.Context fields into a cold subobject</a> (mathlib4: -0.82% instructions, -2.03% wall-clock). Lean also updated to <a class="inl" href="https://github.com/leanprover/lean4/pull/15060" rel="noopener">mimalloc 3.4.5</a>, fixing a Windows memory leak, and CI changes should halve merge queue run times.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15017" rel="noopener">lean4#15017</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14982" rel="noopener">lean4#14982</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15060" rel="noopener">lean4#15060</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15123" rel="noopener">lean4#15123</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-09-17-wojciech-nawrocki-adds-an-html-type-and-html-like-syntax-to-lean">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-17">Sep 17</time><button class="copy" type="button" hidden data-link="../../../../2026-09-17/#2026-09-17-wojciech-nawrocki-adds-an-html-type-and-html-like-syntax-to-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Wojciech Nawrocki adds an HTML type and HTML-like syntax to Lean</h2>
-    <p class="card-text">Two merged pull requests add <code>Lean.Data.Html</code>, a type of HTML forests aimed primarily at authoring HTML, with a renderer that produces a String, plus HTML-like syntax with an elaborator into that type. Companion downstream-lean4 pull requests adopt the type and syntax throughout supported packages.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14935" rel="noopener">lean4#14935</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/15002" rel="noopener">lean4#15002</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-09-03-arthur-adjedj-opens-meta-issue-planning-a-renovation-of-lean-s-k">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-31">Aug 31</time><button class="copy" type="button" hidden data-link="../../../../2026-09-03/#2026-09-03-arthur-adjedj-opens-meta-issue-planning-a-renovation-of-lean-s-k" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Arthur Adjedj opens meta issue planning a renovation of Lean's kernel logic</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/issues/14977" rel="noopener">Arthur Adjedj's plan</a> aims for a kernel that is easier to implement bug-free and to verify, with a decidable, transitive definitional equality algorithm and inductive features declared explicitly by the elaborator. Recursive predicates like Acc would lose large elimination, and kernel changes would ship in a single release.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/issues/14977" rel="noopener">lean4#14977</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-09-03-alex-meiburg-adds-eink0rn-a-haskell-lean-4-kernel-to-the-arena">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-30">Aug 30</time><button class="copy" type="button" hidden data-link="../../../../2026-09-03/#2026-09-03-alex-meiburg-adds-eink0rn-a-haskell-lean-4-kernel-to-the-arena" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Alex Meiburg adds eink0rn, a Haskell Lean 4 kernel, to the arena</h2>
-    <p class="card-text">Alex Meiburg's <a class="inl" href="https://github.com/leanprover/lean-kernel-arena/pull/177" rel="noopener">eink0rn</a>, a clean-room Lean 4 kernel in Haskell generated mostly by Claude, was merged into the <a class="inl" href="https://arena.lean-lang.org/" rel="noopener">Lean Kernel Arena</a>, which tests and benchmarks proof checkers for Lean. In the current round it answers all 72 invalid and 136 valid tests correctly and checks the mathlib test in 28.4 minutes.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-kernel-arena/pull/177" rel="noopener">lean-kernel-arena#177</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/" rel="noopener">arena.lean-lang.org</a></p>
   </div>
 </article>
 </div>

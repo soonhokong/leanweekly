@@ -4,6 +4,33 @@
 
 ## Latest items
 
+- [Alexey Balitskiy and Dmitry Krachun register Lean proof of affine plank conjecture](https://leanweekly.news/2026-12-15/#2026-12-15-alexey-balitskiy-and-dmitry-krachun-register-lean-proof-of-affin): AI and formalization, 2026-12-15
+- [Axiom Math formalizes Deligne's theorem on the Ramanujan–Petersson conjecture in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-axiom-math-formalizes-deligne-s-theorem-on-the-ramanujan-peterss): AI and formalization, 2026-12-10
+- [Researchers prove in Lean that Laderman's 3x3 matrix multiplication algorithm is optimal](https://leanweekly.news/2026-12-15/#2026-12-15-researchers-prove-in-lean-that-laderman-s-3x3-matrix-multiplicat): AI and formalization, 2026-12-12
+- [Ilan Doron-Arad and Elchanan Mossel prove three-body problem PSPACE-hard, verified in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-ilan-doron-arad-and-elchanan-mossel-prove-three-body-problem-psp): AI and formalization, 2026-12-14
+- [Andrew Sutherland checks Alpöge–Anonymous–Claude Lean proofs: all 41 statements pass](https://leanweekly.news/2026-12-15/#2026-12-15-andrew-sutherland-checks-alp-ge-anonymous-claude-lean-proofs-all): AI and formalization, 2026-12-14
+- [Bruce A. Bassett claims proofs of shearfree conjecture, with AI-generated Lean formalization](https://leanweekly.news/2026-12-15/#2026-12-15-bruce-a-bassett-claims-proofs-of-shearfree-conjecture-with-ai-ge): AI and formalization, 2026-12-10
+- [Junbin Huang and Chunhui Liu complete dimension growth conjecture, verified in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-junbin-huang-and-chunhui-liu-complete-dimension-growth-conjectur): AI and formalization, 2026-12-08
+- [Language model proves 115 of 134 database theory complexity results in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-language-model-proves-115-of-134-database-theory-complexity-resu): AI and formalization, 2026-12-11
+- [Lynn Hughes uses Codex agents to disprove Rado’s boundedness conjecture in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-lynn-hughes-uses-codex-agents-to-disprove-rado-s-boundedness-con): AI and formalization, 2026-12-14
+- [Ilia Bardamov posts proof of Gilbert-Pollak conjecture, formalized in Lean 4](https://leanweekly.news/2026-12-15/#2026-12-15-ilia-bardamov-posts-proof-of-gilbert-pollak-conjecture-formalize): AI and formalization, 2026-12-13
+- [Umberto Perna formalizes the unrestricted Hilbert–Smith statement in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-umberto-perna-formalizes-the-unrestricted-hilbert-smith-statemen): AI and formalization, 2026-12-14
+- [IgorBlink's Lean 4 project checks citations, dates and amounts in Kazakhstan's laws](https://leanweekly.news/2026-12-15/#2026-12-15-igorblink-s-lean-4-project-checks-citations-dates-and-amounts-in): AI and formalization, 2026-12-15
+- [Meta Research releases Leanified Hoare Logic for AI-assisted code proof in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-meta-research-releases-leanified-hoare-logic-for-ai-assisted-cod): AI and formalization, 2026-12-12
+- [Amazon uses LLMs and Lean to verify AWS Aurora's data distribution protocol](https://leanweekly.news/2026-12-15/#2026-12-15-amazon-uses-llms-and-lean-to-verify-aws-aurora-s-data-distributi): Verification, 2026-12-14
+- [Meta Research releases code-proof, an agent skill that finds bugs with Lean](https://leanweekly.news/2026-12-15/#2026-12-15-meta-research-releases-code-proof-an-agent-skill-that-finds-bugs): Verification, 2026-12-15
+- [Feiyang Chen and coauthors build VessaCC, a certified C compiler in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-feiyang-chen-and-coauthors-build-vessacc-a-certified-c-compiler): Verification, 2026-12-12
+- [VERSE lab's InVeil verifies distributed protocols with an AI agent and Lean](https://leanweekly.news/2026-12-15/#2026-12-15-verse-lab-s-inveil-verifies-distributed-protocols-with-an-ai-age): Verification, 2026-12-13
+- [Anthony Leverrier posts Lean-checked security proof for quantum key distribution](https://leanweekly.news/2026-12-15/#2026-12-15-anthony-leverrier-posts-lean-checked-security-proof-for-quantum): Verification, 2026-12-11
+- [Bhuvanesh S Kayarabettu's Axilicon proves chip netlists meet their specifications in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-bhuvanesh-s-kayarabettu-s-axilicon-proves-chip-netlists-meet-the): Verification, 2026-12-11
+- [Zhenyuan Zhou and coauthors verify reinforcement learning control planes with Lean 4](https://leanweekly.news/2026-12-15/#2026-12-15-zhenyuan-zhou-and-coauthors-verify-reinforcement-learning-contro): Verification, 2026-12-13
+- [Quinn Wilton releases burnish, an Elixir code simplifier backed by Lean proofs](https://leanweekly.news/2026-12-15/#2026-12-15-quinn-wilton-releases-burnish-an-elixir-code-simplifier-backed-b): Verification, 2026-12-15
+- [Yasir Mahmud audits 14,294 theorems from twelve public Lean 4 hardware projects](https://leanweekly.news/2026-12-15/#2026-12-15-yasir-mahmud-audits-14-294-theorems-from-twelve-public-lean-4-ha): Verification, 2026-12-11
+- [Jie-Jing Shao and co-authors enforce rules on AI agents with Lean-verified guards](https://leanweekly.news/2026-12-15/#2026-12-15-jie-jing-shao-and-co-authors-enforce-rules-on-ai-agents-with-lea): Verification, 2026-12-12
+- [Lean v4.37.0 released with faster type class resolution](https://leanweekly.news/2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution): Lean core, 2026-12-14
+- [Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena](https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker): Lean core, 2026-12-13
+- [Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF](https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe): Lean core, 2026-12-10
+- [Paper shows the FIFO queue is in Common2, answering a 1993 question](https://leanweekly.news/2026-12-15/#2026-12-15-paper-shows-the-fifo-queue-is-in-common2-answering-a-1993-questi): Papers and events, 2026-12-14
 - [Rupert Levene formalizes the failure of the Connes embedding property in Lean](https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro): AI and formalization, 2026-12-14
 - [Beneficial AI Foundation publishes LeanTLS, a TLS 1.3 library with Lean proofs](https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit): Verification, 2026-12-12
 - [Wenlan Wei formalizes Jake Brukhman's proof of Thomassé's directed path conjecture](https://leanweekly.news/2026-12-13/#2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe): AI and formalization, 2026-12-13
@@ -77,33 +104,6 @@
 - [Richardson Dackam encodes Canadian federal law in Lean, kernel-checking its cross-references](https://leanweekly.news/2026-12-08/#2026-12-08-richardson-dackam-encodes-canadian-federal-law-in-lean-kernel-ch): AI and formalization, 2026-12-08
 - [François G. Dorais and Claude build lean4-mpn, verified GMP-style multi-precision arithmetic](https://leanweekly.news/2026-12-08/#2026-12-08-fran-ois-g-dorais-and-claude-build-lean4-mpn-verified-gmp-style): Verification, 2026-12-06
 - [Leo Brunswic and coauthors let Claude agents optimise a Lean-certified Python interpreter](https://leanweekly.news/2026-12-08/#2026-12-08-leo-brunswic-and-coauthors-let-claude-agents-optimise-a-lean-cer): Verification, 2026-12-04
-- [Anneal uses Lean 4 to verify Rust programs, including unsafe Rust](https://leanweekly.news/2026-12-08/#2026-12-08-anneal-uses-lean-4-to-verify-rust-programs-including-unsafe-rust): Verification, 2026-12-08
-- [Olaoluwa Osuntokun publishes Lean proofs for a 384-bit analogue of Bitcoin's secp256k1](https://leanweekly.news/2026-12-08/#2026-12-08-olaoluwa-osuntokun-publishes-lean-proofs-for-a-384-bit-analogue): Verification, 2026-12-08
-- [Lei Yang and coauthors present DGPType, a Lean-verified statistical assumption checker](https://leanweekly.news/2026-12-08/#2026-12-08-lei-yang-and-coauthors-present-dgptype-a-lean-verified-statistic): Verification, 2026-12-04
-- [Kiran shares Mochi, an LLM-written, verified version control system in Lean](https://leanweekly.news/2026-12-08/#2026-12-08-kiran-shares-mochi-an-llm-written-verified-version-control-syste): Verification, 2026-12-07
-- [Xiang Gao formalizes integer division laws for compilers in Lean](https://leanweekly.news/2026-12-08/#2026-12-08-xiang-gao-formalizes-integer-division-laws-for-compilers-in-lean): Verification, 2026-12-06
-- [Arslan Mumtaz and Mridula Singh check secure-positioning proofs in Lean 4](https://leanweekly.news/2026-12-08/#2026-12-08-arslan-mumtaz-and-mridula-singh-check-secure-positioning-proofs): Verification, 2026-12-06
-- [Georgios Feretzakis and Alexandros Papaspyridis pair ML-DSA-44 fault study with Lean proofs](https://leanweekly.news/2026-12-08/#2026-12-08-georgios-feretzakis-and-alexandros-papaspyridis-pair-ml-dsa-44-f): Verification, 2026-12-05
-- [Adithya Srivatsa publishes a verified RFC 1035 DNS codec in Lean 4](https://leanweekly.news/2026-12-08/#2026-12-08-adithya-srivatsa-publishes-a-verified-rfc-1035-dns-codec-in-lean): Verification, 2026-12-08
-- [Vesa Halava and Ville Salo prove four-pair Post Correspondence undecidability in Lean](https://leanweekly.news/2026-12-08/#2026-12-08-vesa-halava-and-ville-salo-prove-four-pair-post-correspondence-u): Papers and events, 2026-12-06
-- [MohammadTaghi Hajiaghayi and Danny Mittal report Lean-verified results settling k-Set Packing approximability](https://leanweekly.news/2026-12-08/#2026-12-08-mohammadtaghi-hajiaghayi-and-danny-mittal-report-lean-verified-r): Papers and events, 2026-12-04
-- [Thibault Dardinier, Matej Martinček, and Peter Müller present Relational Hyper Hoare Logic](https://leanweekly.news/2026-12-08/#2026-12-08-thibault-dardinier-matej-martin-ek-and-peter-m-ller-present-rela): Papers and events, 2026-12-04
-- [Levent Alpöge produces Lean counterexample to smooth 4D Poincaré conjecture with Claude](https://leanweekly.news/2026-12-08/#2026-12-08-levent-alp-ge-produces-lean-counterexample-to-smooth-4d-poincar): AI and formalization, 2026-12-08
-- [Wentao Li registers Lean proof that the Köthe conjecture is false](https://leanweekly.news/2026-12-06/#2026-12-06-wentao-li-registers-lean-proof-that-the-k-the-conjecture-is-fals): AI and formalization, 2026-12-06
-- [Peter Scholze announces a Lean proof of resolution of singularities](https://leanweekly.news/2026-12-06/#2026-12-06-peter-scholze-announces-a-lean-proof-of-resolution-of-singularit): AI and formalization, 2026-12-06
-- [Google DeepMind releases AI-generated Lean formalizations of more than 20,000 papers](https://leanweekly.news/2026-12-06/#2026-12-06-google-deepmind-releases-ai-generated-lean-formalizations-of-mor): AI and formalization, 2026-12-05
-- [Scott Armstrong and Ahmed Bou-Rabee formalize a wave turbulence theorem in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-scott-armstrong-and-ahmed-bou-rabee-formalize-a-wave-turbulence): AI and formalization, 2026-12-04
-- [Robert Joseph George and coauthors formalize Navier-Stokes nonuniqueness proof in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-robert-joseph-george-and-coauthors-formalize-navier-stokes-nonun): AI and formalization, 2026-12-02
-- [GitHub user apgoucher publishes Lean proof equating the Z₂ and BM4 ordinals](https://leanweekly.news/2026-12-04/#2026-12-04-github-user-apgoucher-publishes-lean-proof-equating-the-z-and-bm): AI and formalization, 2026-12-04
-- [Columbia University and CertiK researchers find 66 GPU kernel bugs with TensorLean](https://leanweekly.news/2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu): Verification, 2026-12-04
-- [Wenqi Zhu and coauthors resolve Blekherman–Dunbar–Sinn conjecture with Lean-checked proof](https://leanweekly.news/2026-12-04/#2026-12-04-wenqi-zhu-and-coauthors-resolve-blekherman-dunbar-sinn-conjectur): AI and formalization, 2026-12-03
-- [Carlo Perassi registers a Lean proof of Baker's theorem with Palomar](https://leanweekly.news/2026-12-04/#2026-12-04-carlo-perassi-registers-a-lean-proof-of-baker-s-theorem-with-pal): AI and formalization, 2026-12-04
-- [Wenji Fang and co-authors present LeanHardware for verifying LLM-generated Verilog in Lean](https://leanweekly.news/2026-12-04/#2026-12-04-wenji-fang-and-co-authors-present-leanhardware-for-verifying-llm): Verification, 2026-12-03
-- [Quietus uses Lean to find 32 DMA violations in Linux and Zephyr](https://leanweekly.news/2026-12-04/#2026-12-04-quietus-uses-lean-to-find-32-dma-violations-in-linux-and-zephyr): Verification, 2026-12-03
-- [Hiroki Fukui audits four open-source dive planners with Lean-proved theorems](https://leanweekly.news/2026-12-04/#2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro): Verification, 2026-12-03
-- [François Garillot formalizes zero-knowledge results for STARKs in Lean 4](https://leanweekly.news/2026-12-04/#2026-12-04-fran-ois-garillot-formalizes-zero-knowledge-results-for-starks-i): Verification, 2026-12-04
-- [MedLean uses Lean 4 to audit LLM cancer care plans against guidelines](https://leanweekly.news/2026-12-04/#2026-12-04-medlean-uses-lean-4-to-audit-llm-cancer-care-plans-against-guide): Verification, 2026-12-03
-- [Petr Sosík shows catalytic P systems with one catalyst are computationally complete](https://leanweekly.news/2026-12-04/#2026-12-04-petr-sos-k-shows-catalytic-p-systems-with-one-catalyst-are-compu): Papers and events, 2026-12-02
 
 ## Weeks (Friday to Thursday)
 
@@ -149,6 +149,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 15, 2026](https://leanweekly.news/2026-12-15/items.md)
 - [Published Dec 14, 2026](https://leanweekly.news/2026-12-14/items.md)
 - [Published Dec 13, 2026](https://leanweekly.news/2026-12-13/items.md)
 - [Published Dec 12, 2026](https://leanweekly.news/2026-12-12/items.md)

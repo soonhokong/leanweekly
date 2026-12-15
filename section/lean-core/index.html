@@ -30,8 +30,36 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 171 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 174 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-14">Dec 14</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean v4.37.0 released with faster type class resolution</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="noopener">The release</a> makes type class resolution reuse cached results more often, so building all of <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> takes about 2.7% less wall-clock time. It also reimplements IO.Process.spawn, making spawning much faster in processes that use a lot of memory, and fixes several bugs in Std.Http's HTTP/1.1 client and server.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="noopener">lean4 v4.37.0</a><span class="dot" aria-hidden="true">·</span><a href="https://lean-lang.org/doc/reference/latest/releases/v4.37.0/" rel="noopener">v4.37.0 release notes</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-13">Dec 13</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/vjeux/slean" rel="noopener">slean</a> is an experimental Rust reimplementation of the entire Lean 4 toolchain, designed as a drop-in replacement for official Lean v4.36.0 and written by AI agents under human guidance. <a class="inl" href="https://arena.lean-lang.org/checker/slean/" rel="noopener">Its kernel</a> decides definitional equality by normalization by evaluation and was tested against Lean's 4,563-file official test suite and all 8,713 <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> modules.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arena.lean-lang.org/checker/slean/" rel="noopener">arena.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/vjeux/slean" rel="noopener">vjeux/slean</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean-kernel-arena/pull/451" rel="noopener">lean-kernel-arena#451</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-10">Dec 10</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF</h2>
+    <p class="card-text">QED_LEAF adds checks atop Lean 4.35.0's validation layer (lake check, lake <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a>): it protects theorem statements, allows only approved axioms and compiled code, and decides through a Lean function with 20 proved theorems. The formalization (70,418 modules including imports) passed in 8 hours 39 minutes, and QED_LEAF rejected or refused all 20 test attacks.</p>
+    <figure class="media media-paper"><img src="../../assets/img/548c4485daa0bed5-480.webp" srcset="../../assets/img/548c4485daa0bed5-480.webp 480w, ../../assets/img/548c4485daa0bed5-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.17783" rel="noopener">arXiv:2612.17783</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/vaibhav-baj/QED_LEAF" rel="noopener">vaibhav-baj/QED_LEAF</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -222,33 +250,6 @@
     <h2 class="card-title">Leo de Moura makes grind failure messages short by default</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/15906" rel="noopener">Pull request #15906</a> made diagnostics opt-in via +verbose, so failures showed only the remaining goal and a hint; collecting and printing diagnostics took about 38% of the time spent on easy failing lia goals. <a class="inl" href="https://github.com/leanprover/lean4/pull/16073" rel="noopener">Pull request #16073</a> shortened the failure message further, naming the invoked tactic, such as lia, without printing the goal.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15906" rel="noopener">lean4#15906</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16073" rel="noopener">lean4#16073</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-10-29-mac-malone-opens-lake-pull-request-to-reduce-build-store-content">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-20">Oct 20</time><button class="copy" type="button" hidden data-link="../../2026-10-29/#2026-10-29-mac-malone-opens-lake-pull-request-to-reduce-build-store-content" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Mac Malone opens Lake pull request to reduce build-store contention</h2>
-    <p class="card-text">The pending change (<a class="inl" href="https://github.com/leanprover/lean4/pull/15805" rel="noopener">#15805</a>) has <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a> first fetch transitive artifacts from a single build-store snapshot, falling back to the real build store only when an artifact is missing. Mac Malone also opened <a class="inl" href="https://github.com/leanprover/lean4/pull/16083" rel="noopener">#16083</a> to benchmark Lake's module setup computation, which experiments show is a significant scalability chokepoint in projects with thousands of modules.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/15805" rel="noopener">lean4#15805</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16083" rel="noopener">lean4#16083</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-26">Oct 26</time><button class="copy" type="button" hidden data-link="../../2026-10-26/#2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">cedar-policy publishes lean-parser-generator, which generates validated LR(1) parsers in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">The tool</a> turns an LR(1) grammar in a .lig file into a compiled Lean parser, plus certificates that Lean checks to prove the parser agrees with a generated dependent specification. It follows the a-posteriori validation architecture also used by Menhir's verified back end, so the automaton construction and code generator need not be trusted.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">cedar-policy/lean-parser-generator</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-10-25-joachim-breitner-releases-con-agua-a-lean-checker-with-verified">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-25">Oct 25</time><button class="copy" type="button" hidden data-link="../../2026-10-25/#2026-10-25-joachim-breitner-releases-con-agua-a-lean-checker-with-verified" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Joachim Breitner releases con-agua, a Lean checker with verified x86 assembly</h2>
-    <p class="card-text">Written by AI under Joachim Breitner's supervision, <a class="inl" href="https://github.com/leanprover/con-agua/" rel="noopener">con-agua</a> is an <a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">x86 assembly port</a> of the external Lean checker <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a> and requires the Kraken x86 semantics to be correct in place of the Lean compiler and runtime. A 5MB assembly file and a 200-line main.c, plus one data file, are all it needs.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/con-agua/" rel="noopener">leanprover/con-agua</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-agua.2C.20an.20x86.20assembly.20port.20of.20con-leche/with/634779855" rel="noopener">leanprover.zulipchat.com</a></p>
   </div>
 </article>
 </div>
