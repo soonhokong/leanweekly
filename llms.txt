@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs](https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in): AI and formalization, 2026-12-16
 - [AI agents write Lean proof answering two open questions about Banach spaces](https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba): AI and formalization, 2026-12-15
 - [Alex Gerko formalizes Dulac finiteness for planar polynomial vector fields in Lean](https://leanweekly.news/2026-12-16/#2026-12-16-alex-gerko-formalizes-dulac-finiteness-for-planar-polynomial-vec): AI and formalization, 2026-12-15
 - [Teng Zhang proves the Krzyż conjecture, with a Lean 4 formalization](https://leanweekly.news/2026-12-16/#2026-12-16-teng-zhang-proves-the-krzy-conjecture-with-a-lean-4-formalizatio): AI and formalization, 2026-12-14
@@ -103,7 +104,6 @@
 - [Kang Seonghoon publishes Mathri, a Lean-verified mathematical library with tunable speed-precision trade-offs](https://leanweekly.news/2026-12-09/#2026-12-09-kang-seonghoon-publishes-mathri-a-lean-verified-mathematical-lib): Verification, 2026-12-09
 - [Pratyush Anand and coauthors verify a quantum compiler's key transformations in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-pratyush-anand-and-coauthors-verify-a-quantum-compiler-s-key-tra): Verification, 2026-12-08
 - [Sehyeok Park and co-authors verify round-to-odd dot products in Lean 4](https://leanweekly.news/2026-12-09/#2026-12-09-sehyeok-park-and-co-authors-verify-round-to-odd-dot-products-in): Verification, 2026-12-08
-- [Ryan Williams builds LiquidWasm, a WebAssembly policy monitor compiler with Lean proofs](https://leanweekly.news/2026-12-09/#2026-12-09-ryan-williams-builds-liquidwasm-a-webassembly-policy-monitor-com): Verification, 2026-12-08
 
 ## Weeks (Friday to Thursday)
 

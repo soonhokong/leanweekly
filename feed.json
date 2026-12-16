@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in",
+   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in",
+   "title": "Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs",
+   "content_html": "<p>Jedrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael Steiner, working with LLMs since October 2026, provided high-level guidance and credit all new ideas to the models. For now the authors release only <a class=\"inl\" href=\"https://github.com/RaphaelSteiner21/gyarfas-sumner\" rel=\"noopener\">a Lean certificate</a> demonstrating that a formal proof exists, and commit to digesting the proof and publishing a human-written exposition.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000053&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/RaphaelSteiner21/gyarfas-sumner\">RaphaelSteiner21/gyarfas-sumner</a></p>",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "graph theory",
+    "llm",
+    "palomar"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba",
    "url": "https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba",
    "title": "AI agents write Lean proof answering two open questions about Banach spaces",
@@ -640,19 +653,6 @@
     "kernel",
     "rust",
     "ai"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe",
-   "url": "https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe",
-   "title": "Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF",
-   "content_html": "<p>QED_LEAF adds checks atop Lean 4.35.0's validation layer (lake check, lake <a class=\"inl\" href=\"https://github.com/leanprover/comparator\" rel=\"noopener\">comparator</a>): it protects theorem statements, allows only approved axioms and compiled code, and decides through a Lean function with 20 proved theorems. The formalization (70,418 modules including imports) passed in 8 hours 39 minutes, and QED_LEAF rejected or refused all 20 test attacks.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.17783\">arXiv:2612.17783</a>, <a href=\"https://github.com/vaibhav-baj/QED_LEAF\">vaibhav-baj/QED_LEAF</a></p>",
-   "date_published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "proof checking",
-    "security",
-    "riemann hypothesis"
    ]
   }
  ]

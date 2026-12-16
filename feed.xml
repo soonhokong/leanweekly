@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs</title>
+<link>https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Jedrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael Steiner, working with LLMs since October 2026, provided high-level guidance and credit all new ideas to the models. For now the authors release only &lt;a class="inl" href="https://github.com/RaphaelSteiner21/gyarfas-sumner" rel="noopener"&gt;a Lean certificate&lt;/a&gt; demonstrating that a formal proof exists, and commit to digesting the proof and publishing a human-written exposition.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000053&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/RaphaelSteiner21/gyarfas-sumner"&gt;RaphaelSteiner21/gyarfas-sumner&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI agents write Lean proof answering two open questions about Banach spaces</title>
 <link>https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
 <category>Lean core</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/vjeux/slean" rel="noopener"&gt;slean&lt;/a&gt; is an experimental Rust reimplementation of the entire Lean 4 toolchain, designed as a drop-in replacement for official Lean v4.36.0 and written by AI agents under human guidance. &lt;a class="inl" href="https://arena.lean-lang.org/checker/slean/" rel="noopener"&gt;Its kernel&lt;/a&gt; decides definitional equality by normalization by evaluation and was tested against Lean's 4,563-file official test suite and all 8,713 &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; modules.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arena.lean-lang.org/checker/slean/"&gt;arena.lean-lang.org&lt;/a&gt;, &lt;a href="https://github.com/vjeux/slean"&gt;vjeux/slean&lt;/a&gt;, &lt;a href="https://github.com/leanprover/lean-kernel-arena/pull/451"&gt;lean-kernel-arena#451&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF</title>
-<link>https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;QED_LEAF adds checks atop Lean 4.35.0's validation layer (lake check, lake &lt;a class="inl" href="https://github.com/leanprover/comparator" rel="noopener"&gt;comparator&lt;/a&gt;): it protects theorem statements, allows only approved axioms and compiled code, and decides through a Lean function with 20 proved theorems. The formalization (70,418 modules including imports) passed in 8 hours 39 minutes, and QED_LEAF rejected or refused all 20 test attacks.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.17783"&gt;arXiv:2612.17783&lt;/a&gt;, &lt;a href="https://github.com/vaibhav-baj/QED_LEAF"&gt;vaibhav-baj/QED_LEAF&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
