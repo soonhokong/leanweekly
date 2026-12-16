@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Axiom Math formally verifies OpenSSL's TLS 1.3 client in Lean</title>
+<link>https://leanweekly.news/2026-12-16/#2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://axiommath.ai/research/verifying-openssl" rel="noopener"&gt;Axiom Math&lt;/a&gt;, working with the OpenSSL Foundation, proved that in a fixed setup a WebAssembly build of the client matches &lt;a class="inl" href="https://github.com/AxiomMath/lean-openssl" rel="noopener"&gt;lean-openssl&lt;/a&gt;, a readable Lean reference implementation, and that forging OpenSSL's RSA-PSS signatures is as hard as breaking the underlying cryptographic assumptions. &lt;a class="inl" href="https://axiommath.ai/research/technical-report-openssl/" rel="noopener"&gt;The proofs&lt;/a&gt; uncovered several OpenSSL issues, now being remediated before public disclosure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://openssl.axiommath.ai/"&gt;openssl.axiommath.ai&lt;/a&gt;, &lt;a href="https://axiommath.ai/research/verifying-openssl"&gt;axiommath.ai&lt;/a&gt;, &lt;a href="https://github.com/AxiomMath/lean-openssl"&gt;AxiomMath/lean-openssl&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof</title>
 <link>https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</guid>
@@ -398,14 +406,6 @@
 <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;In &lt;a class="inl" href="https://arxiv.org/abs/2612.19882" rel="noopener"&gt;TAP (Trustworthy Agentic Plugin)&lt;/a&gt;, an institution states its Standard Operating Procedures as a Lean 4 contract, and coding agent Claude Code writes a Lean guard proved to allow exactly the compliant tool calls. On 680 held-out tasks, TAP reaches 100% constraint satisfaction and raises DeepSeek-V4.1-Flash's average compliant task completion from 56.2% to 85.2%.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.19882"&gt;arXiv:2612.19882&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.19882.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lean v4.37.0 released with faster type class resolution</title>
-<link>https://leanweekly.news/2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="noopener"&gt;The release&lt;/a&gt; makes type class resolution reuse cached results more often, so building all of &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; takes about 2.7% less wall-clock time. It also reimplements IO.Process.spawn, making spawning much faster in processes that use a lot of memory, and fixes several bugs in Std.Http's HTTP/1.1 client and server.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/lean4/releases/tag/v4.37.0"&gt;lean4 v4.37.0&lt;/a&gt;, &lt;a href="https://lean-lang.org/doc/reference/latest/releases/v4.37.0/"&gt;v4.37.0 release notes&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

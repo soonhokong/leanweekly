@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Axiom Math formally verifies OpenSSL's TLS 1.3 client in Lean](https://leanweekly.news/2026-12-16/#2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean): Verification, 2026-12-16
 - [OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof](https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the): AI and formalization, 2026-12-16
 - [Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs](https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in): AI and formalization, 2026-12-16
 - [AI agents write Lean proof answering two open questions about Banach spaces](https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba): AI and formalization, 2026-12-15
@@ -103,7 +104,6 @@
 - [Researchers verify an operating system for fault-tolerant quantum computers in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-researchers-verify-an-operating-system-for-fault-tolerant-quantu): Verification, 2026-12-08
 - [Ryan Williams proves the Proteus WebAssembly analyzer sound in Lean 4](https://leanweekly.news/2026-12-09/#2026-12-09-ryan-williams-proves-the-proteus-webassembly-analyzer-sound-in-l): Verification, 2026-12-08
 - [Kang Seonghoon publishes Mathri, a Lean-verified mathematical library with tunable speed-precision trade-offs](https://leanweekly.news/2026-12-09/#2026-12-09-kang-seonghoon-publishes-mathri-a-lean-verified-mathematical-lib): Verification, 2026-12-09
-- [Pratyush Anand and coauthors verify a quantum compiler's key transformations in Lean](https://leanweekly.news/2026-12-09/#2026-12-09-pratyush-anand-and-coauthors-verify-a-quantum-compiler-s-key-tra): Verification, 2026-12-08
 
 ## Weeks (Friday to Thursday)
 
