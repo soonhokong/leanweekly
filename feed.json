@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap",
+   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap",
+   "title": "Farzin Salek and Graeme Smith characterize broadcast channel capacity, with Lean verification",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.20853\" rel=\"noopener\">The paper</a> gives a single-letter characterization (in terms of a single use of the channel) of the capacity region of the general two-receiver discrete memoryless broadcast channel without feedback, a problem posed by Cover in 1972. All ten numbered results were formalized with AI assistance and <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.20853.html\" rel=\"noopener\">verified in Lean 4</a>.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.20853\">arXiv:2612.20853</a>, <a href=\"https://paperswithlean.com/paper/2612.20853.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-13T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "information theory",
+    "formalization",
+    "ai-assisted"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-15/#2026-12-15-alexey-balitskiy-and-dmitry-krachun-register-lean-proof-of-affin",
    "url": "https://leanweekly.news/2026-12-15/#2026-12-15-alexey-balitskiy-and-dmitry-krachun-register-lean-proof-of-affin",
    "title": "Alexey Balitskiy and Dmitry Krachun register Lean proof of affine plank conjecture",
@@ -640,19 +653,6 @@
     "web",
     "model checking",
     "databases"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o",
-   "url": "https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o",
-   "title": "Google releases lean-virtio, an executable Lean 4 specification of VIRTIO 1.4",
-   "content_html": "<p><a class=\"inl\" href=\"https://x.com/kw_udon_/status/2131009787458650302\" rel=\"noopener\">Announced on X</a> by Keiichi Watanabe, <a class=\"inl\" href=\"https://github.com/google/lean-virtio\" rel=\"noopener\">the project</a> formalizes VIRTIO 1.4, a standard for virtual machine I/O, as Lean 4 specifications with one-to-one mirrored proofs and concrete examples. It also ships an executable test oracle compiled directly from the specification, so real VMMs and device implementations can be audited offline.</p><p>Sources: <a href=\"https://github.com/google/lean-virtio\">google/lean-virtio</a>, <a href=\"https://x.com/kw_udon_/status/2131009787458650302\">@kw_udon_ on X</a></p>",
-   "date_published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "Verification",
-    "virtio",
-    "virtualization",
-    "conformance"
    ]
   }
  ]

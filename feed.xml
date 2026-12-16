@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Farzin Salek and Graeme Smith characterize broadcast channel capacity, with Lean verification</title>
+<link>https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap</guid>
+<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.20853" rel="noopener"&gt;The paper&lt;/a&gt; gives a single-letter characterization (in terms of a single use of the channel) of the capacity region of the general two-receiver discrete memoryless broadcast channel without feedback, a problem posed by Cover in 1972. All ten numbered results were formalized with AI assistance and &lt;a class="inl" href="https://paperswithlean.com/paper/2612.20853.html" rel="noopener"&gt;verified in Lean 4&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.20853"&gt;arXiv:2612.20853&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.20853.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Alexey Balitskiy and Dmitry Krachun register Lean proof of affine plank conjecture</title>
 <link>https://leanweekly.news/2026-12-15/#2026-12-15-alexey-balitskiy-and-dmitry-krachun-register-lean-proof-of-affin</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/tacitresearch/lanes" rel="noopener"&gt;Lean on Lanes&lt;/a&gt; treats routes, SERIALIZABLE database transactions, and typed HTML views as pure values with zero IO, leaving IO to a per-core runtime, so the exact deployed code runs through Lean 4 kernel proofs and a model checker that explores concurrent request and worker interleavings. &lt;a class="inl" href="https://reservoir.lean-lang.org/@tacitresearch/lanes" rel="noopener"&gt;Version 0.1.0&lt;/a&gt; is experimental and Apache 2.0 licensed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/tacitresearch/lanes"&gt;tacitresearch/lanes&lt;/a&gt;, &lt;a href="https://reservoir.lean-lang.org/@tacitresearch/lanes"&gt;reservoir.lean-lang.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google releases lean-virtio, an executable Lean 4 specification of VIRTIO 1.4</title>
-<link>https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://x.com/kw_udon_/status/2131009787458650302" rel="noopener"&gt;Announced on X&lt;/a&gt; by Keiichi Watanabe, &lt;a class="inl" href="https://github.com/google/lean-virtio" rel="noopener"&gt;the project&lt;/a&gt; formalizes VIRTIO 1.4, a standard for virtual machine I/O, as Lean 4 specifications with one-to-one mirrored proofs and concrete examples. It also ships an executable test oracle compiled directly from the specification, so real VMMs and device implementations can be audited offline.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/google/lean-virtio"&gt;google/lean-virtio&lt;/a&gt;, &lt;a href="https://x.com/kw_udon_/status/2131009787458650302"&gt;@kw_udon_ on X&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

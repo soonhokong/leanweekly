@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Farzin Salek and Graeme Smith characterize broadcast channel capacity, with Lean verification](https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap): AI and formalization, 2026-12-13
 - [Alexey Balitskiy and Dmitry Krachun register Lean proof of affine plank conjecture](https://leanweekly.news/2026-12-15/#2026-12-15-alexey-balitskiy-and-dmitry-krachun-register-lean-proof-of-affin): AI and formalization, 2026-12-15
 - [Axiom Math formalizes Deligne's theorem on the Ramanujan–Petersson conjecture in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-axiom-math-formalizes-deligne-s-theorem-on-the-ramanujan-peterss): AI and formalization, 2026-12-10
 - [Researchers prove in Lean that Laderman's 3x3 matrix multiplication algorithm is optimal](https://leanweekly.news/2026-12-15/#2026-12-15-researchers-prove-in-lean-that-laderman-s-3x3-matrix-multiplicat): AI and formalization, 2026-12-12
@@ -103,7 +104,6 @@
 - [Ankit Pradhan and Kenneth L. McMillan formalize maximum-latency inexpressibility in Lean](https://leanweekly.news/2026-12-08/#2026-12-08-ankit-pradhan-and-kenneth-l-mcmillan-formalize-maximum-latency-i): AI and formalization, 2026-12-07
 - [Richardson Dackam encodes Canadian federal law in Lean, kernel-checking its cross-references](https://leanweekly.news/2026-12-08/#2026-12-08-richardson-dackam-encodes-canadian-federal-law-in-lean-kernel-ch): AI and formalization, 2026-12-08
 - [François G. Dorais and Claude build lean4-mpn, verified GMP-style multi-precision arithmetic](https://leanweekly.news/2026-12-08/#2026-12-08-fran-ois-g-dorais-and-claude-build-lean4-mpn-verified-gmp-style): Verification, 2026-12-06
-- [Leo Brunswic and coauthors let Claude agents optimise a Lean-certified Python interpreter](https://leanweekly.news/2026-12-08/#2026-12-08-leo-brunswic-and-coauthors-let-claude-agents-optimise-a-lean-cer): Verification, 2026-12-04
 
 ## Weeks (Friday to Thursday)
 
@@ -149,6 +149,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 16, 2026](https://leanweekly.news/2026-12-16/items.md)
 - [Published Dec 15, 2026](https://leanweekly.news/2026-12-15/items.md)
 - [Published Dec 14, 2026](https://leanweekly.news/2026-12-14/items.md)
 - [Published Dec 13, 2026](https://leanweekly.news/2026-12-13/items.md)

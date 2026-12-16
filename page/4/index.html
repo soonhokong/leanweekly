@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 4</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-09-ryan-williams-proves-the-proteus-webassembly-analyzer-sound-in-l">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-08">Dec 8</time><button class="copy" type="button" hidden data-link="../../2026-12-09/#2026-12-09-ryan-williams-proves-the-proteus-webassembly-analyzer-sound-in-l" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Ryan Williams proves the Proteus WebAssembly analyzer sound in Lean 4</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.13519" rel="noopener">Proteus</a> is built on SolidWasm, a Lean 4 WebAssembly infrastructure, and the proof relates the analyzer's control-flow graph to SolidWasm's interpreter. The proof exposed two soundness bugs (discarded operands at branches, stale globals after calls), and every function in 120 PolyBench and 8 library modules passes the three checks the theorem requires.</p>
+    <figure class="media media-paper"><img src="../../assets/img/7e35970e555a54f1-480.webp" srcset="../../assets/img/7e35970e555a54f1-480.webp 480w, ../../assets/img/7e35970e555a54f1-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.13519" rel="noopener">arXiv:2612.13519</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.13519.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-09-kang-seonghoon-publishes-mathri-a-lean-verified-mathematical-lib">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -247,15 +257,6 @@
     <h2 class="card-title">Mira Leung formalizes a disproof of Erdős Problem 573 in Lean 4</h2>
     <p class="card-text"><a class="inl" href="https://github.com/miraleung/formal-conjectures-proofs" rel="noopener">The proof</a> disproves Erdos573.erdos_573 in Google DeepMind's formal-conjectures by constructing an infinite family of graphs without 3-cycles or 4-cycles whose edge counts exceed the asymptotic that Paul Erdős and Miklós Simonovits asked about. It formalizes a preprint by W. Howe, G. Huffman, J. Kohlmeyer and L. Kruer, independently of those authors' earlier Lean formalization.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000010&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/miraleung/formal-conjectures-proofs" rel="noopener">miraleung/formal-conjectures-proofs</a><span class="dot" aria-hidden="true">·</span><a href="https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000010-v1.json" rel="noopener">data.palomar-registry.org</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-08-lexifina-writes-us-federal-law-in-lean-4-to-find-its-faults">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-08">Dec 8</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-lexifina-writes-us-federal-law-in-lean-4-to-find-its-faults" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Lexifina writes US federal law in Lean 4 to find its faults</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/lexifina/lean-us-law" rel="noopener">The repository</a> models only law in force: 3,227,726 provisions, including 757,209 in the United States Code and 2,097,039 in the Code of Federal Regulations. Of the 67,422 faults it lists, 26,186 are proved in Lean, such as a cited section being absent from its title's index.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/lexifina/lean-us-law" rel="noopener">lexifina/lean-us-law</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/lexifina/global-law" rel="noopener">lexifina/global-law</a></p>
   </div>
 </article>
 </div>
