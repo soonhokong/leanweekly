@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the",
+   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the",
+   "title": "OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof",
+   "content_html": "<p><a class=\"inl\" href=\"https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified\" rel=\"noopener\">OpenTools</a> reports that OpenAI posted the claimed proof on December 14 and that an MIT check says the Lean proof passes. No mathematician has reviewed the 45-page paper.</p><p>Sources: <a href=\"https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified\">opentools.ai</a></p>",
+   "date_published": "2026-12-16T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "openai",
+    "beal's conjecture",
+    "ai proofs"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in",
    "url": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in",
    "title": "Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs",
@@ -640,19 +653,6 @@
     "release",
     "performance",
     "http"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker",
-   "url": "https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker",
-   "title": "Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/vjeux/slean\" rel=\"noopener\">slean</a> is an experimental Rust reimplementation of the entire Lean 4 toolchain, designed as a drop-in replacement for official Lean v4.36.0 and written by AI agents under human guidance. <a class=\"inl\" href=\"https://arena.lean-lang.org/checker/slean/\" rel=\"noopener\">Its kernel</a> decides definitional equality by normalization by evaluation and was tested against Lean's 4,563-file official test suite and all 8,713 <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> modules.</p><p>Sources: <a href=\"https://arena.lean-lang.org/checker/slean/\">arena.lean-lang.org</a>, <a href=\"https://github.com/vjeux/slean\">vjeux/slean</a>, <a href=\"https://github.com/leanprover/lean-kernel-arena/pull/451\">lean-kernel-arena#451</a></p>",
-   "date_published": "2026-12-13T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "kernel",
-    "rust",
-    "ai"
    ]
   }
  ]

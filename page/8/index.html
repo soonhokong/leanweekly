@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 8</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-02">Dec 2</time><button class="copy" type="button" hidden data-link="../../2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Aurora Silicon builds a safety-checking compiler for Apple's Neural Engine in Lean</h2>
+    <p class="card-text">The compiler, <a class="inl" href="https://github.com/aurora-silicon/vane" rel="noopener">vane</a>, targets Neural Engine hardware on Linux via the accel/ane kernel driver and statically verifies bitfield bounds, tiling legality, 2 MiB L2 SRAM footprints and multi-task hazard freedom before emitting binaries. On-device testing uses vane-runner (a zero-dependency Go device runner) and independent reference models for every supported operator.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/aurora-silicon/vane" rel="noopener">aurora-silicon/vane</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-02-adnan-rashid-presents-an-executable-lean-4-framework-for-general">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -257,16 +266,6 @@
     <p class="card-text">Oracle-based quantum algorithms are proved correct before oracle implementations are chosen (late binding). <a class="inl" href="https://paperswithlean.com/paper/2611.36277.html" rel="noopener">The paper</a> proves in Lean that an accepted binding transfers the caller's proof when implementations meet public matrix contracts and return private workspace to zero; the accompanying <a class="inl" href="https://github.com/quantum-atlas-ai/OracqVerify" rel="noopener">OracqVerify checker</a> is demonstrated on Grover search, with checks scaling to 4,096 iterations.</p>
     <figure class="media media-paper"><img src="../../assets/img/2f1cceddd0bff9ac-480.webp" srcset="../../assets/img/2f1cceddd0bff9ac-480.webp 480w, ../../assets/img/2f1cceddd0bff9ac-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://paperswithlean.com/paper/2611.36277.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/quantum-atlas-ai/OracqVerify" rel="noopener">quantum-atlas-ai/OracqVerify</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-01-adnan-rashid-verifies-an-executable-human-robot-collaboration-sa">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-27">Nov 27</time><button class="copy" type="button" hidden data-link="../../2026-12-01/#2026-12-01-adnan-rashid-verifies-an-executable-human-robot-collaboration-sa" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Adnan Rashid verifies an executable human-robot collaboration safety monitor in Lean</h2>
-    <p class="card-text">Built with the <a class="inl" href="https://github.com/codeforpapers3/leansafehrc" rel="noopener">LeanSafeHRC framework</a>, the monitor assigns the runtime state one of four risk levels and selects the least restrictive action the safety policy permits. Machine-checked proofs over the same definitions used to execute it establish policy soundness, determinism, and minimal intervention, and a collaborative-assembly case study covers seven scenarios.</p>
-    <figure class="media media-paper"><img src="../../assets/img/734de560f7729602-480.webp" srcset="../../assets/img/734de560f7729602-480.webp 480w, ../../assets/img/734de560f7729602-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.37697" rel="noopener">arXiv:2611.37697</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/codeforpapers3/leansafehrc" rel="noopener">codeforpapers3/leansafehrc</a></p>
   </div>
 </article>
 </div>

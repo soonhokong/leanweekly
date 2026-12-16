@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof</title>
+<link>https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified" rel="noopener"&gt;OpenTools&lt;/a&gt; reports that OpenAI posted the claimed proof on December 14 and that an MIT check says the Lean proof passes. No mathematician has reviewed the 45-page paper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified"&gt;opentools.ai&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs</title>
 <link>https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</guid>
@@ -398,14 +406,6 @@
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 <category>Lean core</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="noopener"&gt;The release&lt;/a&gt; makes type class resolution reuse cached results more often, so building all of &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; takes about 2.7% less wall-clock time. It also reimplements IO.Process.spawn, making spawning much faster in processes that use a lot of memory, and fixes several bugs in Std.Http's HTTP/1.1 client and server.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/lean4/releases/tag/v4.37.0"&gt;lean4 v4.37.0&lt;/a&gt;, &lt;a href="https://lean-lang.org/doc/reference/latest/releases/v4.37.0/"&gt;v4.37.0 release notes&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena</title>
-<link>https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker</guid>
-<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/vjeux/slean" rel="noopener"&gt;slean&lt;/a&gt; is an experimental Rust reimplementation of the entire Lean 4 toolchain, designed as a drop-in replacement for official Lean v4.36.0 and written by AI agents under human guidance. &lt;a class="inl" href="https://arena.lean-lang.org/checker/slean/" rel="noopener"&gt;Its kernel&lt;/a&gt; decides definitional equality by normalization by evaluation and was tested against Lean's 4,563-file official test suite and all 8,713 &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; modules.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arena.lean-lang.org/checker/slean/"&gt;arena.lean-lang.org&lt;/a&gt;, &lt;a href="https://github.com/vjeux/slean"&gt;vjeux/slean&lt;/a&gt;, &lt;a href="https://github.com/leanprover/lean-kernel-arena/pull/451"&gt;lean-kernel-arena#451&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

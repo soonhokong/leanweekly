@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 7</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-04">Dec 4</time><button class="copy" type="button" hidden data-link="../../2026-12-04/#2026-12-04-columbia-university-and-certik-researchers-find-66-gpu-kernel-bu" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Columbia University and CertiK researchers find 66 GPU kernel bugs with TensorLean</h2>
+    <p class="card-text">The researchers formally verified 2,078 production kernel instances from FlashAttention, DeepSeek DeepGEMM, and LinkedIn Liger Kernel, with <a class="inl" href="https://explainx.ai/blog/certik-tensorlean-66-gpu-kernel-bugs-flashattention-deepgemm-december-2026" rel="noopener">TensorLean</a>'s semantics and soundness proofs mechanized in Lean 4. Standard unit tests and benchmarks did not catch the previously unknown defects; per CertiK, 57 of the bugs can corrupt outputs or crash real runs.</p>
+    <figure class="media"><img src="../../assets/img/c510fb556e813ac8-480.webp" srcset="../../assets/img/c510fb556e813ac8-480.webp 480w, ../../assets/img/c510fb556e813ac8-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="800" alt="TensorLean: 66 Hidden GPU Kernel Bugs in FlashAttention, DeepGEMM, and Liger" loading="lazy" decoding="async"><figcaption class="credit">Image: explainx.ai</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://explainx.ai/blog/certik-tensorlean-66-gpu-kernel-bugs-flashattention-deepgemm-december-2026" rel="noopener">explainx.ai</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-04-wenqi-zhu-and-coauthors-resolve-blekherman-dunbar-sinn-conjectur">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -250,15 +260,6 @@
     <p class="card-text">Leonardo F. Cavenaghi, Bogdan Georgiev, and Llohann Dallagnol Sperança construct <a class="inl" href="https://arxiv.org/abs/2612.00352" rel="noopener">positively curved metrics on S²×S²</a> whose projection onto the first factor is a Riemannian submersion, refuting the conjecture that such submersions have fibers of lower dimension than the base. <a class="inl" href="https://github.com/leonardofcavenaghi/PW-conjecture" rel="noopener">The Lean 4 proof</a> builds on mathlib, spans 369 modules, and adds no axioms.</p>
     <figure class="media media-paper"><img src="../../assets/img/137ed8e3602637cf-480.webp" srcset="../../assets/img/137ed8e3602637cf-480.webp 480w, ../../assets/img/137ed8e3602637cf-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.00352" rel="noopener">arXiv:2612.00352</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leonardofcavenaghi/PW-conjecture" rel="noopener">leonardofcavenaghi/PW-conjecture</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-02">Dec 2</time><button class="copy" type="button" hidden data-link="../../2026-12-02/#2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Aurora Silicon builds a safety-checking compiler for Apple's Neural Engine in Lean</h2>
-    <p class="card-text">The compiler, <a class="inl" href="https://github.com/aurora-silicon/vane" rel="noopener">vane</a>, targets Neural Engine hardware on Linux via the accel/ane kernel driver and statically verifies bitfield bounds, tiling legality, 2 MiB L2 SRAM footprints and multi-task hazard freedom before emitting binaries. On-device testing uses vane-runner (a zero-dependency Go device runner) and independent reference models for every supported operator.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/aurora-silicon/vane" rel="noopener">aurora-silicon/vane</a></p>
   </div>
 </article>
 </div>
