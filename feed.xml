@@ -6,7 +6,23 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>spiderduckpig and OpenAI Codex prove real sum-product exponent is at most 1.90733</title>
+<link>https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The exponent measures how few distinct sums and products of two members a set of n real numbers can have. The &lt;a class="inl" href="https://github.com/spiderduckpig/real-sum-product" rel="noopener"&gt;unconditional Lean proof&lt;/a&gt;, registered in the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000001&amp;amp;version=1" rel="noopener"&gt;Palomar registry&lt;/a&gt;, combines logarithmic constraints at infinite places of number fields with prescribed orders of divisibility at selected prime ideals, improving on Rahim Iqbal's bound of 1.94573.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000001&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/spiderduckpig/real-sum-product"&gt;spiderduckpig/real-sum-product&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>spiderduckpig proves 1.04482417 lower bound for Erdős unit distance exponent in Lean</title>
+<link>https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-proves-1-04482417-lower-bound-for-erd-s-unit-dista</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-proves-1-04482417-lower-bound-for-erd-s-unit-dista</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The problem asks how many pairs of points in a plane can lie one unit apart. Proved with OpenAI Codex via selective ramification in a tower over an octic number field, the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000189&amp;amp;version=1" rel="noopener"&gt;Palomar-registered statement&lt;/a&gt; has no extra hypotheses and concerns a sequence of sizes only; Eric Naslund's 1.04315 statement assumed an explicit zeta inequality.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000189&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/spiderduckpig/planar-unit-distances"&gt;spiderduckpig/planar-unit-distances&lt;/a&gt;, &lt;a href="https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000189-v1.json"&gt;data.palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Florent Tariolle uses AI agents to prove the Brocard-Ramanujan conjecture in Lean</title>
 <link>https://leanweekly.news/2026-12-17/#2026-12-17-florent-tariolle-uses-ai-agents-to-prove-the-brocard-ramanujan-c</link>
@@ -390,22 +406,6 @@
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;Emaan Atique, Michael Noguera, Aishwarya Ganesan, and Ramnatthan Alagappan propose &lt;a class="inl" href="https://arxiv.org/abs/2612.23372" rel="noopener"&gt;PACE&lt;/a&gt;, which reduces latency in object-store-backed systems by publishing metadata references before their target data is durable. &lt;a class="inl" href="https://paperswithlean.com/paper/2612.23372.html" rel="noopener"&gt;Lean 4 proofs&lt;/a&gt; show that SRef and Q-SRef, its protocols for resolving the resulting dangling references, satisfy the paper's stability and correctness conditions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.23372"&gt;arXiv:2612.23372&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.23372.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Ruiyang Chen proves bag query containment undecidable, with Lean-checked central reductions</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-ruiyang-chen-proves-bag-query-containment-undecidable-with-lean</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-ruiyang-chen-proves-bag-query-containment-undecidable-with-lean</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Papers and events</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.24918" rel="noopener"&gt;The preprint&lt;/a&gt; shows that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question of Chaudhuri and Vardi from 1993. The central step proves co-r.e.-completeness of validity for a single unconditional linear information inequality, and the central entropy and query reductions have &lt;a class="inl" href="https://github.com/Crykkkk/math" rel="noopener"&gt;public Lean 4 proofs&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.24918"&gt;arXiv:2612.24918&lt;/a&gt;, &lt;a href="https://github.com/Crykkkk/math"&gt;Crykkkk/math&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.24918.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Farzin Salek and Graeme Smith characterize broadcast channel capacity, with Lean verification</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-farzin-salek-and-graeme-smith-characterize-broadcast-channel-cap</guid>
-<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.20853" rel="noopener"&gt;The paper&lt;/a&gt; gives a single-letter characterization (in terms of a single use of the channel) of the capacity region of the general two-receiver discrete memoryless broadcast channel without feedback, a problem posed by Cover in 1972. All ten numbered results were formalized with AI assistance and &lt;a class="inl" href="https://paperswithlean.com/paper/2612.20853.html" rel="noopener"&gt;verified in Lean 4&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.20853"&gt;arXiv:2612.20853&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.20853.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

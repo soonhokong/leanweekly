@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [spiderduckpig and OpenAI Codex prove real sum-product exponent is at most 1.90733](https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i): AI and formalization, 2026-12-18
+- [spiderduckpig proves 1.04482417 lower bound for Erdős unit distance exponent in Lean](https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-proves-1-04482417-lower-bound-for-erd-s-unit-dista): AI and formalization, 2026-12-18
 - [Florent Tariolle uses AI agents to prove the Brocard-Ramanujan conjecture in Lean](https://leanweekly.news/2026-12-17/#2026-12-17-florent-tariolle-uses-ai-agents-to-prove-the-brocard-ramanujan-c): AI and formalization, 2026-12-16
 - [Paul Winkler proves Maddux's conjecture; ChatGPT formalizes the proof in Lean 4](https://leanweekly.news/2026-12-17/#2026-12-17-paul-winkler-proves-maddux-s-conjecture-chatgpt-formalizes-the-p): AI and formalization, 2026-12-16
 - [Anthropic releases Lean proofs for Claude's lattice cryptography results](https://leanweekly.news/2026-12-17/#2026-12-17-anthropic-releases-lean-proofs-for-claude-s-lattice-cryptography): AI and formalization, 2026-12-17
@@ -102,11 +104,10 @@
 - [Diffo finds 148 distinct errors across 34 public Lean models of code](https://leanweekly.news/2026-12-12/#2026-12-12-diffo-finds-148-distinct-errors-across-34-public-lean-models-of): Verification, 2026-12-09
 - [Qinyu Xu and coauthors verify vCheck, an LLM training checkpointer, in Lean](https://leanweekly.news/2026-12-12/#2026-12-12-qinyu-xu-and-coauthors-verify-vcheck-an-llm-training-checkpointe): Verification, 2026-12-09
 - [Huawei Switzerland's OptiLean accepts only Lean-verified hardware designs from LLM agents](https://leanweekly.news/2026-12-12/#2026-12-12-huawei-switzerland-s-optilean-accepts-only-lean-verified-hardwar): Verification, 2026-12-10
-- [Tacit Research releases Lean on Lanes, a framework for verified web applications](https://leanweekly.news/2026-12-12/#2026-12-12-tacit-research-releases-lean-on-lanes-a-framework-for-verified-w): Verification, 2026-12-11
-- [Google releases lean-virtio, an executable Lean 4 specification of VIRTIO 1.4](https://leanweekly.news/2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o): Verification, 2026-12-10
 
 ## Weeks (Friday to Thursday)
 
+- [Lean news, Dec 18 to Dec 24, 2026](https://leanweekly.news/week/2026-12-24/)
 - [Lean news, Dec 11 to Dec 17, 2026](https://leanweekly.news/week/2026-12-17/)
 - [Lean news, Dec 4 to Dec 10, 2026](https://leanweekly.news/week/2026-12-10/)
 - [Lean news, Nov 27 to Dec 3, 2026](https://leanweekly.news/week/2026-12-03/)
@@ -149,6 +150,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 18, 2026](https://leanweekly.news/2026-12-18/items.md)
 - [Published Dec 17, 2026](https://leanweekly.news/2026-12-17/items.md)
 - [Published Dec 16, 2026](https://leanweekly.news/2026-12-16/items.md)
 - [Published Dec 15, 2026](https://leanweekly.news/2026-12-15/items.md)
