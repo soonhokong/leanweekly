@@ -4,6 +4,13 @@
 
 ## Latest items
 
+- [Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture](https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941): AI and formalization, 2026-12-19
+- [AI agents formalize AI-found proof of Gil Kalai's conjecture in dimension five](https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-formalize-ai-found-proof-of-gil-kalai-s-conjecture-in): AI and formalization, 2026-12-19
+- [Peter Liang formalizes the long-time derivation of Boltzmann's equation from hard spheres](https://leanweekly.news/2026-12-19/#2026-12-19-peter-liang-formalizes-the-long-time-derivation-of-boltzmann-s-e): AI and formalization, 2026-12-19
+- [Alex Gu proves the 1973 halving lines conjecture in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-alex-gu-proves-the-1973-halving-lines-conjecture-in-lean): AI and formalization, 2026-12-19
+- [Umberto Perna formalizes Hilbert's fifth problem for locally Euclidean topological groups](https://leanweekly.news/2026-12-19/#2026-12-19-umberto-perna-formalizes-hilbert-s-fifth-problem-for-locally-euc): AI and formalization, 2026-12-19
+- [Ting-Chun Huang solves Kuramoto critical connectivity problem with AI and Lean](https://leanweekly.news/2026-12-19/#2026-12-19-ting-chun-huang-solves-kuramoto-critical-connectivity-problem-wi): AI and formalization, 2026-12-18
+- [Saurabh Kumar proves worst-case iteration bounds for constant-time modular inversion in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti): Verification, 2026-12-19
 - [AI models prove and formalize a graphic TSP approximation below 4/3](https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below): AI and formalization, 2026-12-18
 - [Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound): AI and formalization, 2026-12-18
 - [OpenAI Codex formalizes finiteness proof for Hilbert's sixteenth problem, part II](https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth): AI and formalization, 2026-12-18
@@ -97,13 +104,6 @@
 - [Jie-Jing Shao and co-authors enforce rules on AI agents with Lean-verified guards](https://leanweekly.news/2026-12-15/#2026-12-15-jie-jing-shao-and-co-authors-enforce-rules-on-ai-agents-with-lea): Verification, 2026-12-12
 - [Lean v4.37.0 released with faster type class resolution](https://leanweekly.news/2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution): Lean core, 2026-12-14
 - [Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena](https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker): Lean core, 2026-12-13
-- [Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF](https://leanweekly.news/2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe): Lean core, 2026-12-10
-- [Paper shows the FIFO queue is in Common2, answering a 1993 question](https://leanweekly.news/2026-12-15/#2026-12-15-paper-shows-the-fifo-queue-is-in-common2-answering-a-1993-questi): Papers and events, 2026-12-14
-- [Rupert Levene formalizes the failure of the Connes embedding property in Lean](https://leanweekly.news/2026-12-14/#2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro): AI and formalization, 2026-12-14
-- [Beneficial AI Foundation publishes LeanTLS, a TLS 1.3 library with Lean proofs](https://leanweekly.news/2026-12-13/#2026-12-13-beneficial-ai-foundation-publishes-leantls-a-tls-1-3-library-wit): Verification, 2026-12-12
-- [Wenlan Wei formalizes Jake Brukhman's proof of Thomassé's directed path conjecture](https://leanweekly.news/2026-12-13/#2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe): AI and formalization, 2026-12-13
-- [QEDIT releases Keal for formal verification of Rust in Lean 4](https://leanweekly.news/2026-12-13/#2026-12-13-qedit-releases-keal-for-formal-verification-of-rust-in-lean-4): Verification, 2026-12-13
-- [Verified Systems Engineering Lab's Tamalean verifies Tamarin-modelled security protocols in Lean](https://leanweekly.news/2026-12-13/#2026-12-13-verified-systems-engineering-lab-s-tamalean-verifies-tamarin-mod): Verification, 2026-12-12
 
 ## Weeks (Friday to Thursday)
 

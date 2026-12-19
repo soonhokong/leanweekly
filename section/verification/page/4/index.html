@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 210 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 211 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-02">Dec 2</time><button class="copy" type="button" hidden data-link="../../../../2026-12-02/#2026-12-02-nvidia-s-cuda-oxide-0-5-previews-lean-4-verification-of-gpu-kern" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">NVIDIA's CUDA-Oxide 0.5 previews Lean 4 verification of GPU kernels</h2>
+    <p class="card-text"><a class="inl" href="https://linuxmint.hu/hir/2026/12/megjelent-az-nvidia-cuda-oxide-05-bizonyithatoan-biztonsagos-gpu-kerneltamogatassal" rel="noopener">CUDA-Oxide</a>, NVIDIA's experimental Rust-based CUDA compiler, now brings in the Lean 4 proof assistant through #[verify] for compile-time proofs of adherence to memory bounds, freedom from race conditions, barrier uniformity, and asynchronous hardware lifecycle invariants. Version 0.5 also adds a test suite of 45 GPU synchronization bug/fix pairs.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://linuxmint.hu/hir/2026/12/megjelent-az-nvidia-cuda-oxide-05-bizonyithatoan-biztonsagos-gpu-kerneltamogatassal" rel="noopener">linuxmint.hu</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-02-aurora-silicon-builds-a-safety-checking-compiler-for-apple-s-neu">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -254,16 +263,6 @@
     <h2 class="card-title">Anatoly Yakovenko publishes lean-svm, a Lean 4 to Solana compiler</h2>
     <p class="card-text"><a class="inl" href="https://github.com/aeyakovenko/lean-svm" rel="noopener">lean-svm</a> lets developers write on-chain programs in Lean 4, prove invariants such as lamport conservation with no sorry or custom axioms, and compile the same definitions to Solana sBPF bytecode without LLVM. Its README reports smaller binaries and fewer Compute Units than hand-rolled, zero-dependency Rust compiled with LLVM 22 at -O3.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/aeyakovenko/lean-svm" rel="noopener">aeyakovenko/lean-svm</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-28-david-tse-nikhil-vanjani-and-psi-vesely-propose-praxis-practical">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-21">Nov 21</time><button class="copy" type="button" hidden data-link="../../../../2026-11-28/#2026-11-28-david-tse-nikhil-vanjani-and-psi-vesely-propose-praxis-practical" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">David Tse, Nikhil Vanjani and Psi Vesely propose Praxis, practical witness encryption</h2>
-    <p class="card-text">Witness encryption encrypts a message to an NP statement so that whoever holds a witness can decrypt. <a class="inl" href="https://arxiv.org/abs/2611.28552" rel="noopener">The paper</a> gives Lean 4 proofs of correctness and extraction at its instantiation's parameters, where the ciphertext is 7.88 GiB at 100-bit security, over ten orders of magnitude smaller than in either construction by Hair and Sahai.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/3ee4e94d7f390ddb-480.webp" srcset="../../../../assets/img/3ee4e94d7f390ddb-480.webp 480w, ../../../../assets/img/3ee4e94d7f390ddb-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.28552" rel="noopener">arXiv:2611.28552</a></p>
   </div>
 </article>
 </div>

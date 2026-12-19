@@ -6,7 +6,63 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000080&amp;amp;version=1" rel="noopener"&gt;The proof&lt;/a&gt; shows that if a two-dimensional complex is aspherical (all its higher homotopy groups vanish), so is every subcomplex. &lt;a class="inl" href="https://github.com/madoka-wizard/whitehead-conjecture" rel="noopener"&gt;The repository&lt;/a&gt; proves the needed case of a theorem on equations over groups from an OpenAI preprint, so only Lean's standard axioms are used; AI model Astra performed the original Lean development.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000080&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/madoka-wizard/whitehead-conjecture"&gt;madoka-wizard/whitehead-conjecture&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI agents formalize AI-found proof of Gil Kalai's conjecture in dimension five</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-formalize-ai-found-proof-of-gil-kalai-s-conjecture-in</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-formalize-ai-found-proof-of-gil-kalai-s-conjecture-in</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Jesús A. De Loera and coauthors supervised the work: &lt;a class="inl" href="https://github.com/smoralesduarte/kalai-d5-long" rel="noopener"&gt;a Lean proof&lt;/a&gt; that every centrally symmetric five-dimensional polytope has at least 243 nonempty faces, with equality exactly for Hanner polytopes (built from segments by products and free sums). The 1989 conjecture was known through dimension four; &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000167&amp;amp;version=1" rel="noopener"&gt;the AI-found proof&lt;/a&gt; exceeds a hundred pages.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000167&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/smoralesduarte/kalai-d5-long"&gt;smoralesduarte/kalai-d5-long&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Peter Liang formalizes the long-time derivation of Boltzmann's equation from hard spheres</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-peter-liang-formalizes-the-long-time-derivation-of-boltzmann-s-e</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-peter-liang-formalizes-the-long-time-derivation-of-boltzmann-s-e</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/sairmath/boltzmann-derivation" rel="noopener"&gt;The formalization&lt;/a&gt;, about 2.2 million lines of Lean, proves Theorem 1 of Yu Deng, Zaher Hani and Xiao Ma, which holds on every time interval where a Boltzmann solution with a Maxwellian bound exists. Alexander's theorem and the Burago-Ferleger-Kononenko collision bound are formalized too, so &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000199&amp;amp;version=1" rel="noopener"&gt;the proof&lt;/a&gt; uses only Lean's three standard axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000199&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/sairmath/boltzmann-derivation"&gt;sairmath/boltzmann-derivation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Alex Gu proves the 1973 halving lines conjecture in Lean</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-alex-gu-proves-the-1973-halving-lines-conjecture-in-lean</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-alex-gu-proves-the-1973-halving-lines-conjecture-in-lean</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Halving lines pass through two of n points in the plane with half the rest on each side. &lt;a class="inl" href="https://github.com/fireflyprotector/planar-halving-lines-lean" rel="noopener"&gt;The LLM-assisted formalization&lt;/a&gt; shows their maximum number has exponent one, proving the conjecture of Paul Erdős, László Lovász, A. Simmons and Ernst G. Straus, and builds on OpenAI's formalization, whose bound has exponent below 4/3.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000083&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/fireflyprotector/planar-halving-lines-lean"&gt;fireflyprotector/planar-halving-lines-lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Umberto Perna formalizes Hilbert's fifth problem for locally Euclidean topological groups</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-umberto-perna-formalizes-hilbert-s-fifth-problem-for-locally-euc</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-umberto-perna-formalizes-hilbert-s-fifth-problem-for-locally-euc</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/UPerna/hilbert-fifth-lean" rel="noopener"&gt;The Lean proof&lt;/a&gt; shows that every Hausdorff topological group with an atlas of open Euclidean charts in dimension n is continuously isomorphic to a real-analytic Lie group of the same dimension, for groups in any universe, including disconnected ones, with no countability assumption. Umberto Perna integrated separately authored component proofs with substantial AI assistance.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/UPerna/hilbert-fifth-lean"&gt;UPerna/hilbert-fifth-lean&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000081&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ting-Chun Huang solves Kuramoto critical connectivity problem with AI and Lean</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-ting-chun-huang-solves-kuramoto-critical-connectivity-problem-wi</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-ting-chun-huang-solves-kuramoto-critical-connectivity-problem-wi</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://x.com/xswl874ni/status/2133979130324771012" rel="noopener"&gt;Ting-Chun Huang&lt;/a&gt;, a third-year undergraduate at Peking University, began letting AI attack the roughly twenty-year-old open problem in September; after nearly no progress through November, Codex finished a paper proof overnight, and the Lean proof compiled on December 13. &lt;a class="inl" href="https://x.com/stevenstrogatz/status/2133985908533657858" rel="noopener"&gt;Steven Strogatz wrote&lt;/a&gt; that a former student, Kevin O'Keeffe, solved the problem independently.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://x.com/xswl874ni/status/2133979130324771012"&gt;@xswl874ni on X&lt;/a&gt;, &lt;a href="https://x.com/stevenstrogatz/status/2133985908533657858"&gt;@stevenstrogatz on X&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Saurabh Kumar proves worst-case iteration bounds for constant-time modular inversion in Lean</title>
+<link>https://leanweekly.news/2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/sorukumar/safegcd-polyhedral-bounds-lean" rel="noopener"&gt;The proofs&lt;/a&gt; answer an open question in Pieter Wuille's safegcd-bounds README and improve Daniel J. Bernstein and Bo-Yin Yang's universal divsteps bound from 741 to 725 steps at 256 bits (secp256k1), one step above Russell O'Connor's 256-bit Coq bound of 724. The 521-bit (P-521) bound is 1474 steps, matching the README's empirical value.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000210&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/sorukumar/safegcd-polyhedral-bounds-lean"&gt;sorukumar/safegcd-polyhedral-bounds-lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI models prove and formalize a graphic TSP approximation below 4/3</title>
 <link>https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below</link>
@@ -350,62 +406,6 @@
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified" rel="noopener"&gt;OpenTools&lt;/a&gt; reports that OpenAI posted the claimed proof on December 14 and that an MIT check says the Lean proof passes. No mathematician has reviewed the 45-page paper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified"&gt;opentools.ai&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Four authors prove Gyárfás–Sumner graph-colouring conjecture in Lean, with ideas from LLMs</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-gy-rf-s-sumner-graph-colouring-conjecture-in</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Jedrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael Steiner, working with LLMs since October 2026, provided high-level guidance and credit all new ideas to the models. For now the authors release only &lt;a class="inl" href="https://github.com/RaphaelSteiner21/gyarfas-sumner" rel="noopener"&gt;a Lean certificate&lt;/a&gt; demonstrating that a formal proof exists, and commit to digesting the proof and publishing a human-written exposition.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000053&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/RaphaelSteiner21/gyarfas-sumner"&gt;RaphaelSteiner21/gyarfas-sumner&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI agents write Lean proof answering two open questions about Banach spaces</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-ai-agents-write-lean-proof-answering-two-open-questions-about-ba</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/CoolRmal/norm-attainment" rel="noopener"&gt;The proof&lt;/a&gt; gives an infinite-dimensional reflexive space whose operators all attain their norms (M. I. Ostrovskii's question) and are scalar multiples of the identity plus compact operators (S. A. Argyros and R. G. Haydon's question). Its operator space is reflexive, contradicting J. M. Baker's 1982 claim; the underlying draft, written with ChatGPT, is unrefereed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000062&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/CoolRmal/norm-attainment"&gt;CoolRmal/norm-attainment&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Alex Gerko formalizes Dulac finiteness for planar polynomial vector fields in Lean</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-alex-gerko-formalizes-dulac-finiteness-for-planar-polynomial-vec</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-alex-gerko-formalizes-dulac-finiteness-for-planar-polynomial-vec</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Registered in &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000072&amp;amp;version=1" rel="noopener"&gt;the Palomar registry&lt;/a&gt;, the theorem states every planar polynomial vector field has finitely many limit cycles (periodic orbits with a neighbourhood containing no other such orbit). It is the &lt;a class="inl" href="https://github.com/agerko1729/dulac-finiteness" rel="noopener"&gt;individual finiteness theorem&lt;/a&gt; of Jean Écalle and Yu. S. Ilyashenko in the polynomial case of Hilbert's sixteenth problem, and gives no uniform bound.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000072&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/agerko1729/dulac-finiteness"&gt;agerko1729/dulac-finiteness&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Teng Zhang proves the Krzyż conjecture, with a Lean 4 formalization</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-teng-zhang-proves-the-krzy-conjecture-with-a-lean-4-formalizatio</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-teng-zhang-proves-the-krzy-conjecture-with-a-lean-4-formalizatio</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The conjecture bounds the Taylor coefficients of holomorphic maps from the unit disk into the punctured disk by 2/e. &lt;a class="inl" href="https://arxiv.org/abs/2612.21364" rel="noopener"&gt;The paper&lt;/a&gt; completes Agler and McCarthy's 2021 two-step program with a quantitative full degree theorem, a coefficient bound for singular inner functions; &lt;a class="inl" href="https://github.com/zhangteng2000/krzyz-quantitative" rel="noopener"&gt;the Lean 4 formalization&lt;/a&gt; covers that theorem, the conjecture and all equality cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.21364"&gt;arXiv:2612.21364&lt;/a&gt;, &lt;a href="https://github.com/zhangteng2000/krzyz-quantitative"&gt;zhangteng2000/krzyz-quantitative&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Yangyang Cheng and Frederic Folz use AI to settle Thomassé's 2005 conjecture</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-yangyang-cheng-and-frederic-folz-use-ai-to-settle-thomass-s-2005</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-yangyang-cheng-and-frederic-folz-use-ai-to-settle-thomass-s-2005</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Stefan Thomassé asked whether every oriented graph (a digraph with no 2-cycles) of minimum outdegree at least d has a directed path of length 2d; &lt;a class="inl" href="https://arxiv.org/abs/2612.21328" rel="noopener"&gt;the paper&lt;/a&gt; proves 2d+1 except for disjoint unions of regular tournaments (every vertex pair joined one way, all outdegrees exactly d). &lt;a class="inl" href="https://github.com/Altifina-Dev/thomasse-lean" rel="noopener"&gt;Altifina-Dev/thomasse-lean&lt;/a&gt; on GitHub proves both in Lean 4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.21328"&gt;arXiv:2612.21328&lt;/a&gt;, &lt;a href="https://github.com/Altifina-Dev/thomasse-lean"&gt;Altifina-Dev/thomasse-lean&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Igor Kortchemski formalizes every numbered statement of a percolation paper in Lean</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-igor-kortchemski-formalizes-every-numbered-statement-of-a-percol</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-igor-kortchemski-formalizes-every-numbered-statement-of-a-percol</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/igor-kortchemski/percolation-looptrees" rel="noopener"&gt;The AI-assisted formalization&lt;/a&gt; proves all 19 numbered statements of the paper by Nicolas Curien and Igor Kortchemski, &amp;quot;Percolation on random triangulations and stable looptrees&amp;quot;, eight of them in corrected form after an audit by GPT-6.2 Astra found errors. Nine statements are compared with a &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;-only statement file.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000070&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/igor-kortchemski/percolation-looptrees"&gt;igor-kortchemski/percolation-looptrees&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Keshav Srinivasan proves Sacks's embedding conjecture independent of ZFC, formalized in Lean</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-keshav-srinivasan-proves-sacks-s-embedding-conjecture-independen</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-keshav-srinivasan-proves-sacks-s-embedding-conjecture-independen</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The conjecture, one of computability theory's oldest problems, says every locally countable partial order of size at most continuum embeds into the Turing degrees. &lt;a class="inl" href="https://arxiv.org/abs/2612.23456" rel="noopener"&gt;The result&lt;/a&gt; assumes ZFC is consistent, and &lt;a class="inl" href="https://github.com/Keshav-Srinivasan-mathematician/sacks-embedding" rel="noopener"&gt;the end-to-end Lean formalization&lt;/a&gt; needs no extra axioms, using &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;'s Turing degrees and a Lean 4 port of Flypitch's Boolean-valued models.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.23456"&gt;arXiv:2612.23456&lt;/a&gt;, &lt;a href="https://github.com/Keshav-Srinivasan-mathematician/sacks-embedding"&gt;Keshav-Srinivasan-mathematician/sacks-embedding&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.23456.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
