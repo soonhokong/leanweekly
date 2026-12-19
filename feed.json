@@ -6,6 +6,214 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below",
+   "title": "AI models prove and formalize a graphic TSP approximation below 4/3",
+   "content_html": "<p>Graphic TSP asks for a shortest closed walk visiting every vertex of a connected graph; ratios below 4/3 were known only for classes like cubic graphs. <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000006&amp;version=1\" rel=\"noopener\">The result</a>, by Rares-Darius Buhai, David Steurer and Ola Svensson, covers all connected graphs; GPT-5.6 Sol and GPT-6.3 Astra found the proofs, and Claude Opus 5.5 formalized it.</p><p>Sources: <a href=\"https://github.com/epfl-thl2/graph-tsp-lean\">epfl-thl2/graph-tsp-lean</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000006&amp;version=1\">palomar-registry.org</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "graphic tsp",
+    "approximation algorithms",
+    "autoformalization"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound",
+   "title": "Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean",
+   "content_html": "<p>For each ε between 0 and 1, every set of N integers has a sumset or product set of at least C times N to the power 2 − ε elements, with C positive and depending only on ε. <a class=\"inl\" href=\"https://github.com/jxzd123452/erdos-52-lean\" rel=\"noopener\">The OpenAI Codex-assisted proof</a> combines finite entropy and sampling estimates with arithmetic logarithmic Jacobian bounds.</p><p>Sources: <a href=\"https://github.com/jxzd123452/erdos-52-lean\">jxzd123452/erdos-52-lean</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000108&amp;version=1\">palomar-registry.org</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "erdős problems",
+    "sum-product",
+    "codex"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth",
+   "title": "OpenAI Codex formalizes finiteness proof for Hilbert's sixteenth problem, part II",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/agerko1729/hilbert-16-uniform\" rel=\"noopener\">Alex Gerko's Lean project</a>, adapted from an anonymous private 944-page manuscript, proves that the number of limit cycles (periodic orbits with no other periodic orbit nearby) of a planar polynomial vector field with real coefficients has a bound depending only on its degree. The <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000066&amp;version=1\" rel=\"noopener\">Palomar registry</a> checked it against a 42-line, <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>-only statement.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000066&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/agerko1729/hilbert-16-uniform\">agerko1729/hilbert-16-uniform</a>, <a href=\"https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000066-v1.json\">data.palomar-registry.org</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "dynamical systems",
+    "openai codex",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-prove-kpz-fluctuation-prediction-for-square-lattice-fi",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-prove-kpz-fluctuation-prediction-for-square-lattice-fi",
+   "title": "AI agents prove KPZ fluctuation prediction for square-lattice first-passage percolation in Lean",
+   "content_html": "<p>In first-passage percolation, edges get random travel times, and the KPZ prediction is that the quickest travel time from 0 to z has fluctuations of order |z|^(1/3). AI agents directed by Scott Armstrong formalized drafts by Astra 6.3, an AI research agent, proving this for i.i.d. weights with matching upper and lower bounds.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000065&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/scottnarmstrong/FPP-fluctuations\">scottnarmstrong/FPP-fluctuations</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "autoformalization",
+    "probability",
+    "percolation"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-alex-berish-publishes-a-lean-proof-of-brocard-s-problem-erd-s-39",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-alex-berish-publishes-a-lean-proof-of-brocard-s-problem-erd-s-39",
+   "title": "Alex Berish publishes a Lean proof of Brocard's problem (Erdős 398)",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/alex-berish/maths\" rel=\"noopener\">The proof</a>, developed with OpenAI Codex and registered in the <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000163&amp;version=1\" rel=\"noopener\">Palomar registry</a>, shows that n factorial plus one is a square exactly when n is 4, 5 or 7 (square roots 5, 11 and 71). A period-twelve weight limits n to less than 49152, and modular certificates exclude all other values below that cutoff.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000163&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/alex-berish/maths\">alex-berish/maths</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "erdős problems",
+    "number theory",
+    "codex"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-adam-henriksson-registers-an-ai-assisted-lean-proof-of-the-gilbe",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-adam-henriksson-registers-an-ai-assisted-lean-proof-of-the-gilbe",
+   "title": "Adam Henriksson registers an AI-assisted Lean proof of the Gilbert–Pollak conjecture",
+   "content_html": "<p>It shows that for every finite set of at least two points in the plane, a Steiner minimal tree (allowing additional vertices) is at least √3/2 times as long as a minimum spanning tree, with equality for equilateral triangles. GPT-6.3 Astra made the principal AI contribution to <a class=\"inl\" href=\"https://github.com/ad-he-nx/gilbert-pollak-lean\" rel=\"noopener\">the proof</a>; independent mathematical review remains pending.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000162&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/ad-he-nx/gilbert-pollak-lean\">ad-he-nx/gilbert-pollak-lean</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "steiner ratio",
+    "ai-assisted proof",
+    "geometry"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-ji-zeng-formalizes-the-gilbert-pollak-inequality-for-planar-netw",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-ji-zeng-formalizes-the-gilbert-pollak-inequality-for-planar-netw",
+   "title": "Ji Zeng formalizes the Gilbert–Pollak inequality for planar networks in Lean",
+   "content_html": "<p>Every finite set in the Euclidean plane has a minimum spanning tree whose length times √3/2 is at most that of any finite connecting network, even with arbitrarily many extra vertices. <a class=\"inl\" href=\"https://github.com/ji-zeng/gilbert-pollak-lean\" rel=\"noopener\">The proof</a> reduces the problem to balanced trees, constructs a subdivision with a length identity, and rounds dual coordinates using a common shift.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000017&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/ji-zeng/gilbert-pollak-lean\">ji-zeng/gilbert-pollak-lean</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "geometry",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-sauers-formalizes-in-lean-a-simple-c-algebra-that-is-not-k1-inje",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-sauers-formalizes-in-lean-a-simple-c-algebra-that-is-not-k1-inje",
+   "title": "Sauers formalizes in Lean a simple C*-algebra that is not K1-injective",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/SauersML/group-approximation\" rel=\"noopener\">The Mathlib-based project</a> answers in the negative whether every unital simple C*-algebra is K1-injective, which Bruce Blackadar's 1998 book records as open (Problem LIX of &quot;Nuclear C*-algebras: 99 problems&quot;). Its separable counterexample has a unitary u outside the connected component of 1, although the class of u vanishes already at the first stabilisation.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000009&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/SauersML/group-approximation\">SauersML/group-approximation</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "operator algebras",
+    "k-theory",
+    "open problems"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-agents-derive-all-order-chowla-correlations-from-gr",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-agents-derive-all-order-chowla-correlations-from-gr",
+   "title": "OpenAI Codex agents derive all-order Chowla correlations from GRH in Lean",
+   "content_html": "<p>Assuming the generalized Riemann hypothesis (GRH) for primitive Dirichlet characters, every nonempty product of distinct fixed shifts of the Liouville function (a sign determined by counting prime factors) has ordinary mean zero, so every pattern of k signs has natural density 2⁻ᵏ. Vlado Vojdanovski directed the investigation; independent human review has not been established.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000089&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/Vlado-V/ordinary-chowla\">Vlado-V/ordinary-chowla</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "number theory",
+    "openai codex",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-junkun-huang-proves-lieb-s-permanental-dominance-conjecture-for",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-junkun-huang-proves-lieb-s-permanental-dominance-conjecture-for",
+   "title": "Junkun Huang proves Lieb's permanental dominance conjecture for ordinary immanants in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/Saigyukari/ordinary-lieb-dominance\" rel=\"noopener\">The Lean proof</a> shows that for every complex Hermitian positive semidefinite matrix of any finite order (singular ones included), the permanent bounds the immanant of each irreducible character of the full symmetric group after division by the character degree. Equality holds exactly for a trivial representation, a diagonal matrix, or a zero diagonal entry.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000088&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/Saigyukari/ordinary-lieb-dominance\">Saigyukari/ordinary-lieb-dominance</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "matrix inequalities",
+    "representation theory"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-lars-warren-ericson-formalizes-openai-s-proof-of-shelah-s-eventu",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-lars-warren-ericson-formalizes-openai-s-proof-of-shelah-s-eventu",
+   "title": "Lars Warren Ericson formalizes OpenAI's proof of Shelah's eventual categoricity conjecture",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/catskillsresearch/aec\" rel=\"noopener\">Lean 4 formalization</a> of OpenAI's preprint &quot;Eventual categoricity for abstract elementary classes&quot; (September 24, 2026) was carried out with AI assistance. Built on <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and 233,430 lines long, it proves Theorem 1.2 (uniform eventual categoricity) and Theorem 1.3 (the qualitative form) with no sorry and no axiom beyond propext, Classical.choice and Quot.sound.</p><p>Sources: <a href=\"https://github.com/catskillsresearch/aec\">catskillsresearch/aec</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000069&amp;version=1\">palomar-registry.org</a></p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "model theory",
+    "openai",
+    "ai-assisted"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-ryan-matthew-casper-shows-3-and-catalan-s-constant-have-irration",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-ryan-matthew-casper-shows-3-and-catalan-s-constant-have-irration",
+   "title": "Ryan Matthew Casper shows ζ(3) and Catalan's constant have irrationality exponent two",
+   "content_html": "<p>Specializing OpenAI's curve-period approximation theorem, the preprint proves exponent two for five families: nonzero integer powers of π, every ζ(n) from ζ(2) on, Catalan's constant, and certain affine logarithms and logarithm ratios, such as log 2 / log 3. Its <a class=\"inl\" href=\"https://github.com/Mattie/math\" rel=\"noopener\">AI-researched Lean proofs</a>, registered in the <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000092&amp;version=1\" rel=\"noopener\">Palomar registry</a>, build on OpenAI's Lean development.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000092&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/Mattie/math\">Mattie/math</a>, <a href=\"https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000092-v1.json\">data.palomar-registry.org</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "number theory",
+    "irrationality exponent",
+    "openai"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-simon-coste-registers-lean-proof-of-sharp-planar-gaussian-minora",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-simon-coste-registers-lean-proof-of-sharp-planar-gaussian-minora",
+   "title": "Simon Coste registers Lean proof of sharp planar Gaussian minorants on Palomar",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/SimonCoste/planarcoulombgas\" rel=\"noopener\">The proof</a>, which adapts an OpenAI preprint, shows that, for every positive α, a radial Schwartz function lies below the Gaussian and agrees with it at nonzero triangular-lattice points, while its nonnegative Fourier transform vanishes at nonzero dual-lattice points. This makes the Poisson summation bound for Gaussian energy sharp on the triangular lattice.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000067&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/SimonCoste/planarcoulombgas\">SimonCoste/planarcoulombgas</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "palomar",
+    "fourier analysis",
+    "lattices"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-anthropic-releases-rattle-a-rust-like-language-verified-down-to",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-anthropic-releases-rattle-a-rust-like-language-verified-down-to",
+   "title": "Anthropic releases Rattle, a Rust-like language verified down to x86 bytes",
+   "content_html": "<p>In Rattle, published on GitHub on December 17, 2026, as a research preview, every function carries a contract in mathematical logic, and the compiler proves the x86 executable honors it. <a class=\"inl\" href=\"https://pasqualepillitteri.it/en/news/44054/anthropic-rattle-verified-language-x86\" rel=\"noopener\">Pasquale Pillitteri</a> notes the proofs rest on a formal x86 and Linux model written in Lean and AnTT, the proof assistant developed alongside Rattle.</p><p>Sources: <a href=\"https://pasqualepillitteri.it/en/news/44054/anthropic-rattle-verified-language-x86\">pasqualepillitteri.it</a></p>",
+   "date_published": "2026-12-18T12:00:00Z",
+   "tags": [
+    "Verification",
+    "anthropic",
+    "compilers",
+    "x86"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system",
+   "title": "Verilean's Sparkle compiles hardware written in Lean 4 to SystemVerilog",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/Verilean/sparkle\" rel=\"noopener\">Sparkle</a> is a type-safe hardware description language whose verified synthesis commands return the synthesized module with a kernel-checked theorem that the module computes what the Lean source computes. Such theorems exist only for supported circuit shapes (others are refused) and do not cover the later optimizer, the printed SystemVerilog, or timing.</p><p>Sources: <a href=\"https://github.com/Verilean/sparkle\">Verilean/sparkle</a></p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "Verification",
+    "hardware",
+    "hdl",
+    "verified synthesis"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-19/#2026-12-19-simon-thompson-publishes-a-lean-companion-for-proving-properties",
+   "url": "https://leanweekly.news/2026-12-19/#2026-12-19-simon-thompson-publishes-a-lean-companion-for-proving-properties",
+   "title": "Simon Thompson publishes a Lean companion for proving properties of Haskell programs",
+   "content_html": "<p><a class=\"inl\" href=\"https://simonjohnthompson.github.io/haskellcraft/lean/\" rel=\"noopener\">The companion</a> to &quot;Haskell: the Craft of Functional Programming&quot; shows how to take definitions from Haskell into Lean and mechanise results about them, covering the book's proofs about functions over lists, higher-order functions and algebraic data types. It does not use <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, Lean's mathematical library, and carries a Creative Commons license (CC BY-NC-SA 4.0).</p><p>Sources: <a href=\"https://simonjohnthompson.github.io/haskellcraft/lean/\">simonjohnthompson.github.io</a></p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "Papers and events",
+    "haskell",
+    "education",
+    "functional programming"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i",
    "url": "https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i",
    "title": "spiderduckpig and OpenAI Codex prove real sum-product exponent is at most 1.90733",
@@ -445,214 +653,6 @@
     "set theory",
     "computability",
     "forcing"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-iv-n-sadofschi-costa-completes-casacuberta-dicks-conjecture-proo",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-iv-n-sadofschi-costa-completes-casacuberta-dicks-conjecture-proo",
-   "title": "Iván Sadofschi Costa completes Casacuberta-Dicks conjecture proof, formalized in Lean by Claude",
-   "content_html": "<p>The conjecture says every action of a finite group on a contractible 2-dimensional complex has a fixed point. <a class=\"inl\" href=\"https://github.com/isadofschi/casacuberta-dicks\" rel=\"noopener\">The autoformalization</a>, directed by Iván Sadofschi Costa, builds on L. Bartholdi, V. Ionin, A. Kuzminskiy and R. Mikhailov's recent formalization of Whitehead's asphericity conjecture and keeps the classification of finite simple groups as a hypothesis.</p><p>Sources: <a href=\"https://github.com/isadofschi/casacuberta-dicks\">isadofschi/casacuberta-dicks</a>, <a href=\"https://arxiv.org/abs/2612.25001\">arXiv:2612.25001</a></p>",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "autoformalization",
-    "claude",
-    "topology"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-ai-agent-claude-code-formalizes-symplectic-reflection-group-clas",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-ai-agent-claude-code-formalizes-symplectic-reflection-group-clas",
-   "title": "AI agent Claude Code formalizes symplectic reflection group classification in Lean",
-   "content_html": "<p>Ulrich Thiel reports <a class=\"inl\" href=\"https://github.com/ulthiel/lean-formalizations\" rel=\"noopener\">a complete formalization</a> proving the classification for a corrected version of Cohen's 1980 list, which Yamagishi, Waldron and Taylor showed contains errors. Spanning about 79,200 lines in 150 files with no sorry or native_decide, it found gaps in proofs of true statements and misprints, but no further missing or superfluous group.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.24549\">arXiv:2612.24549</a>, <a href=\"https://github.com/ulthiel/lean-formalizations\">ulthiel/lean-formalizations</a>, <a href=\"https://paperswithlean.com/paper/2612.24549.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "claude code",
-    "group theory",
-    "reflection groups"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-joseph-p-macmanus-and-vladimir-vankov-s-magic-word-theorem-forma",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-joseph-p-macmanus-and-vladimir-vankov-s-magic-word-theorem-forma",
-   "title": "Joseph P. MacManus and Vladimir Vankov's Magic Word Theorem formalized in Lean",
-   "content_html": "<p>The theorem (Theorem 6.2) is the main algebraic result of <a class=\"inl\" href=\"https://arxiv.org/abs/2612.23192\" rel=\"noopener\">a paper</a> that exhibits a two-relator group into which every finitely presented group embeds and proves triviality undecidable for two-generator, two-relator group presentations, resolving Magnus' problem on balanced presentations. An LLM generated <a class=\"inl\" href=\"https://github.com/jpmacmanus/magic-word-theorem\" rel=\"noopener\">the Lean 4 and Mathlib formalization</a>; Referee.lean gives the hand-checked statement.</p><p>Sources: <a href=\"https://github.com/jpmacmanus/magic-word-theorem\">jpmacmanus/magic-word-theorem</a>, <a href=\"https://arxiv.org/abs/2612.23192\">arXiv:2612.23192</a>, <a href=\"https://paperswithlean.com/paper/2612.23192.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "group theory",
-    "undecidability",
-    "llm"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-hong-li-proves-path-tsp-integrality-gap-is-3-2-verified-in-lean",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-hong-li-proves-path-tsp-integrality-gap-is-3-2-verified-in-lean",
-   "title": "Hong Li proves Path TSP integrality gap is 3/2, verified in Lean",
-   "content_html": "<p>Hong Li (Yunnan University) shows the Held-Karp linear programming relaxation for Path TSP with prescribed endpoints has integrality gap 3/2, matching the well-known lower bound and improving Zhong's 2020 upper bound of 1.5273. OpenAI Codex assisted with <a class=\"inl\" href=\"https://github.com/HongLiMath/path-tsp-integrality-gap\" rel=\"noopener\">the Lean 4 proof</a>, which also verifies, for rational distances, a deterministic algorithm achieving the 3/2 bound.</p><p>Sources: <a href=\"https://github.com/HongLiMath/path-tsp-integrality-gap\">HongLiMath/path-tsp-integrality-gap</a>, <a href=\"https://arxiv.org/abs/2612.22861\">arXiv:2612.22861</a></p>",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "tsp",
-    "codex",
-    "approximation algorithms"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-mader-s-1985-subdivision-conjecture-with-a-le",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-prove-mader-s-1985-subdivision-conjecture-with-a-le",
-   "title": "Four authors prove Mader's 1985 subdivision conjecture, with a Lean 4 formalization",
-   "content_html": "<p>Yufei Chang, Yangyang Cheng, Zhilan Wang and Shuo Wei, using ChatGPT, show every digraph with at least 27k^4 out-neighbors per vertex contains a subdivision of the transitive tournament on k vertices; even the case k = 5 was open. <a class=\"inl\" href=\"https://github.com/shuowei30/Mader-Subdivision-Conjecture\" rel=\"noopener\">A Lean repository</a> formalizes this theorem, an acyclic-digraph corollary and a quadratic lower bound.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.22664\">arXiv:2612.22664</a>, <a href=\"https://github.com/shuowei30/Mader-Subdivision-Conjecture\">shuowei30/Mader-Subdivision-Conjecture</a>, <a href=\"https://paperswithlean.com/paper/2612.22664.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "combinatorics",
-    "chatgpt",
-    "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-chen-xu-and-kenneth-regan-prove-superpolylogarithmic-separating",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-chen-xu-and-kenneth-regan-prove-superpolylogarithmic-separating",
-   "title": "Chen Xu and Kenneth Regan prove superpolylogarithmic separating-words lower bound in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.21244\" rel=\"noopener\">The paper</a>, developed with AI assistance, constructs pairs of binary words of length n that deterministic finite automata can distinguish only with more states than any fixed power of log n; earlier lower bounds were polylogarithmic. <a class=\"inl\" href=\"https://github.com/chen1088/separating-words-polylog-lower-bound\" rel=\"noopener\">The Lean theorem DFA.separation_bound</a> gives the bound using <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>'s DFA.accepts, with cited finite-simple-group facts taken as an axiom.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.21244\">arXiv:2612.21244</a>, <a href=\"https://github.com/chen1088/separating-words-polylog-lower-bound\">chen1088/separating-words-polylog-lower-bound</a></p>",
-   "date_published": "2026-12-13T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "automata",
-    "mathlib",
-    "ai-assisted"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-feizheng-huang-zhaobo-liu-and-yuesheng-zhuo-post-lean-formalized",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-feizheng-huang-zhaobo-liu-and-yuesheng-zhuo-post-lean-formalized",
-   "title": "Feizheng Huang, Zhaobo Liu, and Yuesheng Zhuo post Lean-formalized Navier-Stokes controllability paper",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.21185\" rel=\"noopener\">The paper</a> says its results resolve two questions of Lions; one is that a smooth force in any interior ball can join any two free Leray-Hopf trajectories of the Navier-Stokes equations with no-slip walls. <a class=\"inl\" href=\"https://github.com/liuzhaobo-site/noslip-ns-lean\" rel=\"noopener\">The accompanying repository</a> says its 313,231 lines of Lean code prove all 24 numbered results without custom axioms.</p><p>Sources: <a href=\"https://github.com/liuzhaobo-site/noslip-ns-lean\">liuzhaobo-site/noslip-ns-lean</a>, <a href=\"https://arxiv.org/abs/2612.21185\">arXiv:2612.21185</a>, <a href=\"https://paperswithlean.com/paper/2612.21185.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-13T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "navier-stokes",
-    "controllability",
-    "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-disprove-barratt-s-conjecture-in-homotopy-theory-wi",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-four-authors-disprove-barratt-s-conjecture-in-homotopy-theory-wi",
-   "title": "Four authors disprove Barratt's conjecture in homotopy theory, with a Lean proof",
-   "content_html": "<p>Vasily Ionin, Artem Kuzminskiy, Roman Mikhailov and Artem Semidetnov prove that for the smash product of the mod-four Moore space and the quaternionic projective plane, the identity has order four while the 102nd homotopy group has exponent sixteen. The conjectured bound is eight; <a class=\"inl\" href=\"https://github.com/madoka-wizard/barratt-conjecture\" rel=\"noopener\">the Lean formalization</a> constructs a class whose eighth multiple is nonzero.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.20276\">arXiv:2612.20276</a>, <a href=\"https://github.com/madoka-wizard/barratt-conjecture\">madoka-wizard/barratt-conjecture</a></p>",
-   "date_published": "2026-12-12T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "homotopy theory",
-    "counterexample",
-    "mathlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-claude-and-codex-agents-formalize-h-a-helfgott-s-major-arcs-theo",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-claude-and-codex-agents-formalize-h-a-helfgott-s-major-arcs-theo",
-   "title": "Claude and Codex agents formalize H. A. Helfgott's major arcs theorem",
-   "content_html": "<p>Steve Hubbard's <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000064&amp;version=1\" rel=\"noopener\">Palomar registry entry</a> proves Theorem 1.1 of &quot;Major arcs for Goldbach's problem&quot; with two inputs as explicit hypotheses, never axioms: Platt's verification of the generalized Riemann hypothesis for Dirichlet L-functions and a zero counting bound from H. A. Helfgott's book. The entry, offered for human audit, claims neither ternary nor binary Goldbach.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000064&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/sthubbar/goldbach-lean\">sthubbar/goldbach-lean</a></p>",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "number theory",
-    "ai agents",
-    "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-sidhartha-mani-and-pj-prove-kahn-s-2001-conjecture-on-independen",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-sidhartha-mani-and-pj-prove-kahn-s-2001-conjecture-on-independen",
-   "title": "Sidhartha Mani and Pj prove Kahn's 2001 conjecture on independent sets",
-   "content_html": "<p>The conjecture says that among d-regular graphs on 2dr vertices, r disjoint copies of K_{d,d} have the most independent sets of every size. It was known only for large graphs; Pj's <a class=\"inl\" href=\"https://mastodon.social/@pj_is_your_boi/117793300292211122\" rel=\"noopener\">Mastodon post</a> says the new proof covers every regular graph and was checked by computer.</p><p>Sources: <a href=\"https://mastodon.social/@pj_is_your_boi/117793300292211122\">mastodon.social</a></p>",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "graph theory",
-    "combinatorics",
-    "computer-checked"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-meta-research-s-proofcert-proves-in-lean-that-c-programs-lack-un",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-meta-research-s-proofcert-proves-in-lean-that-c-programs-lack-un",
-   "title": "Meta Research's ProofCert proves in Lean that C programs lack undefined behaviour",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/facebookresearch/proofcert\" rel=\"noopener\">ProofCert</a> also proves that a program meets its functional specification, against CompCert 3.17's formal C semantics ported to Lean, with C files reaching Lean through a Rust or OCaml/Rocq exporter. Related repositories are lean-compcert, the full Lean 4 port of CompCert 3.17, and code-proof, a coding-agent verification skill that uses ProofCert.</p><p>Sources: <a href=\"https://github.com/facebookresearch/proofcert\">facebookresearch/proofcert</a></p>",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "Verification",
-    "c",
-    "compcert",
-    "meta research"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v",
-   "title": "Zenan Li and co-authors verify Triton GPU kernels in Lean with VeriTile",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/VeriInfra-Lab/VeriTile\" rel=\"noopener\">VeriTile</a> embeds Triton, a Python-based GPU programming language, in Lean with a formal semantics; its TileProver gives LLM agents lemmas and tactics. On a benchmark of 518 tasks, VeriTile proves 176 of 177 real-arithmetic correctness goals and settles 391 of 417 floating-point equivalence goals, modulo rewrite rules proved in Lean or statistically validated.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.23724\">arXiv:2612.23724</a>, <a href=\"https://github.com/VeriInfra-Lab/VeriTile\">VeriInfra-Lab/VeriTile</a></p>",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "Verification",
-    "triton",
-    "gpu kernels",
-    "llm agents"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti",
-   "title": "Lachesis uses Lean 4 to prove GPU kernels, including FlashAttention-4, safe",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/builtin-pb/Lachesis\" rel=\"noopener\">Lachesis</a> formally models PTX, the language every NVIDIA GPU kernel compiles to, and proves that the PTX of five production kernels never races on memory, does anything PTX leaves undefined, or hangs. For several, including FlashAttention-4 and NVIDIA TransformerEngine's FusedAdam optimizer, every output also stays within a proven error bound of the exact result.</p><p>Sources: <a href=\"https://github.com/builtin-pb/Lachesis\">builtin-pb/Lachesis</a></p>",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "Verification",
-    "gpu",
-    "ptx",
-    "flashattention"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-heidi-howard-et-al-verify-microsoft-s-ccf-in-lean-with-ai-agents",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-heidi-howard-et-al-verify-microsoft-s-ccf-in-lean-with-ai-agents",
-   "title": "Heidi Howard et al. verify Microsoft's CCF in Lean with AI agents",
-   "content_html": "<p>AI coding agents proved 69 safety and liveness-style properties of Lean models of the <a class=\"inl\" href=\"https://github.com/microsoft/CCF\" rel=\"noopener\">Confidential Consortium Framework</a>'s protocols, and trace validation checks the C++ production code's traces against the models in continuous integration. Proofs take a couple of hours to generate and minutes to repair; the effort uncovered seven implementation bugs earlier verification missed.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.24719\">arXiv:2612.24719</a>, <a href=\"https://paperswithlean.com/paper/2612.24719.html\">paperswithlean.com</a>, <a href=\"https://github.com/microsoft/CCF\">microsoft/CCF</a></p>",
-   "date_published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "Verification",
-    "distributed systems",
-    "ai agents",
-    "trace validation"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels",
-   "title": "TileCert, a Lean 4 tool, finds memory layout bugs in GPU kernels",
-   "content_html": "<p><a class=\"inl\" href=\"https://djsaunde.github.io/tilecert.html\" rel=\"noopener\">TileCert</a> verifies memory layouts and global memory coalescing in NVIDIA PTX, AMD AMDGPU assembly, and Triton IR, and can export its findings as Lean theorems, recheckable without trusting TileCert's checking logic. Audits of open source kernel repos led to 45 upstream PRs (5 merged), including a 1.38x flash attention speedup in llama.cpp.</p><p>Sources: <a href=\"https://djsaunde.github.io/tilecert.html\">djsaunde.github.io</a></p>",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "Verification",
-    "gpu",
-    "kernels",
-    "tilecert"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-pace-paper-proves-its-reference-resolution-protocols-correct-in",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-pace-paper-proves-its-reference-resolution-protocols-correct-in",
-   "title": "PACE paper proves its reference-resolution protocols correct in Lean 4",
-   "content_html": "<p>Emaan Atique, Michael Noguera, Aishwarya Ganesan, and Ramnatthan Alagappan propose <a class=\"inl\" href=\"https://arxiv.org/abs/2612.23372\" rel=\"noopener\">PACE</a>, which reduces latency in object-store-backed systems by publishing metadata references before their target data is durable. <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.23372.html\" rel=\"noopener\">Lean 4 proofs</a> show that SRef and Q-SRef, its protocols for resolving the resulting dangling references, satisfy the paper's stability and correctness conditions.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.23372\">arXiv:2612.23372</a>, <a href=\"https://paperswithlean.com/paper/2612.23372.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-14T12:00:00Z",
-   "tags": [
-    "Verification",
-    "distributed systems",
-    "cloud storage",
-    "protocol verification"
    ]
   }
  ]
