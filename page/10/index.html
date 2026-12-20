@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 10</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-01">Dec 1</time><button class="copy" type="button" hidden data-link="../../2026-12-02/#2026-12-02-alexey-bufetov-and-evgeny-obukhov-formalize-limit-shape-of-alter" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Alexey Bufetov and Evgeny Obukhov formalize limit shape of alternating sign matrices</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.02173" rel="noopener">The paper</a> proves that, for uniformly random alternating sign matrices (equivalently, the six-vertex model with equal weights and domain-wall boundary conditions), the rescaled height function converges to a deterministic limit shape. A complete <a class="inl" href="https://github.com/evgobmm/asm-limit-shape" rel="noopener">Lean formalization</a> covers this law of large numbers and the limit shape's Fredholm-determinant and Painlevé VI descriptions.</p>
+    <figure class="media media-paper"><img src="../../assets/img/4934c4017c94d849-480.webp" srcset="../../assets/img/4934c4017c94d849-480.webp 480w, ../../assets/img/4934c4017c94d849-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.02173" rel="noopener">arXiv:2612.02173</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/evgobmm/asm-limit-shape" rel="noopener">evgobmm/asm-limit-shape</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-02-three-authors-disprove-the-petersen-wilhelm-conjecture-with-a-co">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -257,15 +267,6 @@
     <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.41529" rel="noopener">The paper</a>, built on DeepMind's Lean 4 formal-quantum-computation library, bounds Grover search costs when a depth cap (NIST's MAXDEPTH) forces attackers to parallelise, and shows recent AI-discovered parallel-search protocols give no gain for single-target key search. It verifies the Boyar-Peralta AES S-box against the FIPS-197 table on all 256 inputs; no proof uses sorry.</p>
     <figure class="media media-paper"><img src="../../assets/img/397f89e88cd849c4-480.webp" srcset="../../assets/img/397f89e88cd849c4-480.webp 480w, ../../assets/img/397f89e88cd849c4-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.41529" rel="noopener">arXiv:2611.41529</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-01">Dec 1</time><button class="copy" type="button" hidden data-link="../../2026-12-01/#2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Kiran Gopinathan's LLM agents build a Lean-verified FizzBuzz beating the human record</h2>
-    <p class="card-text">The agents wrote <a class="inl" href="https://github.com/kiranandcode/fastest-fizzbuzz" rel="noopener">buzzsaw</a>, 1,053 lines of x86-64 assembly, and proved the binary correct; it prints FizzBuzz at 336 GB/s on a Ryzen 9 9950X, against the 224 GB/s human record. The proof trusts Kraken's x86-64 instruction semantics plus an agent-ported encoding of x86-TSO (the standard model of x86 multiprocessors) and the Linux pipe.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://kirancodes.me/posts/log-fizzbuzz-frontier.html" rel="noopener">kirancodes.me</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/kiranandcode/fastest-fizzbuzz" rel="noopener">kiranandcode/fastest-fizzbuzz</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Fastest.20Fizzbuzz.3A.20Case.20Study.20in.20Verified.20Super.20Optimization/with/645294989" rel="noopener">leanprover.zulipchat.com</a></p>
   </div>
 </article>
 </div>

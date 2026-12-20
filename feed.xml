@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD</title>
+<link>https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;OpenAI's openai/math repository states weak BSD (the weak Birch and Swinnerton-Dyer conjecture over ℚ) and related results as five challenges. &lt;a class="inl" href="https://math.mit.edu/~drew/openai-bsd/" rel="noopener"&gt;The exports&lt;/a&gt; hold every declaration the theorems depend on, letting anyone check them without building 19,775 modules; on isolated machines, all 40 checks passed, with &lt;a class="inl" href="https://github.com/leanprover/comparator" rel="noopener"&gt;comparator&lt;/a&gt; confirming each theorem has exactly its challenge's statement.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://math.mit.edu/~drew/openai-bsd/"&gt;math.mit.edu&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture</title>
 <link>https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://axiommath.ai/research/verifying-openssl" rel="noopener"&gt;Axiom Math&lt;/a&gt;, working with the OpenSSL Foundation, proved that in a fixed setup a WebAssembly build of the client matches &lt;a class="inl" href="https://github.com/AxiomMath/lean-openssl" rel="noopener"&gt;lean-openssl&lt;/a&gt;, a readable Lean reference implementation, and that forging OpenSSL's RSA-PSS signatures is as hard as breaking the underlying cryptographic assumptions. &lt;a class="inl" href="https://axiommath.ai/research/technical-report-openssl/" rel="noopener"&gt;The proofs&lt;/a&gt; uncovered several OpenSSL issues, now being remediated before public disclosure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://openssl.axiommath.ai/"&gt;openssl.axiommath.ai&lt;/a&gt;, &lt;a href="https://axiommath.ai/research/verifying-openssl"&gt;axiommath.ai&lt;/a&gt;, &lt;a href="https://github.com/AxiomMath/lean-openssl"&gt;AxiomMath/lean-openssl&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified" rel="noopener"&gt;OpenTools&lt;/a&gt; reports that OpenAI posted the claimed proof on December 14 and that an MIT check says the Lean proof passes. No mathematician has reviewed the 45-page paper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified"&gt;opentools.ai&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

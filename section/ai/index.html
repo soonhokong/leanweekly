@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">AI and formalization</h1><p class="page-blurb">AI systems that prove or formalize mathematics, large formalizations, and benchmarks. 265 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">AI and formalization</h1><p class="page-blurb">AI systems that prove or formalize mathematics, large formalizations, and benchmarks. 266 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-20">Dec 20</time><button class="copy" type="button" hidden data-link="../../2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD</h2>
+    <p class="card-text">OpenAI's openai/math repository states weak BSD (the weak Birch and Swinnerton-Dyer conjecture over ℚ) and related results as five challenges. <a class="inl" href="https://math.mit.edu/~drew/openai-bsd/" rel="noopener">The exports</a> hold every declaration the theorems depend on, letting anyone check them without building 19,775 modules; on isolated machines, all 40 checks passed, with <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a> confirming each theorem has exactly its challenge's statement.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://math.mit.edu/~drew/openai-bsd/" rel="noopener">math.mit.edu</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -239,15 +248,6 @@
     <p class="card-text">The 1994 conjecture says every finite integral relation algebra with a flexible atom has a representation on a finite set; <a class="inl" href="https://arxiv.org/abs/2612.27020" rel="noopener">the paper</a> adapts a graph construction found by GPT-6.2 Sol. ChatGPT 6.3 Astra found an initial proof, which Paul Winkler revised; the Lean 4 code is available as an ancillary file on arXiv.</p>
     <figure class="media media-paper"><img src="../../assets/img/d1f440175d3e168d-480.webp" srcset="../../assets/img/d1f440175d3e168d-480.webp 480w, ../../assets/img/d1f440175d3e168d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.27020" rel="noopener">arXiv:2612.27020</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-17-anthropic-releases-lean-proofs-for-claude-s-lattice-cryptography">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-17">Dec 17</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-anthropic-releases-lean-proofs-for-claude-s-lattice-cryptography" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Anthropic releases Lean proofs for Claude's lattice cryptography results</h2>
-    <p class="card-text">The proofs, in the <a class="inl" href="https://github.com/anthropics/formal-math/tree/main/lattices" rel="noopener">anthropics/formal-math GitHub repository</a>, cover the main theorems of four papers on lattice problems and lattice-based cryptography, including galactic quasi-polynomial quantum algorithms for integral and module lattices. Challenge files state the headline theorems for <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a>, the <a class="inl" href="https://palomar-registry.org/" rel="noopener">Palomar</a> registry's acceptance check, though the project is not submitted to Palomar for now.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/anthropics/formal-math/tree/main/lattices" rel="noopener">anthropics/formal-math</a></p>
   </div>
 </article>
 </div>

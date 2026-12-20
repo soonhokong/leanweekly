@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD](https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea): AI and formalization, 2026-12-20
 - [Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture](https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941): AI and formalization, 2026-12-19
 - [AI agents formalize AI-found proof of Gil Kalai's conjecture in dimension five](https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-formalize-ai-found-proof-of-gil-kalai-s-conjecture-in): AI and formalization, 2026-12-19
 - [Peter Liang formalizes the long-time derivation of Boltzmann's equation from hard spheres](https://leanweekly.news/2026-12-19/#2026-12-19-peter-liang-formalizes-the-long-time-derivation-of-boltzmann-s-e): AI and formalization, 2026-12-19
@@ -103,7 +104,6 @@
 - [Yasir Mahmud audits 14,294 theorems from twelve public Lean 4 hardware projects](https://leanweekly.news/2026-12-15/#2026-12-15-yasir-mahmud-audits-14-294-theorems-from-twelve-public-lean-4-ha): Verification, 2026-12-11
 - [Jie-Jing Shao and co-authors enforce rules on AI agents with Lean-verified guards](https://leanweekly.news/2026-12-15/#2026-12-15-jie-jing-shao-and-co-authors-enforce-rules-on-ai-agents-with-lea): Verification, 2026-12-12
 - [Lean v4.37.0 released with faster type class resolution](https://leanweekly.news/2026-12-15/#2026-12-15-lean-v4-37-0-released-with-faster-type-class-resolution): Lean core, 2026-12-14
-- [Christopher Chedeau adds slean's Rust kernel checker to Lean Kernel Arena](https://leanweekly.news/2026-12-15/#2026-12-15-christopher-chedeau-adds-slean-s-rust-kernel-checker-to-lean-ker): Lean core, 2026-12-13
 
 ## Weeks (Friday to Thursday)
 
@@ -150,6 +150,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 20, 2026](https://leanweekly.news/2026-12-20/items.md)
 - [Published Dec 19, 2026](https://leanweekly.news/2026-12-19/items.md)
 - [Published Dec 18, 2026](https://leanweekly.news/2026-12-18/items.md)
 - [Published Dec 17, 2026](https://leanweekly.news/2026-12-17/items.md)

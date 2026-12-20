@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea",
+   "url": "https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea",
+   "title": "Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD",
+   "content_html": "<p>OpenAI's openai/math repository states weak BSD (the weak Birch and Swinnerton-Dyer conjecture over ℚ) and related results as five challenges. <a class=\"inl\" href=\"https://math.mit.edu/~drew/openai-bsd/\" rel=\"noopener\">The exports</a> hold every declaration the theorems depend on, letting anyone check them without building 19,775 modules; on isolated machines, all 40 checks passed, with <a class=\"inl\" href=\"https://github.com/leanprover/comparator\" rel=\"noopener\">comparator</a> confirming each theorem has exactly its challenge's statement.</p><p>Sources: <a href=\"https://math.mit.edu/~drew/openai-bsd/\">math.mit.edu</a></p>",
+   "date_published": "2026-12-20T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "openai",
+    "number theory",
+    "proof checking"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941",
    "url": "https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941",
    "title": "Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture",
@@ -640,19 +653,6 @@
     "openssl",
     "tls",
     "webassembly"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the",
-   "url": "https://leanweekly.news/2026-12-16/#2026-12-16-openai-says-its-ai-proved-beal-s-conjecture-and-lean-accepts-the",
-   "title": "OpenAI says its AI proved Beal's conjecture, and Lean accepts the proof",
-   "content_html": "<p><a class=\"inl\" href=\"https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified\" rel=\"noopener\">OpenTools</a> reports that OpenAI posted the claimed proof on December 14 and that an MIT check says the Lean proof passes. No mathematician has reviewed the 45-page paper.</p><p>Sources: <a href=\"https://opentools.ai/news/openai-beals-conjecture-proof-fermat-lean-check-what-is-verified\">opentools.ai</a></p>",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "openai",
-    "beal's conjecture",
-    "ai proofs"
    ]
   }
  ]
