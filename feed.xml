@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Matija Bucić registers Lean proof of Babai's diameter conjecture for alternating groups</title>
+<link>https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;For every generating set of an alternating or symmetric group, the number of generators or their inverses needed to write any element is at most a fixed power of the degree. OpenAI Codex wrote &lt;a class="inl" href="https://github.com/mbucic4/polynomial-diameter-palomar" rel="noopener"&gt;the Lean code&lt;/a&gt; and checked the statements; the code formalizes a paper by Matija Bucić, Fankang He and Filip Kučerák.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000038&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/mbucic4/polynomial-diameter-palomar"&gt;mbucic4/polynomial-diameter-palomar&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD</title>
 <link>https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea</link>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;Using exact rational arithmetic, the checker verifies or refutes claims stated in &lt;a class="inl" href="https://arxiv.org/abs/2612.27144" rel="noopener"&gt;the paper's specification language&lt;/a&gt;, and Lean checks selected proofs. Evaluated against 63 published claims, the checker agreed with the sources in 56 cases, left four undecided and had three discrepancies; in comparison with Z3 and cvc5, 428 of 486 generated cases agreed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.27144"&gt;arXiv:2612.27144&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Axiom Math formally verifies OpenSSL's TLS 1.3 client in Lean</title>
-<link>https://leanweekly.news/2026-12-16/#2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-16/#2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://axiommath.ai/research/verifying-openssl" rel="noopener"&gt;Axiom Math&lt;/a&gt;, working with the OpenSSL Foundation, proved that in a fixed setup a WebAssembly build of the client matches &lt;a class="inl" href="https://github.com/AxiomMath/lean-openssl" rel="noopener"&gt;lean-openssl&lt;/a&gt;, a readable Lean reference implementation, and that forging OpenSSL's RSA-PSS signatures is as hard as breaking the underlying cryptographic assumptions. &lt;a class="inl" href="https://axiommath.ai/research/technical-report-openssl/" rel="noopener"&gt;The proofs&lt;/a&gt; uncovered several OpenSSL issues, now being remediated before public disclosure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://openssl.axiommath.ai/"&gt;openssl.axiommath.ai&lt;/a&gt;, &lt;a href="https://axiommath.ai/research/verifying-openssl"&gt;axiommath.ai&lt;/a&gt;, &lt;a href="https://github.com/AxiomMath/lean-openssl"&gt;AxiomMath/lean-openssl&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
