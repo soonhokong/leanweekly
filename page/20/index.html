@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 20</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-10-28-anthropic-s-claude-generates-lean-proof-of-subexponential-determ">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-28">Oct 28</time><button class="copy" type="button" hidden data-link="../../2026-10-28/#2026-10-28-anthropic-s-claude-generates-lean-proof-of-subexponential-determ" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Anthropic's Claude generates Lean proof of subexponential deterministic factoring</h2>
+    <p class="card-text">Isaac Rudich and Louis-Martin Rousseau <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000015&amp;version=1" rel="noopener">registered the proof</a> that one deterministic Turing machine computes the smallest prime factor of every natural number N in time N^{o(1)}; the best previously published deterministic bounds known to the authors have exponent 1/5. The authors audited the statement and did not <a class="inl" href="https://github.com/IsaacRudich/SubexponentialDeterministicFactoring" rel="noopener">read the proof</a>, which Lean checks.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000015&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/IsaacRudich/SubexponentialDeterministicFactoring" rel="noopener">IsaacRudich/SubexponentialDeterministicFactoring</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-10-27-harmonic-s-aristotle-proved-185-properties-of-tensordyne-s-most">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -247,15 +256,6 @@
     <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2610.26599" rel="noopener">Pact</a>, a typed extension of the Anvil hardware description language, checks each component against its type, and compatible types guarantee communication safety (no unsynchronized exchanges or loss of progress). <a class="inl" href="https://doi.org/10.5281/zenodo.23301148" rel="noopener">The POPL 2027 paper's artifact</a> includes a Lean 4 mechanization proving soundness of type inference, type checking, and compatibility, plus optimality of inferred types.</p>
     <figure class="media media-paper"><img src="../../assets/img/9a6d84de5e0b660c-480.webp" srcset="../../assets/img/9a6d84de5e0b660c-480.webp 480w, ../../assets/img/9a6d84de5e0b660c-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2610.26599" rel="noopener">arXiv:2610.26599</a><span class="dot" aria-hidden="true">·</span><a href="https://doi.org/10.5281/zenodo.23301148" rel="noopener">doi.org</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-10-23-giulio-rebuffo-s-janus-verifies-compiled-go-arm64-machine-code-i">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-23">Oct 23</time><button class="copy" type="button" hidden data-link="../../2026-10-23/#2026-10-23-giulio-rebuffo-s-janus-verifies-compiled-go-arm64-machine-code-i" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Giulio rebuffo's Janus verifies compiled Go arm64 machine code in Lean 4</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/Giulio2002/Janus" rel="noopener">Janus</a>, an early work in progress, decodes instructions in Lean and does not trust the Go compiler, linker, or any source-level reasoning. Every load and store must fall inside a caller-provided allocation, and Go runtime panic stubs (bounds checks, nil, divide) are named outcomes, so &quot;this function never panics&quot; is provable.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/Giulio2002/Janus" rel="noopener">Giulio2002/Janus</a></p>
   </div>
 </article>
 </div>

@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Alex Gu disproves the 1937 Scholz conjecture in Lean with LLM assistance</title>
+<link>https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The conjecture says the shortest addition chain (from 1, each new term summing two earlier ones) for 2^n - 1 is at most n - 1 longer than that for n. The &lt;a class="inl" href="https://github.com/fireflyprotector/scholz-conjecture-lean" rel="noopener"&gt;explicit counterexample&lt;/a&gt; n, whose binary expansion records point-line incidences of the finite projective plane PG(2, q), refutes the Formal Conjectures statement.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000134&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/fireflyprotector/scholz-conjecture-lean"&gt;fireflyprotector/scholz-conjecture-lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Matija Bucić registers Lean proof of Babai's diameter conjecture for alternating groups</title>
 <link>https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture</guid>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;Taking all colours equal gives the Erdős matching conjecture with the same threshold; as a consequence, both conjectures hold for all but finitely many choices of n, k and t. &lt;a class="inl" href="https://arxiv.org/abs/2612.27190" rel="noopener"&gt;The arXiv paper&lt;/a&gt; also characterises all equality cases and, when t is at least 3, establishes uniform linear stability of the rainbow version.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.27190"&gt;arXiv:2612.27190&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Aditya Rastogi presents a checker for claims about numerical schemes</title>
-<link>https://leanweekly.news/2026-12-17/#2026-12-17-aditya-rastogi-presents-a-checker-for-claims-about-numerical-sch</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-17/#2026-12-17-aditya-rastogi-presents-a-checker-for-claims-about-numerical-sch</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>Papers and events</category>
-<description>&lt;p&gt;Using exact rational arithmetic, the checker verifies or refutes claims stated in &lt;a class="inl" href="https://arxiv.org/abs/2612.27144" rel="noopener"&gt;the paper's specification language&lt;/a&gt;, and Lean checks selected proofs. Evaluated against 63 published claims, the checker agreed with the sources in 56 cases, left four undecided and had three discrepancies; in comparison with Z3 and cvc5, 428 of 486 generated cases agreed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.27144"&gt;arXiv:2612.27144&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

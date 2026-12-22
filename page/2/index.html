@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-19">Dec 19</time><button class="copy" type="button" hidden data-link="../../2026-12-19/#2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Verilean's Sparkle compiles hardware written in Lean 4 to SystemVerilog</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/Verilean/sparkle" rel="noopener">Sparkle</a> is a type-safe hardware description language whose verified synthesis commands return the synthesized module with a kernel-checked theorem that the module computes what the Lean source computes. Such theorems exist only for supported circuit shapes (others are refused) and do not cover the later optimizer, the printed SystemVerilog, or timing.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/Verilean/sparkle" rel="noopener">Verilean/sparkle</a></p>
+  </div>
+</article>
 <article class="card c-papers" id="2026-12-19-simon-thompson-publishes-a-lean-companion-for-proving-properties">
   <span class="avatar" aria-hidden="true">¶</span>
   <div class="card-main">
@@ -247,16 +256,6 @@
     <h2 class="card-title">Leo de Moura extends grind and lia to derive bounds from disjunctions</h2>
     <p class="card-text">Both tactics now <a class="inl" href="https://github.com/leanprover/lean4/pull/16662" rel="noopener">infer linear bounds on Nat and Int</a> from nested conjunctions and disjunctions without case splitting. Separately, <a class="inl" href="https://github.com/leanprover/lean4/pull/16668" rel="noopener">lia skips hypotheses</a> irrelevant to linear integer arithmetic, and <a class="inl" href="https://github.com/leanprover/lean4/pull/16983" rel="noopener">grind's order solver is faster</a> on goals with many integer variables that have lower and upper bounds (a 4.8-fold speedup on a 500-variable benchmark).</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16662" rel="noopener">lean4#16662</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16668" rel="noopener">lean4#16668</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16983" rel="noopener">lean4#16983</a></p>
-  </div>
-</article>
-<article class="card c-papers" id="2026-12-17-yoichi-hirai-argues-compilers-are-harmful-unless-they-come-with">
-  <span class="avatar" aria-hidden="true">¶</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/papers/">Papers and events</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-17">Dec 17</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-yoichi-hirai-argues-compilers-are-harmful-unless-they-come-with" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Yoichi Hirai argues compilers are harmful unless they come with proofs</h2>
-    <p class="card-text">AI can now prove properties of realistic machine code in Lean, Yoichi Hirai writes, but reconstructing what an optimizing compiler did is expensive detective work. <a class="inl" href="https://blog.zksecurity.xyz/posts/compiler/" rel="noopener">The post</a> explores verified compilers and application-specific languages, and points to Kim Morrison's experimental package for replacing a Lean function with assembly code accompanied by correctness proofs.</p>
-    <figure class="media"><img src="../../assets/img/43d04a30f8234e44-480.webp" srcset="../../assets/img/43d04a30f8234e44-480.webp 480w, ../../assets/img/43d04a30f8234e44-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="600" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: blog.zksecurity.xyz</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://blog.zksecurity.xyz/posts/compiler/" rel="noopener">blog.zksecurity.xyz</a></p>
   </div>
 </article>
 </div>

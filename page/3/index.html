@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 3</h1></header>
 <div class="stream">
+<article class="card c-papers" id="2026-12-17-yoichi-hirai-argues-compilers-are-harmful-unless-they-come-with">
+  <span class="avatar" aria-hidden="true">¶</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/papers/">Papers and events</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-17">Dec 17</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-yoichi-hirai-argues-compilers-are-harmful-unless-they-come-with" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Yoichi Hirai argues compilers are harmful unless they come with proofs</h2>
+    <p class="card-text">AI can now prove properties of realistic machine code in Lean, Yoichi Hirai writes, but reconstructing what an optimizing compiler did is expensive detective work. <a class="inl" href="https://blog.zksecurity.xyz/posts/compiler/" rel="noopener">The post</a> explores verified compilers and application-specific languages, and points to Kim Morrison's experimental package for replacing a Lean function with assembly code accompanied by correctness proofs.</p>
+    <figure class="media"><img src="../../assets/img/43d04a30f8234e44-480.webp" srcset="../../assets/img/43d04a30f8234e44-480.webp 480w, ../../assets/img/43d04a30f8234e44-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="600" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: blog.zksecurity.xyz</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://blog.zksecurity.xyz/posts/compiler/" rel="noopener">blog.zksecurity.xyz</a></p>
+  </div>
+</article>
 <article class="card c-papers" id="2026-12-17-zhi-ling-proves-rainbow-erd-s-matching-conjecture-for-sufficient">
   <span class="avatar" aria-hidden="true">¶</span>
   <div class="card-main">
@@ -254,15 +264,6 @@
     <p class="card-text"><a class="inl" href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriTile</a> embeds Triton, a Python-based GPU programming language, in Lean with a formal semantics; its TileProver gives LLM agents lemmas and tactics. On a benchmark of 518 tasks, VeriTile proves 176 of 177 real-arithmetic correctness goals and settles 391 of 417 floating-point equivalence goals, modulo rewrite rules proved in Lean or statistically validated.</p>
     <figure class="media media-paper"><img src="../../assets/img/64305697b9965d54-480.webp" srcset="../../assets/img/64305697b9965d54-480.webp 480w, ../../assets/img/64305697b9965d54-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.23724" rel="noopener">arXiv:2612.23724</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriInfra-Lab/VeriTile</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-16">Dec 16</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Lachesis uses Lean 4 to prove GPU kernels, including FlashAttention-4, safe</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/builtin-pb/Lachesis" rel="noopener">Lachesis</a> formally models PTX, the language every NVIDIA GPU kernel compiles to, and proves that the PTX of five production kernels never races on memory, does anything PTX leaves undefined, or hangs. For several, including FlashAttention-4 and NVIDIA TransformerEngine's FusedAdam optimizer, every output also stays within a proven error bound of the exact result.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/builtin-pb/Lachesis" rel="noopener">builtin-pb/Lachesis</a></p>
   </div>
 </article>
 </div>

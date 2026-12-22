@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 27</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-06-18-sofia-rodrigues-s-pull-request-linking-openssl-merged-into-lean">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-06-05">Jun 5</time><button class="copy" type="button" hidden data-link="../../2026-06-18/#2026-06-18-sofia-rodrigues-s-pull-request-linking-openssl-merged-into-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Sofia Rodrigues's pull request linking OpenSSL merged into Lean 4</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/12030" rel="noopener">Pull request leanprover/lean4#12030</a>, &quot;feat: link OpenSSL&quot; by Sofia Rodrigues, was merged on 2026-06-05. The pull request was opened on 2026-01-16 and describes its change as linking OpenSSL.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/12030" rel="noopener">lean4#12030</a></p>
+  </div>
+</article>
 <article class="card c-papers" id="2026-06-18-kevin-hartnett-publishes-the-proof-in-the-code-a-book-about-lean">
   <span class="avatar" aria-hidden="true">¶</span>
   <div class="card-main">
@@ -239,15 +248,6 @@
     <h2 class="card-title">Leo de Moura merges a series of grind fixes into Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13593" rel="noopener">The merged pull requests</a> fix <a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a>'s AC invariants, a congruence-table panic, cast internalization order and missing proof hints. A new ringMaxDegree option (default 1024) bounds polynomial degree in the ring solver, and derived tactics such as lia, linarith and ring now fail quickly on out-of-scope problems.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13593" rel="noopener">lean4#13593</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13585" rel="noopener">lean4#13585</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13590" rel="noopener">lean4#13590</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13624" rel="noopener">lean4#13624</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13625" rel="noopener">lean4#13625</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13623" rel="noopener">lean4#13623</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13614" rel="noopener">lean4#13614</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13622" rel="noopener">lean4#13622</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-05-07-leo-de-moura-fixes-a-panic-and-an-assertion-failure-in-sym-simp">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-05">May 5</time><button class="copy" type="button" hidden data-link="../../2026-05-07/#2026-05-07-leo-de-moura-fixes-a-panic-and-an-assertion-failure-in-sym-simp" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo de Moura fixes a panic and an assertion failure in Sym.simp</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13635" rel="noopener">One merged Lean 4 pull request</a> fixes a Sym.simp panic triggered when match reduction exposed kernel projection terms, for example in a do block with a for loop over tuple state. <a class="inl" href="https://github.com/leanprover/lean4/pull/13611" rel="noopener">Another</a> removes an incorrect assertion that failed on have-expressions whose binder type depends on an earlier binder.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13635" rel="noopener">lean4#13635</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13611" rel="noopener">lean4#13611</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13612" rel="noopener">lean4#13612</a></p>
   </div>
 </article>
 </div>
