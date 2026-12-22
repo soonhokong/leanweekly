@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 4</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 182 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 4</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 183 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-08-15-kim-morrison-releases-an-integer-polynomial-factorization-librar">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-11">Aug 11</time><button class="copy" type="button" hidden data-link="../../../../2026-08-15/#2026-08-15-kim-morrison-releases-an-integer-polynomial-factorization-librar" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison releases an integer polynomial factorization library for Lean</h2>
+    <p class="card-text">The library, part of <a class="inl" href="https://github.com/leanprover/hex" rel="noopener">Hex</a>, the computer algebra library for Lean, includes tactics for factorizing and irreducibility and implements van Hoeij's knapsack method, which according to <a class="inl" href="https://www.linkedin.com/posts/kim-morrison-219962b_lean-mathlib-activity-7492744920349192193-G3Me" rel="noopener">Kim Morrison</a> has never previously been formally verified. It builds on <a class="inl" href="https://github.com/leanprover/hex-lll" rel="noopener">hex-lll</a>, whose theory package proves that both lattice reducers satisfy their reducedness and lattice-preservation contracts.</p>
+    <figure class="media"><img src="../../../../assets/img/a39c79d69fc7c3c0-480.webp" srcset="../../../../assets/img/a39c79d69fc7c3c0-480.webp 480w, ../../../../assets/img/a39c79d69fc7c3c0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="800" height="535" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: linkedin.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://www.linkedin.com/posts/kim-morrison-219962b_lean-mathlib-activity-7492744920349192193-G3Me" rel="noopener">LinkedIn post</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/hex-lll" rel="noopener">leanprover/hex-lll</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-08-15-guide-explains-how-to-validate-and-report-lean-kernel-soundness">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -238,15 +248,6 @@
     <h2 class="card-title">Kim Morrison releases first packages of Hex, a computational algebra library</h2>
     <p class="card-text"><a class="inl" href="https://github.com/kim-em/hex" rel="noopener">The first Hex packages</a> provide dense matrices, row reduction, Gram-Schmidt, and a verified implementation of the LLL lattice basis reduction algorithm, plus a version that delegates computation to the C library fplll while verifying a certificate. Specifications are written first, then AIs implement code and proofs, and <a class="inl" href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">a blog post</a> runs the Coppersmith attack on RSA.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">kim-em.github.io</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/kim-em/hex" rel="noopener">kim-em/hex</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-07-09-kim-morrison-releases-sos-a-sum-of-squares-tactic-for-lean">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-13">May 13</time><button class="copy" type="button" hidden data-link="../../../../2026-07-09/#2026-07-09-kim-morrison-releases-sos-a-sum-of-squares-tactic-for-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Kim Morrison releases sos, a sum-of-squares tactic for Lean</h2>
-    <p class="card-text"><a class="inl" href="https://kim-em.github.io/blog/2026-5-13-a-sum-of-squares-tactic/" rel="noopener">The sos tactic</a> is a sum-of-squares decision procedure for nonlinear real arithmetic, closely following John Harrison's HOL Light implementation. It calls the CSDP semidefinite programming library and rebuilds a fully certified result in Lean. <a class="inl" href="https://www.linkedin.com/posts/kim-morrison-219962b_lean4-formalverification-activity-7478622597069455360-B4aF/" rel="noopener">Kim Morrison</a> calls it a prototype and notes that frontier models have become very good at Lean metaprogramming.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://kim-em.github.io/blog/2026-5-13-a-sum-of-squares-tactic/" rel="noopener">kim-em.github.io</a><span class="dot" aria-hidden="true">·</span><a href="https://www.linkedin.com/posts/kim-morrison-219962b_lean4-formalverification-activity-7478622597069455360-B4aF/" rel="noopener">LinkedIn post</a></p>
   </div>
 </article>
 </div>

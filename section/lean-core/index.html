@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 182 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 183 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-22-lean-kernel-arena-adds-soulgem-checker-proved-sound-against-a-ke">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-22">Dec 22</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-lean-kernel-arena-adds-soulgem-checker-proved-sound-against-a-ke" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean Kernel Arena adds soulgem checker, proved sound against a kernel specification</h2>
+    <p class="card-text">Spec_K, a declarative specification of the kernel's rules, builds on <a class="inl" href="https://github.com/digama0/lean4lean" rel="noopener">lean4lean</a>'s typing judgment and admits no proof of False: every environment it admits has a model in <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>'s set theory. Spec_K admits <a class="inl" href="https://arena.lean-lang.org/checker/soulgem/" rel="noopener">the pinned v4.36.0 Init and Mathlib exports</a> apart from their axioms outside the core; Lean's compiler and runtime are trusted.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-kernel-arena/pull/536" rel="noopener">lean-kernel-arena#536</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/gonercat/soulgem" rel="noopener">gonercat/soulgem</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/checker/soulgem/" rel="noopener">arena.lean-lang.org</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-12-17-hugging-face-hub-now-renders-lean-4-files-natively-in-all-repos">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -241,15 +250,6 @@
     <h2 class="card-title">Mac Malone lets Lake packages declare their own cache services</h2>
     <p class="card-text">Services are specified in a <code>cache_service</code> <a class="inl" href="https://github.com/leanprover/lean4/pull/16302" rel="noopener">TOML table or Lean DSL declaration</a> and can be used via <code>lake cache get --service</code>. A new <code>downloadCacheService</code> <a class="inl" href="https://github.com/leanprover/lean4/pull/16351" rel="noopener">package option</a> sets the service <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a> uses by default for <code>lake cache get</code> of the package and, when the artifact cache is enabled, for on-demand downloads during builds.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16302" rel="noopener">lean4#16302</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16351" rel="noopener">lean4#16351</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-11-19-sebastian-ullrich-speeds-up-deriving-repr-beq-and-hashable-on-mu">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-07">Nov 7</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-sebastian-ullrich-speeds-up-deriving-repr-beq-and-hashable-on-mu" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Ullrich speeds up deriving Repr, BEq, and Hashable on mutual blocks</h2>
-    <p class="card-text">Lean now derives these classes <a class="inl" href="https://github.com/leanprover/lean4/pull/16339" rel="noopener">once per mutual block</a>, generating the auxiliary functions once for the whole block instead of once per type. This removes quadratic elaboration cost: deriving Repr on every type of a 76-type mutual block went from 309 seconds and 10.2 GB to 62 seconds and 1.3 GB.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16339" rel="noopener">lean4#16339</a></p>
   </div>
 </article>
 </div>
