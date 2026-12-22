@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Daidipya Mathur and Devansh Gupta formalize counterexamples to the invariant subspace problem</title>
+<link>https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/DaidipyaMathur/ISP-LP" rel="noopener"&gt;Lean 4 formalization&lt;/a&gt; proves that for every p strictly between 1 and infinity, a complex L^p space admits a bounded linear quasinilpotent operator of norm at most 1 whose only closed invariant subspaces are the zero subspace and the whole space. Consequences for Hilbert spaces are also formalized; real-space corollaries are paper-only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000064&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/DaidipyaMathur/ISP-LP"&gt;DaidipyaMathur/ISP-LP&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Alex Gu disproves the 1937 Scholz conjecture in Lean with LLM assistance</title>
 <link>https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as</link>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;AI can now prove properties of realistic machine code in Lean, Yoichi Hirai writes, but reconstructing what an optimizing compiler did is expensive detective work. &lt;a class="inl" href="https://blog.zksecurity.xyz/posts/compiler/" rel="noopener"&gt;The post&lt;/a&gt; explores verified compilers and application-specific languages, and points to Kim Morrison's experimental package for replacing a Lean function with assembly code accompanied by correctness proofs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blog.zksecurity.xyz/posts/compiler/"&gt;blog.zksecurity.xyz&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Zhi Ling proves rainbow Erdős matching conjecture for sufficiently large k+t</title>
-<link>https://leanweekly.news/2026-12-17/#2026-12-17-zhi-ling-proves-rainbow-erd-s-matching-conjecture-for-sufficient</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-17/#2026-12-17-zhi-ling-proves-rainbow-erd-s-matching-conjecture-for-sufficient</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>Papers and events</category>
-<description>&lt;p&gt;Taking all colours equal gives the Erdős matching conjecture with the same threshold; as a consequence, both conjectures hold for all but finitely many choices of n, k and t. &lt;a class="inl" href="https://arxiv.org/abs/2612.27190" rel="noopener"&gt;The arXiv paper&lt;/a&gt; also characterises all equality cases and, when t is at least 3, establishes uniform linear stability of the rainbow version.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.27190"&gt;arXiv:2612.27190&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

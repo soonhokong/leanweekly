@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Daidipya Mathur and Devansh Gupta formalize counterexamples to the invariant subspace problem](https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t): AI and formalization, 2026-12-22
 - [Alex Gu disproves the 1937 Scholz conjecture in Lean with LLM assistance](https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as): AI and formalization, 2026-12-21
 - [Matija Bucić registers Lean proof of Babai's diameter conjecture for alternating groups](https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture): AI and formalization, 2026-12-21
 - [Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD](https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea): AI and formalization, 2026-12-20
@@ -103,7 +104,6 @@
 - [Bhuvanesh S Kayarabettu's Axilicon proves chip netlists meet their specifications in Lean](https://leanweekly.news/2026-12-15/#2026-12-15-bhuvanesh-s-kayarabettu-s-axilicon-proves-chip-netlists-meet-the): Verification, 2026-12-11
 - [Zhenyuan Zhou and coauthors verify reinforcement learning control planes with Lean 4](https://leanweekly.news/2026-12-15/#2026-12-15-zhenyuan-zhou-and-coauthors-verify-reinforcement-learning-contro): Verification, 2026-12-13
 - [Quinn Wilton releases burnish, an Elixir code simplifier backed by Lean proofs](https://leanweekly.news/2026-12-15/#2026-12-15-quinn-wilton-releases-burnish-an-elixir-code-simplifier-backed-b): Verification, 2026-12-15
-- [Yasir Mahmud audits 14,294 theorems from twelve public Lean 4 hardware projects](https://leanweekly.news/2026-12-15/#2026-12-15-yasir-mahmud-audits-14-294-theorems-from-twelve-public-lean-4-ha): Verification, 2026-12-11
 
 ## Weeks (Friday to Thursday)
 
@@ -150,6 +150,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 22, 2026](https://leanweekly.news/2026-12-22/items.md)
 - [Published Dec 21, 2026](https://leanweekly.news/2026-12-21/items.md)
 - [Published Dec 20, 2026](https://leanweekly.news/2026-12-20/items.md)
 - [Published Dec 19, 2026](https://leanweekly.news/2026-12-19/items.md)

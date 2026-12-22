@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t",
+   "url": "https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t",
+   "title": "Daidipya Mathur and Devansh Gupta formalize counterexamples to the invariant subspace problem",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/DaidipyaMathur/ISP-LP\" rel=\"noopener\">Lean 4 formalization</a> proves that for every p strictly between 1 and infinity, a complex L^p space admits a bounded linear quasinilpotent operator of norm at most 1 whose only closed invariant subspaces are the zero subspace and the whole space. Consequences for Hilbert spaces are also formalized; real-space corollaries are paper-only.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000064&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/DaidipyaMathur/ISP-LP\">DaidipyaMathur/ISP-LP</a></p>",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "functional analysis",
+    "invariant subspaces",
+    "palomar"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as",
    "url": "https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as",
    "title": "Alex Gu disproves the 1937 Scholz conjecture in Lean with LLM assistance",
@@ -640,19 +653,6 @@
     "compilers",
     "machine code",
     "ai"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-17/#2026-12-17-zhi-ling-proves-rainbow-erd-s-matching-conjecture-for-sufficient",
-   "url": "https://leanweekly.news/2026-12-17/#2026-12-17-zhi-ling-proves-rainbow-erd-s-matching-conjecture-for-sufficient",
-   "title": "Zhi Ling proves rainbow Erdős matching conjecture for sufficiently large k+t",
-   "content_html": "<p>Taking all colours equal gives the Erdős matching conjecture with the same threshold; as a consequence, both conjectures hold for all but finitely many choices of n, k and t. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.27190\" rel=\"noopener\">The arXiv paper</a> also characterises all equality cases and, when t is at least 3, establishes uniform linear stability of the rainbow version.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.27190\">arXiv:2612.27190</a></p>",
-   "date_published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "erdős",
-    "matching",
-    "arxiv"
    ]
   }
  ]

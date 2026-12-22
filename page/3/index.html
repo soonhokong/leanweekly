@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 3</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-17-leo-de-moura-extends-grind-and-lia-to-derive-bounds-from-disjunc">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-22">Nov 22</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-leo-de-moura-extends-grind-and-lia-to-derive-bounds-from-disjunc" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Leo de Moura extends grind and lia to derive bounds from disjunctions</h2>
+    <p class="card-text">Both tactics now <a class="inl" href="https://github.com/leanprover/lean4/pull/16662" rel="noopener">infer linear bounds on Nat and Int</a> from nested conjunctions and disjunctions without case splitting. Separately, <a class="inl" href="https://github.com/leanprover/lean4/pull/16668" rel="noopener">lia skips hypotheses</a> irrelevant to linear integer arithmetic, and <a class="inl" href="https://github.com/leanprover/lean4/pull/16983" rel="noopener">grind's order solver is faster</a> on goals with many integer variables that have lower and upper bounds (a 4.8-fold speedup on a 500-variable benchmark).</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16662" rel="noopener">lean4#16662</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16668" rel="noopener">lean4#16668</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16983" rel="noopener">lean4#16983</a></p>
+  </div>
+</article>
 <article class="card c-papers" id="2026-12-17-yoichi-hirai-argues-compilers-are-harmful-unless-they-come-with">
   <span class="avatar" aria-hidden="true">¶</span>
   <div class="card-main">
@@ -254,16 +263,6 @@
     <h2 class="card-title">Meta Research's ProofCert proves in Lean that C programs lack undefined behaviour</h2>
     <p class="card-text"><a class="inl" href="https://github.com/facebookresearch/proofcert" rel="noopener">ProofCert</a> also proves that a program meets its functional specification, against CompCert 3.17's formal C semantics ported to Lean, with C files reaching Lean through a Rust or OCaml/Rocq exporter. Related repositories are lean-compcert, the full Lean 4 port of CompCert 3.17, and code-proof, a coding-agent verification skill that uses ProofCert.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/facebookresearch/proofcert" rel="noopener">facebookresearch/proofcert</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-15">Dec 15</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Zenan Li and co-authors verify Triton GPU kernels in Lean with VeriTile</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriTile</a> embeds Triton, a Python-based GPU programming language, in Lean with a formal semantics; its TileProver gives LLM agents lemmas and tactics. On a benchmark of 518 tasks, VeriTile proves 176 of 177 real-arithmetic correctness goals and settles 391 of 417 floating-point equivalence goals, modulo rewrite rules proved in Lean or statistically validated.</p>
-    <figure class="media media-paper"><img src="../../assets/img/64305697b9965d54-480.webp" srcset="../../assets/img/64305697b9965d54-480.webp 480w, ../../assets/img/64305697b9965d54-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.23724" rel="noopener">arXiv:2612.23724</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriInfra-Lab/VeriTile</a></p>
   </div>
 </article>
 </div>

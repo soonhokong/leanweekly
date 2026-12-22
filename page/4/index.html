@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 4</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-15">Dec 15</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-zenan-li-and-co-authors-verify-triton-gpu-kernels-in-lean-with-v" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Zenan Li and co-authors verify Triton GPU kernels in Lean with VeriTile</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriTile</a> embeds Triton, a Python-based GPU programming language, in Lean with a formal semantics; its TileProver gives LLM agents lemmas and tactics. On a benchmark of 518 tasks, VeriTile proves 176 of 177 real-arithmetic correctness goals and settles 391 of 417 floating-point equivalence goals, modulo rewrite rules proved in Lean or statistically validated.</p>
+    <figure class="media media-paper"><img src="../../assets/img/64305697b9965d54-480.webp" srcset="../../assets/img/64305697b9965d54-480.webp 480w, ../../assets/img/64305697b9965d54-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.23724" rel="noopener">arXiv:2612.23724</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/VeriInfra-Lab/VeriTile" rel="noopener">VeriInfra-Lab/VeriTile</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -251,16 +261,6 @@
     <h2 class="card-title">VERSE lab's InVeil verifies distributed protocols with an AI agent and Lean</h2>
     <p class="card-text"><a class="inl" href="https://verse-lab.org/InVeil/" rel="noopener">The agent</a> picks abstractions and invariants for models in <a class="inl" href="https://veil.dev/" rel="noopener">Veil</a>, a verification framework built in Lean 4, while Lean and SMT solvers check its reasoning; proofs of progress properties use Lentil, a Lean library for linear temporal logic. On TLAPS-Bench's TLA+ specifications, <a class="inl" href="https://github.com/verse-lab/InVeil" rel="noopener">InVeil</a> solved 92 of 94 and found three previously unknown property violations.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://verse-lab.org/InVeil/" rel="noopener">verse-lab.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/verse-lab/InVeil" rel="noopener">verse-lab/InVeil</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-15-anthony-leverrier-posts-lean-checked-security-proof-for-quantum">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-11">Dec 11</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-anthony-leverrier-posts-lean-checked-security-proof-for-quantum" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Anthony Leverrier posts Lean-checked security proof for quantum key distribution</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.19372" rel="noopener">The paper</a> establishes composable finite-key security against general attacks for Gaussian-modulated continuous-variable quantum key distribution with heterodyne detection, without active symmetrisation. Its <a class="inl" href="https://github.com/aleverrier/cvqkd" rel="noopener">448-module Lean 4 proof</a>, built on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> and Physlib, covers security and correctness for the complete protocol, though the full asymptotic rate limit remains outside the checked theorem.</p>
-    <figure class="media media-paper"><img src="../../assets/img/d09a33e3894447e0-480.webp" srcset="../../assets/img/d09a33e3894447e0-480.webp 480w, ../../assets/img/d09a33e3894447e0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.19372" rel="noopener">arXiv:2612.19372</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/aleverrier/cvqkd" rel="noopener">aleverrier/cvqkd</a></p>
   </div>
 </article>
 </div>
