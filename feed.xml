@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Four authors prove Thompson's group F isn't automatic, using AI and Lean</title>
+<link>https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;In &lt;a class="inl" href="https://arxiv.org/abs/2612.37669" rel="noopener"&gt;a preprint&lt;/a&gt;, James Belk, Collin Bleak, MJ Johnson and Francesco Matucci describe an AI-assisted proof that Thompson's group F is not asynchronously automatic, and hence not automatic, answering a question Rips asked in 1994. All results are verified in Lean; the formalization, released as &lt;a class="inl" href="https://github.com/jimbelk/FNotAutomatic" rel="noopener"&gt;FNotAutomatic&lt;/a&gt;, was written by ChatGPT 6.3 Astra.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.37669"&gt;arXiv:2612.37669&lt;/a&gt;, &lt;a href="https://github.com/jimbelk/FNotAutomatic"&gt;jimbelk/FNotAutomatic&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.37669.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Tim Gehrunger proves Nash-Williams' matroid intersection conjecture in Lean with GPT-6.3 Astra</title>
 <link>https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;Graphic TSP asks for a shortest closed walk visiting every vertex of a connected graph; ratios below 4/3 were known only for classes like cubic graphs. &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000006&amp;amp;version=1" rel="noopener"&gt;The result&lt;/a&gt;, by Rares-Darius Buhai, David Steurer and Ola Svensson, covers all connected graphs; GPT-5.6 Sol and GPT-6.3 Astra found the proofs, and Claude Opus 5.5 formalized it.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/epfl-thl2/graph-tsp-lean"&gt;epfl-thl2/graph-tsp-lean&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000006&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean</title>
-<link>https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;For each ε between 0 and 1, every set of N integers has a sumset or product set of at least C times N to the power 2 − ε elements, with C positive and depending only on ε. &lt;a class="inl" href="https://github.com/jxzd123452/erdos-52-lean" rel="noopener"&gt;The OpenAI Codex-assisted proof&lt;/a&gt; combines finite entropy and sampling estimates with arithmetic logarithmic Jacobian bounds.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/jxzd123452/erdos-52-lean"&gt;jxzd123452/erdos-52-lean&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000108&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

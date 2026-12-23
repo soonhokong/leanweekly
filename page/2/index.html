@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-22-kim-morrison-s-asm-extern-replaces-lean-functions-with-verified">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-22">Dec 22</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-kim-morrison-s-asm-extern-replaces-lean-functions-with-verified" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison's asm_extern replaces Lean functions with verified x86-64 assembly</h2>
+    <p class="card-text">Lean's @[extern] replaces a definition's compiled code with a call to a foreign symbol, without checking that the two agree. With <a class="inl" href="https://github.com/kim-em/asm_extern" rel="noopener">asm_extern</a>, Lean requires a proof, in Kraken's semantic model, that the x86-64 assembly computes the Lean definition, a requirement <a class="inl" href="https://kim-em.github.io/asm_extern/" rel="noopener">the manual</a> says can constrain AI agents writing the proof or the assembly.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/kim-em/asm_extern" rel="noopener">kim-em/asm_extern</a><span class="dot" aria-hidden="true">·</span><a href="https://kim-em.github.io/asm_extern/" rel="noopener">kim-em.github.io</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-22-levant-labs-analoglean-turns-analog-circuit-netlists-into-machin">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -245,15 +254,6 @@
     <h2 class="card-title">Ting-Chun Huang solves Kuramoto critical connectivity problem with AI and Lean</h2>
     <p class="card-text"><a class="inl" href="https://x.com/xswl874ni/status/2133979130324771012" rel="noopener">Ting-Chun Huang</a>, a third-year undergraduate at Peking University, began letting AI attack the roughly twenty-year-old open problem in September; after nearly no progress through November, Codex finished a paper proof overnight, and the Lean proof compiled on December 13. <a class="inl" href="https://x.com/stevenstrogatz/status/2133985908533657858" rel="noopener">Steven Strogatz wrote</a> that a former student, Kevin O'Keeffe, solved the problem independently.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://x.com/xswl874ni/status/2133979130324771012" rel="noopener">@xswl874ni on X</a><span class="dot" aria-hidden="true">·</span><a href="https://x.com/stevenstrogatz/status/2133985908533657858" rel="noopener">@stevenstrogatz on X</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-19">Dec 19</time><button class="copy" type="button" hidden data-link="../../2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Saurabh Kumar proves worst-case iteration bounds for constant-time modular inversion in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/sorukumar/safegcd-polyhedral-bounds-lean" rel="noopener">The proofs</a> answer an open question in Pieter Wuille's safegcd-bounds README and improve Daniel J. Bernstein and Bo-Yin Yang's universal divsteps bound from 741 to 725 steps at 256 bits (secp256k1), one step above Russell O'Connor's 256-bit Coq bound of 724. The 521-bit (P-521) bound is 1474 steps, matching the README's empirical value.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000210&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/sorukumar/safegcd-polyhedral-bounds-lean" rel="noopener">sorukumar/safegcd-polyhedral-bounds-lean</a></p>
   </div>
 </article>
 </div>

@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 9</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-09-ryan-williams-builds-liquidwasm-a-webassembly-policy-monitor-com">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-08">Dec 8</time><button class="copy" type="button" hidden data-link="../../2026-12-09/#2026-12-09-ryan-williams-builds-liquidwasm-a-webassembly-policy-monitor-com" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Ryan Williams builds LiquidWasm, a WebAssembly policy monitor compiler with Lean proofs</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.13498" rel="noopener">LiquidWasm</a> compiles refinement contracts (rules on acceptable values) into monitors that keep the provider's signature; Lean proofs cover predicate lowering and an abstract monitor, and Lean checks per-contract certificates. Each monitor adds about 50 ns to a 3-byte call on Wasmtime 41, but none of 638 published host functions fits the prototype unchanged.</p>
+    <figure class="media media-paper"><img src="../../assets/img/e3621488419f653e-480.webp" srcset="../../assets/img/e3621488419f653e-480.webp 480w, ../../assets/img/e3621488419f653e-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.13498" rel="noopener">arXiv:2612.13498</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.13498.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-09-github-user-hristovassilev-audits-montr-al-s-bylaws-with-lean-mo">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -244,16 +254,6 @@
     <h2 class="card-title">François G. Dorais and Claude build lean4-mpn, verified GMP-style multi-precision arithmetic</h2>
     <p class="card-text"><a class="inl" href="https://github.com/fgdorais/lean4-mpn" rel="noopener">The library</a> proves every operation correct against <code>Nat</code>, offers algorithms comparable to GMP's and stays within 4 times GMP's speed on a few test machines. A 32-bit-limb version is mostly for portability; the fast 64-bit one currently works only with GCC and Clang, and making it more portable would need support from Lean core.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Verified.20and.20reasonably.20fast.20MPN.20implementation/with/647513501" rel="noopener">leanprover.zulipchat.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/fgdorais/lean4-mpn" rel="noopener">fgdorais/lean4-mpn</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/fgdorais/lean4-scalar-arrays" rel="noopener">fgdorais/lean4-scalar-arrays</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-08-leo-brunswic-and-coauthors-let-claude-agents-optimise-a-lean-cer">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-04">Dec 4</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-leo-brunswic-and-coauthors-let-claude-agents-optimise-a-lean-cer" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo Brunswic and coauthors let Claude agents optimise a Lean-certified Python interpreter</h2>
-    <p class="card-text">Every version is proved equivalent to PySem, an executable Lean specification of Python 3.13 tested adversarially against CPython, and the Lean kernel checks each step the untrusted agents propose. Over 41 iterations, <a class="inl" href="https://arxiv.org/abs/2612.07467" rel="noopener">the certified interpreter</a> became 29.0 times faster on 10 sorting and graph programs, going from 632 to 21.8 times slower than CPython.</p>
-    <figure class="media media-paper"><img src="../../assets/img/362267e06b009c31-480.webp" srcset="../../assets/img/362267e06b009c31-480.webp 480w, ../../assets/img/362267e06b009c31-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.07467" rel="noopener">arXiv:2612.07467</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.07467.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

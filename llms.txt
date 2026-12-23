@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Four authors prove Thompson's group F isn't automatic, using AI and Lean](https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a): AI and formalization, 2026-12-22
 - [Tim Gehrunger proves Nash-Williams' matroid intersection conjecture in Lean with GPT-6.3 Astra](https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu): AI and formalization, 2026-12-19
 - [GPT Astra 6.3 proves superpolynomial secret-sharing lower bound in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound): AI and formalization, 2026-12-19
 - [AI agent autonomously produces Lean 4 proof of Gell-Mann-Brueckner formula](https://leanweekly.news/2026-12-22/#2026-12-22-ai-agent-autonomously-produces-lean-4-proof-of-gell-mann-brueckn): AI and formalization, 2026-12-21
@@ -103,7 +104,6 @@
 - [Igor Kortchemski formalizes every numbered statement of a percolation paper in Lean](https://leanweekly.news/2026-12-16/#2026-12-16-igor-kortchemski-formalizes-every-numbered-statement-of-a-percol): AI and formalization, 2026-12-15
 - [Keshav Srinivasan proves Sacks's embedding conjecture independent of ZFC, formalized in Lean](https://leanweekly.news/2026-12-16/#2026-12-16-keshav-srinivasan-proves-sacks-s-embedding-conjecture-independen): AI and formalization, 2026-12-14
 - [Iván Sadofschi Costa completes Casacuberta-Dicks conjecture proof, formalized in Lean by Claude](https://leanweekly.news/2026-12-16/#2026-12-16-iv-n-sadofschi-costa-completes-casacuberta-dicks-conjecture-proo): AI and formalization, 2026-12-15
-- [AI agent Claude Code formalizes symplectic reflection group classification in Lean](https://leanweekly.news/2026-12-16/#2026-12-16-ai-agent-claude-code-formalizes-symplectic-reflection-group-clas): AI and formalization, 2026-12-15
 
 ## Weeks (Friday to Thursday)
 
@@ -150,6 +150,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 23, 2026](https://leanweekly.news/2026-12-23/items.md)
 - [Published Dec 22, 2026](https://leanweekly.news/2026-12-22/items.md)
 - [Published Dec 21, 2026](https://leanweekly.news/2026-12-21/items.md)
 - [Published Dec 20, 2026](https://leanweekly.news/2026-12-20/items.md)
