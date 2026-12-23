@@ -30,8 +30,26 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 5</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 183 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 5</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 185 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-07-16-leo-de-moura-adds-liasteps-option-and-bitvec-literal-propagators">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-14">Jul 14</time><button class="copy" type="button" hidden data-link="../../../../2026-07-16/#2026-07-16-leo-de-moura-adds-liasteps-option-and-bitvec-literal-propagators" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Leo de Moura adds liaSteps option and BitVec literal propagators to grind</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14392" rel="noopener">A merged Lean pull request</a> adds a <code>liaSteps</code> configuration option to <code>grind</code>, meant to quickly interrupt the search for hard linear integer arithmetic problems. <a class="inl" href="https://github.com/leanprover/lean4/pull/14393" rel="noopener">A second merged pull request</a> implements <code>grind</code> propagators that evaluate <code>BitVec</code> operations on literals.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14392" rel="noopener">lean4#14392</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14393" rel="noopener">lean4#14393</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-07-09-kim-morrison-releases-first-packages-of-hex-a-computational-alge">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-07">Jul 7</time><button class="copy" type="button" hidden data-link="../../../../2026-07-09/#2026-07-09-kim-morrison-releases-first-packages-of-hex-a-computational-alge" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison releases first packages of Hex, a computational algebra library</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/kim-em/hex" rel="noopener">The first Hex packages</a> provide dense matrices, row reduction, Gram-Schmidt, and a verified implementation of the LLL lattice basis reduction algorithm, plus a version that delegates computation to the C library fplll while verifying a certificate. Specifications are written first, then AIs implement code and proofs, and <a class="inl" href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">a blog post</a> runs the Coppersmith attack on RSA.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">kim-em.github.io</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/kim-em/hex" rel="noopener">kim-em/hex</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-07-09-kim-morrison-releases-sos-a-sum-of-squares-tactic-for-lean">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -228,24 +246,6 @@
     <h2 class="card-title">Joachim Breitner adds an impossible tactic combinator to Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13771" rel="noopener">The merged pull request</a> adds <code>impossible by t</code>, which uses the tactic <code>t</code> to prove that the current goal is impossible, closing the original goal as if <code>sorry</code> were used. <code>try?</code> gains an <code>impossible</code> branch that runs <code>impossible by decide</code>, <code>impossible by simp</code>, and <code>impossible by grind</code> in parallel.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13771" rel="noopener">lean4#13771</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-05-28-sebastian-ullrich-merges-cross-file-object-sharing-for-lean-modu">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-16">May 16</time><button class="copy" type="button" hidden data-link="../../../../2026-05-28/#2026-05-28-sebastian-ullrich-merges-cross-file-object-sharing-for-lean-modu" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Ullrich merges cross-file object sharing for Lean module serialization</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13185" rel="noopener">A merged pull request</a> adds Lean.CompactedRegion.save and read, which save or load one module at a time with explicit sharing, generalizing the batch saveModuleDataParts API. Separate pull requests by Sebastian Ullrich <a class="inl" href="https://github.com/leanprover/lean4/pull/13721" rel="noopener">make Lean's CI build everything with Lake</a> and <a class="inl" href="https://github.com/leanprover/lean4/pull/13759" rel="noopener">fold the Linux Lake job into the Linux release job</a>.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13185" rel="noopener">lean4#13185</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13721" rel="noopener">lean4#13721</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13759" rel="noopener">lean4#13759</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-05-28-leo-de-moura-adds-a-dsimp-tactic-for-lean-s-sym-mode">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-26">May 26</time><button class="copy" type="button" hidden data-link="../../../../2026-05-28/#2026-05-28-leo-de-moura-adds-a-dsimp-tactic-for-lean-s-sym-mode" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo de Moura adds a dsimp tactic for Lean's sym =&gt; mode</h2>
-    <p class="card-text">In a series of merged pull requests, Leo de Moura built infrastructure for a dsimp in SymM, functions for simplifying binders, reusable reduction DSimprocs (beta, zeta, zetaAll, dsimpProj, dsimpMatch), and syntax for declaring dsimp variants. The last pull request implements the dsimp tactic for interactive sym =&gt; mode.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13857" rel="noopener">lean4#13857</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13823" rel="noopener">lean4#13823</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13824" rel="noopener">lean4#13824</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13825" rel="noopener">lean4#13825</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13854" rel="noopener">lean4#13854</a></p>
   </div>
 </article>
 </div>

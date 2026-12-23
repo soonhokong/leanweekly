@@ -30,8 +30,26 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 4</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 183 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 4</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 185 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-08-27-lean-adds-strong-coinduction-principles-and-a-monotonicity-by-cl">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-25">Aug 25</time><button class="copy" type="button" hidden data-link="../../../../2026-08-27/#2026-08-27-lean-adds-strong-coinduction-principles-and-a-monotonicity-by-cl" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean adds strong coinduction principles and a monotonicity_by clause for predicates</h2>
+    <p class="card-text">Wojciech Różowski merged <a class="inl" href="https://github.com/leanprover/lean4/pull/14855" rel="noopener">a Lean pull request</a> that generates strong_coinduct for coinductive_fixpoint predicates, strengthening coinduct, plus strong_induct for inductive_fixpoint ones. <a class="inl" href="https://github.com/leanprover/lean4/pull/14861" rel="noopener">A second merged pull request</a> adds a monotonicity_by clause so users can prove monotonicity of the underlying fixpoint functor with an explicit tactic block when automatic proof search fails.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14855" rel="noopener">lean4#14855</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14861" rel="noopener">lean4#14861</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-08-15-lean-4-33-0-released-with-editor-tactic-float-and-kernel-changes">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-10">Aug 10</time><button class="copy" type="button" hidden data-link="../../../../2026-08-15/#2026-08-15-lean-4-33-0-released-with-editor-tactic-float-and-kernel-changes" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean 4.33.0 released with editor, tactic, Float, and kernel changes</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/releases/tag/v4.33.0" rel="noopener">Lean 4.33.0</a>, published 2026-08-10, makes the editor more responsive, lets try? propose proofs on its own, improves the lia and <a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a> tactics, and stops Float from being an opaque type. It also fixes <a class="inl" href="https://lean-lang.org/doc/reference/latest/releases/v4.33.0/" rel="noopener">kernel soundness bugs</a> and enables backward.isDefEq.respectTransparency.types by default, the change most likely to need attention when porting.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://lean-lang.org/doc/reference/latest/releases/v4.33.0/" rel="noopener">v4.33.0 release notes</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/releases/tag/v4.33.0" rel="noopener">lean4 v4.33.0</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-08-15-kim-morrison-releases-an-integer-polynomial-factorization-librar">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -230,24 +248,6 @@
     <h2 class="card-title">Leo de Moura merges three fixes to Lean's SymM and Sym.simp</h2>
     <p class="card-text">Leo de Moura merged pull requests that <a class="inl" href="https://github.com/leanprover/lean4/pull/14404" rel="noopener">improve support for offsets in the SymM matcher/unifier</a>, <a class="inl" href="https://github.com/leanprover/lean4/pull/14405" rel="noopener">fix Sym.simp failing to rewrite terms containing unassigned metavariables</a> (a failure reported by Sebastian Graf), and <a class="inl" href="https://github.com/leanprover/lean4/pull/14401" rel="noopener">stop preprocessType in SymM from performing zetaDelta by default</a>.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14404" rel="noopener">lean4#14404</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14405" rel="noopener">lean4#14405</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14401" rel="noopener">lean4#14401</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-07-16-leo-de-moura-adds-liasteps-option-and-bitvec-literal-propagators">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-14">Jul 14</time><button class="copy" type="button" hidden data-link="../../../../2026-07-16/#2026-07-16-leo-de-moura-adds-liasteps-option-and-bitvec-literal-propagators" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo de Moura adds liaSteps option and BitVec literal propagators to grind</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14392" rel="noopener">A merged Lean pull request</a> adds a <code>liaSteps</code> configuration option to <code>grind</code>, meant to quickly interrupt the search for hard linear integer arithmetic problems. <a class="inl" href="https://github.com/leanprover/lean4/pull/14393" rel="noopener">A second merged pull request</a> implements <code>grind</code> propagators that evaluate <code>BitVec</code> operations on literals.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14392" rel="noopener">lean4#14392</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14393" rel="noopener">lean4#14393</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-07-09-kim-morrison-releases-first-packages-of-hex-a-computational-alge">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-07-07">Jul 7</time><button class="copy" type="button" hidden data-link="../../../../2026-07-09/#2026-07-09-kim-morrison-releases-first-packages-of-hex-a-computational-alge" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Kim Morrison releases first packages of Hex, a computational algebra library</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/kim-em/hex" rel="noopener">The first Hex packages</a> provide dense matrices, row reduction, Gram-Schmidt, and a verified implementation of the LLL lattice basis reduction algorithm, plus a version that delegates computation to the C library fplll while verifying a certificate. Specifications are written first, then AIs implement code and proofs, and <a class="inl" href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">a blog post</a> runs the Coppersmith attack on RSA.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://kim-em.github.io/blog/2026-7-7-lattice-basis-reduction-using-the-hex-lean-library/" rel="noopener">kim-em.github.io</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/kim-em/hex" rel="noopener">kim-em/hex</a></p>
   </div>
 </article>
 </div>
