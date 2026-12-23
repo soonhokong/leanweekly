@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [David Jordan and Anthropic engineers formalize quantum topology in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology): AI and formalization, 2026-12-23
 - [Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry): AI and formalization, 2026-12-23
 - [Gabriel P. Paternain posts AI-assisted tensor tomography proof with Lean certificates](https://leanweekly.news/2026-12-23/#2026-12-23-gabriel-p-paternain-posts-ai-assisted-tensor-tomography-proof-wi): AI and formalization, 2026-12-21
 - [AI develops and formalizes a proof of the strong nonlinear Carleson conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-ai-develops-and-formalizes-a-proof-of-the-strong-nonlinear-carle): AI and formalization, 2026-12-23
@@ -103,7 +104,6 @@
 - [spiderduckpig proves 1.04482417 lower bound for Erdős unit distance exponent in Lean](https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-proves-1-04482417-lower-bound-for-erd-s-unit-dista): AI and formalization, 2026-12-18
 - [Florent Tariolle uses AI agents to prove the Brocard-Ramanujan conjecture in Lean](https://leanweekly.news/2026-12-17/#2026-12-17-florent-tariolle-uses-ai-agents-to-prove-the-brocard-ramanujan-c): AI and formalization, 2026-12-16
 - [Paul Winkler proves Maddux's conjecture; ChatGPT formalizes the proof in Lean 4](https://leanweekly.news/2026-12-17/#2026-12-17-paul-winkler-proves-maddux-s-conjecture-chatgpt-formalizes-the-p): AI and formalization, 2026-12-16
-- [Anthropic releases Lean proofs for Claude's lattice cryptography results](https://leanweekly.news/2026-12-17/#2026-12-17-anthropic-releases-lean-proofs-for-claude-s-lattice-cryptography): AI and formalization, 2026-12-17
 
 ## Weeks (Friday to Thursday)
 

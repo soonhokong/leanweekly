@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">AI and formalization</h1><p class="page-blurb">AI systems that prove or formalize mathematics, large formalizations, and benchmarks. 306 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">AI and formalization</h1><p class="page-blurb">AI systems that prove or formalize mathematics, large formalizations, and benchmarks. 307 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-23">Dec 23</time><button class="copy" type="button" hidden data-link="../../2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">David Jordan and Anthropic engineers formalize quantum topology in Lean</h2>
+    <p class="card-text">In <a class="inl" href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="noopener">an Anthropic guest post</a>, quantum topologist David Jordan describes the resulting library: about 77 million lines of Lean, written with Claude and including proofs of the cobordism hypothesis (a foundational result in quantum topology) and geometric Langlands. The work also produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale.</p>
+    <figure class="media"><img src="../../assets/img/6bcdb463de7d734d-480.webp" srcset="../../assets/img/6bcdb463de7d734d-480.webp 480w, ../../assets/img/6bcdb463de7d734d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Two versions of the Pythagorean theorem&#x27;s diagram of squares on a right triangle, side by side. On the left, the squares are cut from an old printed table of calculations and laid on blue dotted paper" loading="lazy" decoding="async"><figcaption class="credit">Image: anthropic.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="noopener">anthropic.com</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -249,15 +259,6 @@
     <h2 class="card-title">Toru Tanaka's AI-assisted Lean proof resolves an open FIFO queue problem</h2>
     <p class="card-text">Within its operational model, <a class="inl" href="https://github.com/truth-mines/common-two-queue" rel="noopener">the formalization</a> establishes that, for every finite process count of two or more, <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000050&amp;version=1" rel="noopener">a wait-free, linearizable, exact FIFO queue</a> exists using only atomic read/write registers and test-and-set bits (Common2), settling a problem highlighted at OPODIS 2015 and refuting Li's conjecture. No independent human mathematical peer review has been completed.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000050&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/truth-mines/common-two-queue" rel="noopener">truth-mines/common-two-queue</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-22-gabriel-dahia-formalizes-the-exponential-induced-ramsey-bound-co">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-21">Dec 21</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-gabriel-dahia-formalizes-the-exponential-induced-ramsey-bound-co" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Gabriel Dahia formalizes the exponential induced Ramsey bound conjectured by Erdős</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/gdahia/InducedRamsey" rel="noopener">The Lean project</a> proves the main results of Lucas Aragão, Marcelo Campos, Gabriel Dahia, Rafael Filipe and João Pedro Marciano on graphs whose every edge coloring with r colors has a monochromatic induced copy of a graph H, plus <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000025&amp;version=1" rel="noopener">a theorem generated by GPT 6 Astra</a>: the color can be chosen independently of H.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000025&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/gdahia/InducedRamsey" rel="noopener">gdahia/InducedRamsey</a></p>
   </div>
 </article>
 </div>

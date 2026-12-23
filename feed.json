@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology",
+   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology",
+   "title": "David Jordan and Anthropic engineers formalize quantum topology in Lean",
+   "content_html": "<p>In <a class=\"inl\" href=\"https://www.anthropic.com/research/tools-for-a-golden-library\" rel=\"noopener\">an Anthropic guest post</a>, quantum topologist David Jordan describes the resulting library: about 77 million lines of Lean, written with Claude and including proofs of the cobordism hypothesis (a foundational result in quantum topology) and geometric Langlands. The work also produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale.</p><p>Sources: <a href=\"https://www.anthropic.com/research/tools-for-a-golden-library\">anthropic.com</a></p>",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "quantum topology",
+    "autoformalization",
+    "anthropic"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry",
    "url": "https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry",
    "title": "Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture",
@@ -640,19 +653,6 @@
     "lonely runner",
     "ai agents",
     "number theory"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-22/#2026-12-22-zihao-li-and-coauthors-formally-verify-kuramoto-sivashinsky-boun",
-   "url": "https://leanweekly.news/2026-12-22/#2026-12-22-zihao-li-and-coauthors-formally-verify-kuramoto-sivashinsky-boun",
-   "title": "Zihao Li and coauthors formally verify Kuramoto–Sivashinsky bounds in Lean 4",
-   "content_html": "<p>For the Kuramoto–Sivashinsky equation, which combines long-wave instability, nonlinear transport, and short-wave dissipation, <a class=\"inl\" href=\"https://arxiv.org/abs/2612.32945\" rel=\"noopener\">the authors</a> prove a polylogarithmic bound on the maximum velocity and, after identifying a quantitative gap in Tadmor's 1986 stability theorem, derive an all-time exponential stability estimate. Both results, plus global well-posedness and regularity, are verified in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.32945\">arXiv:2612.32945</a>, <a href=\"https://paperswithlean.com/paper/2612.32945.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-20T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "pde",
-    "analysis",
-    "mathlib"
    ]
   }
  ]

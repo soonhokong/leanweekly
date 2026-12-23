@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 6</h1></header>
 <div class="stream">
+<article class="card c-papers" id="2026-12-17-aditya-rastogi-presents-a-checker-for-claims-about-numerical-sch">
+  <span class="avatar" aria-hidden="true">¶</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/papers/">Papers and events</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-16">Dec 16</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-aditya-rastogi-presents-a-checker-for-claims-about-numerical-sch" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Aditya Rastogi presents a checker for claims about numerical schemes</h2>
+    <p class="card-text">Using exact rational arithmetic, the checker verifies or refutes claims stated in <a class="inl" href="https://arxiv.org/abs/2612.27144" rel="noopener">the paper's specification language</a>, and Lean checks selected proofs. Evaluated against 63 published claims, the checker agreed with the sources in 56 cases, left four undecided and had three discrepancies; in comparison with Z3 and cvc5, 428 of 486 generated cases agreed.</p>
+    <figure class="media media-paper"><img src="../../assets/img/897eda0e354a0a6a-480.webp" srcset="../../assets/img/897eda0e354a0a6a-480.webp 480w, ../../assets/img/897eda0e354a0a6a-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.27144" rel="noopener">arXiv:2612.27144</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-16-axiom-math-formally-verifies-openssl-s-tls-1-3-client-in-lean">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -253,16 +263,6 @@
     <p class="card-text">AI coding agents proved 69 safety and liveness-style properties of Lean models of the <a class="inl" href="https://github.com/microsoft/CCF" rel="noopener">Confidential Consortium Framework</a>'s protocols, and trace validation checks the C++ production code's traces against the models in continuous integration. Proofs take a couple of hours to generate and minutes to repair; the effort uncovered seven implementation bugs earlier verification missed.</p>
     <figure class="media media-paper"><img src="../../assets/img/be6b47c6076677ac-480.webp" srcset="../../assets/img/be6b47c6076677ac-480.webp 480w, ../../assets/img/be6b47c6076677ac-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.24719" rel="noopener">arXiv:2612.24719</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.24719.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/microsoft/CCF" rel="noopener">microsoft/CCF</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-14">Dec 14</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">TileCert, a Lean 4 tool, finds memory layout bugs in GPU kernels</h2>
-    <p class="card-text"><a class="inl" href="https://djsaunde.github.io/tilecert.html" rel="noopener">TileCert</a> verifies memory layouts and global memory coalescing in NVIDIA PTX, AMD AMDGPU assembly, and Triton IR, and can export its findings as Lean theorems, recheckable without trusting TileCert's checking logic. Audits of open source kernel repos led to 45 upstream PRs (5 merged), including a 1.38x flash attention speedup in llama.cpp.</p>
-    <figure class="media"><img src="../../assets/img/b7fe9675eb32d4fe-480.webp" srcset="../../assets/img/b7fe9675eb32d4fe-480.webp 480w, ../../assets/img/b7fe9675eb32d4fe-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: djsaunde.github.io</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://djsaunde.github.io/tilecert.html" rel="noopener">djsaunde.github.io</a></p>
   </div>
 </article>
 </div>

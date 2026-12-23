@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>David Jordan and Anthropic engineers formalize quantum topology in Lean</title>
+<link>https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;In &lt;a class="inl" href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="noopener"&gt;an Anthropic guest post&lt;/a&gt;, quantum topologist David Jordan describes the resulting library: about 77 million lines of Lean, written with Claude and including proofs of the cobordism hypothesis (a foundational result in quantum topology) and geometric Langlands. The work also produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/research/tools-for-a-golden-library"&gt;anthropic.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture</title>
 <link>https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry</guid>
@@ -398,14 +406,6 @@
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The conjecture says each of n runners at distinct constant speeds, starting together on a circular track of unit circumference, eventually gets at least 1/n away from all others. AI agents generated &lt;a class="inl" href="https://github.com/silverdavi/lonely-runner" rel="noopener"&gt;the code&lt;/a&gt;: Lean alone verifies 2 to 10 runners, while 11 to 20 rely on C++20 calculations with a Lean-verified method.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Lonely.20Runner.20Conjecture.20proofs.20up.20to.2020.20runners/with/653582056"&gt;leanprover.zulipchat.com&lt;/a&gt;, &lt;a href="https://github.com/silverdavi/lonely-runner"&gt;silverdavi/lonely-runner&lt;/a&gt;, &lt;a href="https://doi.org/10.5281/zenodo.25420817"&gt;doi.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Zihao Li and coauthors formally verify Kuramoto–Sivashinsky bounds in Lean 4</title>
-<link>https://leanweekly.news/2026-12-22/#2026-12-22-zihao-li-and-coauthors-formally-verify-kuramoto-sivashinsky-boun</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-22/#2026-12-22-zihao-li-and-coauthors-formally-verify-kuramoto-sivashinsky-boun</guid>
-<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;For the Kuramoto–Sivashinsky equation, which combines long-wave instability, nonlinear transport, and short-wave dissipation, &lt;a class="inl" href="https://arxiv.org/abs/2612.32945" rel="noopener"&gt;the authors&lt;/a&gt; prove a polylogarithmic bound on the maximum velocity and, after identifying a quantitative gap in Tadmor's 1986 stability theorem, derive an all-time exponential stability estimate. Both results, plus global well-posedness and regularity, are verified in Lean 4 with &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.32945"&gt;arXiv:2612.32945&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.32945.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
