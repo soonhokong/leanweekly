@@ -4,6 +4,23 @@
 
 ## Latest items
 
+- [Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4](https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje): AI and formalization, 2026-12-23
+- [Alex Gu disproves Graham's pebbling conjecture in Lean, with LLM assistance](https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm): AI and formalization, 2026-12-24
+- [ChatGPT develops Lean-checked proof answering Grothendieck's 1955 (LF)-space question](https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195): AI and formalization, 2026-12-23
+- [Yixuan Sun proves the S combinator word problem decidable, formalized in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-yixuan-sun-proves-the-s-combinator-word-problem-decidable-formal): AI and formalization, 2026-12-22
+- [Anthropic's Claude, guided by Javier Cobos del Álamo, formalizes Matveev's theorem](https://leanweekly.news/2026-12-24/#2026-12-24-anthropic-s-claude-guided-by-javier-cobos-del-lamo-formalizes-ma): AI and formalization, 2026-12-24
+- [Thomas Beretti, Arnulf Jentzen, Benno Kuckuck prove Lyapunov's 1892 conjecture in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-thomas-beretti-arnulf-jentzen-benno-kuckuck-prove-lyapunov-s-189): AI and formalization, 2026-12-22
+- [Three authors prove superpolynomial lower bound for sink-finding, machine-checked in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-three-authors-prove-superpolynomial-lower-bound-for-sink-finding): AI and formalization, 2026-12-22
+- [AI agents formalize Haruhisa Enomoto's counterexamples to the Auslander–Reiten conjecture](https://leanweekly.news/2026-12-24/#2026-12-24-ai-agents-formalize-haruhisa-enomoto-s-counterexamples-to-the-au): AI and formalization, 2026-12-24
+- [Chufeng Xiao proves Hickerson's conjecture on products of factorials in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-chufeng-xiao-proves-hickerson-s-conjecture-on-products-of-factor): AI and formalization, 2026-12-24
+- [Adithya Prabha and Yash Pattekar prove the Foley-Hoàng-Merkel conjecture in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-adithya-prabha-and-yash-pattekar-prove-the-foley-ho-ng-merkel-co): AI and formalization, 2026-12-22
+- [langify.org is formalizing Web standards in Lean 4 with Weblib](https://leanweekly.news/2026-12-24/#2026-12-24-langify-org-is-formalizing-web-standards-in-lean-4-with-weblib): Verification, 2026-12-24
+- [The-Anh Vu-Le's Lean proofs show reversals in a NumPy sampler model](https://leanweekly.news/2026-12-24/#2026-12-24-the-anh-vu-le-s-lean-proofs-show-reversals-in-a-numpy-sampler-mo): Verification, 2026-12-24
+- [Corvidae Coding Projects publishes LeanPDS, a formally verified Bluesky server](https://leanweekly.news/2026-12-24/#2026-12-24-corvidae-coding-projects-publishes-leanpds-a-formally-verified-b): Verification, 2026-12-24
+- [ANRG USC's Rattle2Rust checks RISC-V machine code from scalar Rattle in Lean](https://leanweekly.news/2026-12-24/#2026-12-24-anrg-usc-s-rattle2rust-checks-risc-v-machine-code-from-scalar-ra): Verification, 2026-12-24
+- [Jeremy Chen adds verified typechecker Metalean to the Lean Kernel Arena](https://leanweekly.news/2026-12-24/#2026-12-24-jeremy-chen-adds-verified-typechecker-metalean-to-the-lean-kerne): Lean core, 2026-12-24
+- [Elixir em Foco plans another episode about Lean next year](https://leanweekly.news/2026-12-24/#2026-12-24-elixir-em-foco-plans-another-episode-about-lean-next-year): Papers and events, 2026-12-22
+- [@tachim talks to Fast Company about Lean and the verification bottleneck](https://leanweekly.news/2026-12-24/#2026-12-24-tachim-talks-to-fast-company-about-lean-and-the-verification-bot): Papers and events, 2026-12-22
 - [David Jordan and Anthropic engineers formalize quantum topology in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology): AI and formalization, 2026-12-23
 - [Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry): AI and formalization, 2026-12-23
 - [Gabriel P. Paternain posts AI-assisted tensor tomography proof with Lean certificates](https://leanweekly.news/2026-12-23/#2026-12-23-gabriel-p-paternain-posts-ai-assisted-tensor-tomography-proof-wi): AI and formalization, 2026-12-21
@@ -87,23 +104,6 @@
 - [AI models prove and formalize a graphic TSP approximation below 4/3](https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below): AI and formalization, 2026-12-18
 - [Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound): AI and formalization, 2026-12-18
 - [OpenAI Codex formalizes finiteness proof for Hilbert's sixteenth problem, part II](https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth): AI and formalization, 2026-12-18
-- [AI agents prove KPZ fluctuation prediction for square-lattice first-passage percolation in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-prove-kpz-fluctuation-prediction-for-square-lattice-fi): AI and formalization, 2026-12-18
-- [Alex Berish publishes a Lean proof of Brocard's problem (Erdős 398)](https://leanweekly.news/2026-12-19/#2026-12-19-alex-berish-publishes-a-lean-proof-of-brocard-s-problem-erd-s-39): AI and formalization, 2026-12-18
-- [Adam Henriksson registers an AI-assisted Lean proof of the Gilbert–Pollak conjecture](https://leanweekly.news/2026-12-19/#2026-12-19-adam-henriksson-registers-an-ai-assisted-lean-proof-of-the-gilbe): AI and formalization, 2026-12-18
-- [Ji Zeng formalizes the Gilbert–Pollak inequality for planar networks in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-ji-zeng-formalizes-the-gilbert-pollak-inequality-for-planar-netw): AI and formalization, 2026-12-18
-- [Sauers formalizes in Lean a simple C*-algebra that is not K1-injective](https://leanweekly.news/2026-12-19/#2026-12-19-sauers-formalizes-in-lean-a-simple-c-algebra-that-is-not-k1-inje): AI and formalization, 2026-12-18
-- [OpenAI Codex agents derive all-order Chowla correlations from GRH in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-agents-derive-all-order-chowla-correlations-from-gr): AI and formalization, 2026-12-18
-- [Junkun Huang proves Lieb's permanental dominance conjecture for ordinary immanants in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-junkun-huang-proves-lieb-s-permanental-dominance-conjecture-for): AI and formalization, 2026-12-18
-- [Lars Warren Ericson formalizes OpenAI's proof of Shelah's eventual categoricity conjecture](https://leanweekly.news/2026-12-19/#2026-12-19-lars-warren-ericson-formalizes-openai-s-proof-of-shelah-s-eventu): AI and formalization, 2026-12-19
-- [Ryan Matthew Casper shows ζ(3) and Catalan's constant have irrationality exponent two](https://leanweekly.news/2026-12-19/#2026-12-19-ryan-matthew-casper-shows-3-and-catalan-s-constant-have-irration): AI and formalization, 2026-12-18
-- [Simon Coste registers Lean proof of sharp planar Gaussian minorants on Palomar](https://leanweekly.news/2026-12-19/#2026-12-19-simon-coste-registers-lean-proof-of-sharp-planar-gaussian-minora): AI and formalization, 2026-12-18
-- [Anthropic releases Rattle, a Rust-like language verified down to x86 bytes](https://leanweekly.news/2026-12-19/#2026-12-19-anthropic-releases-rattle-a-rust-like-language-verified-down-to): Verification, 2026-12-18
-- [Verilean's Sparkle compiles hardware written in Lean 4 to SystemVerilog](https://leanweekly.news/2026-12-19/#2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system): Verification, 2026-12-19
-- [Simon Thompson publishes a Lean companion for proving properties of Haskell programs](https://leanweekly.news/2026-12-19/#2026-12-19-simon-thompson-publishes-a-lean-companion-for-proving-properties): Papers and events, 2026-12-19
-- [spiderduckpig and OpenAI Codex prove real sum-product exponent is at most 1.90733](https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-and-openai-codex-prove-real-sum-product-exponent-i): AI and formalization, 2026-12-18
-- [spiderduckpig proves 1.04482417 lower bound for Erdős unit distance exponent in Lean](https://leanweekly.news/2026-12-18/#2026-12-18-spiderduckpig-proves-1-04482417-lower-bound-for-erd-s-unit-dista): AI and formalization, 2026-12-18
-- [Florent Tariolle uses AI agents to prove the Brocard-Ramanujan conjecture in Lean](https://leanweekly.news/2026-12-17/#2026-12-17-florent-tariolle-uses-ai-agents-to-prove-the-brocard-ramanujan-c): AI and formalization, 2026-12-16
-- [Paul Winkler proves Maddux's conjecture; ChatGPT formalizes the proof in Lean 4](https://leanweekly.news/2026-12-17/#2026-12-17-paul-winkler-proves-maddux-s-conjecture-chatgpt-formalizes-the-p): AI and formalization, 2026-12-16
 
 ## Weeks (Friday to Thursday)
 
@@ -150,6 +150,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 24, 2026](https://leanweekly.news/2026-12-24/items.md)
 - [Published Dec 23, 2026](https://leanweekly.news/2026-12-23/items.md)
 - [Published Dec 22, 2026](https://leanweekly.news/2026-12-22/items.md)
 - [Published Dec 21, 2026](https://leanweekly.news/2026-12-21/items.md)
