@@ -4,6 +4,21 @@
 
 ## Latest items
 
+- [Niels Martin Møller disproves Calabi's hypersurface conjectures in an AI-assisted, Lean-formalized paper](https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures): AI and formalization, 2026-12-24
+- [Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean](https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo): Lean core, 2026-12-24
+- [AI agents write Doppio, a Lean proof checker in x86-64 assembly](https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly): Lean core, 2026-12-25
+- [Mistral releases LLVeriM, formal semantics of low-level languages in Lean 4](https://leanweekly.news/2026-12-25/#2026-12-25-mistral-releases-llverim-formal-semantics-of-low-level-languages): Verification, 2026-12-25
+- [Nicholas Amirsoleimani proves a 1980s art gallery conjecture in Lean using Claude](https://leanweekly.news/2026-12-25/#2026-12-25-nicholas-amirsoleimani-proves-a-1980s-art-gallery-conjecture-in): AI and formalization, 2026-12-24
+- [Hongyang Wang proves the 1977 Borodin–Kostochka conjecture, checked in Lean 4](https://leanweekly.news/2026-12-25/#2026-12-25-hongyang-wang-proves-the-1977-borodin-kostochka-conjecture-check): AI and formalization, 2026-12-20
+- [Gabriel Aiden and coauthors formalize the Intrexagon theorem on knots in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-gabriel-aiden-and-coauthors-formalize-the-intrexagon-theorem-on): AI and formalization, 2026-12-25
+- [AI agents answer Simon Thomas's question on finite groups, with Lean proof](https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-answer-simon-thomas-s-question-on-finite-groups-with-l): AI and formalization, 2026-12-24
+- [Dave Goel proves in Lean that Smale's mean value constant exceeds 1.1559837](https://leanweekly.news/2026-12-25/#2026-12-25-dave-goel-proves-in-lean-that-smale-s-mean-value-constant-exceed): AI and formalization, 2026-12-24
+- [Anthropic's Claude finds a new PPT-squared counterexample in Brett Kuprel's Lean project](https://leanweekly.news/2026-12-25/#2026-12-25-anthropic-s-claude-finds-a-new-ppt-squared-counterexample-in-bre): AI and formalization, 2026-12-25
+- [Saurabh Kumar formalizes elliptic curve pairings and Miller's algorithm in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-saurabh-kumar-formalizes-elliptic-curve-pairings-and-miller-s-al): AI and formalization, 2026-12-24
+- [Cas Cremers, Kevin Milner, and Théophile Wallez formalize Tamarin's semantics in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-cas-cremers-kevin-milner-and-th-ophile-wallez-formalize-tamarin): Verification, 2026-12-25
+- [Lambek previews a formally verified systems compiler stack built in Lean 4](https://leanweekly.news/2026-12-25/#2026-12-25-lambek-previews-a-formally-verified-systems-compiler-stack-built): Verification, 2026-12-25
+- [Vihren publishes Belay, a Lean library for verifying SQLite schema migrations](https://leanweekly.news/2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem): Verification, 2026-12-24
+- [Hao Wu and Honghui Shang verify FeMoco quantum circuit costs in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-hao-wu-and-honghui-shang-verify-femoco-quantum-circuit-costs-in): Verification, 2026-12-24
 - [Kaarel Kurik registers AI-written Lean proof the Mandelbrot set is locally connected](https://leanweekly.news/2026-12-25/#2026-12-25-kaarel-kurik-registers-ai-written-lean-proof-the-mandelbrot-set): AI and formalization, 2026-12-25
 - [GPT-Astra 6.3 obtains and formalizes a thin tree result in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean): AI and formalization, 2026-12-25
 - [Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4](https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje): AI and formalization, 2026-12-23
@@ -89,21 +104,6 @@
 - [Tian publishes Lean framework for proving universally composable security in MPC inference](https://leanweekly.news/2026-12-22/#2026-12-22-tian-publishes-lean-framework-for-proving-universally-composable): Verification, 2026-12-22
 - [Cong Li and coauthors' prover, revive, verifies LLVM's aggressive -O3 optimizations](https://leanweekly.news/2026-12-22/#2026-12-22-cong-li-and-coauthors-prover-revive-verifies-llvm-s-aggressive-o): Verification, 2026-12-18
 - [Shreyas Srinivas releases LeanVHDL, which embeds and simulates VHDL in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-shreyas-srinivas-releases-leanvhdl-which-embeds-and-simulates-vh): Verification, 2026-12-21
-- [Jonas Lindstrøm and coauthors machine-check lottery fairness proofs in Lean 4](https://leanweekly.news/2026-12-22/#2026-12-22-jonas-lindstr-m-and-coauthors-machine-check-lottery-fairness-pro): Verification, 2026-12-20
-- [Yi-Min Lin and colleagues prove OMIA key agreement correct in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-yi-min-lin-and-colleagues-prove-omia-key-agreement-correct-in-le): Verification, 2026-12-18
-- [Lean Kernel Arena adds soulgem checker, proved sound against a kernel specification](https://leanweekly.news/2026-12-22/#2026-12-22-lean-kernel-arena-adds-soulgem-checker-proved-sound-against-a-ke): Lean core, 2026-12-22
-- [Daidipya Mathur and Devansh Gupta formalize counterexamples to the invariant subspace problem](https://leanweekly.news/2026-12-22/#2026-12-22-daidipya-mathur-and-devansh-gupta-formalize-counterexamples-to-t): AI and formalization, 2026-12-22
-- [Alex Gu disproves the 1937 Scholz conjecture in Lean with LLM assistance](https://leanweekly.news/2026-12-21/#2026-12-21-alex-gu-disproves-the-1937-scholz-conjecture-in-lean-with-llm-as): AI and formalization, 2026-12-21
-- [Matija Bucić registers Lean proof of Babai's diameter conjecture for alternating groups](https://leanweekly.news/2026-12-21/#2026-12-21-matija-buci-registers-lean-proof-of-babai-s-diameter-conjecture): AI and formalization, 2026-12-21
-- [Andrew Sutherland exports and checks OpenAI's Lean proofs of weak BSD](https://leanweekly.news/2026-12-20/#2026-12-20-andrew-sutherland-exports-and-checks-openai-s-lean-proofs-of-wea): AI and formalization, 2026-12-20
-- [Palomar registers Vasily Ionin's Lean proof of Whitehead's 1941 asphericity conjecture](https://leanweekly.news/2026-12-19/#2026-12-19-palomar-registers-vasily-ionin-s-lean-proof-of-whitehead-s-1941): AI and formalization, 2026-12-19
-- [AI agents formalize AI-found proof of Gil Kalai's conjecture in dimension five](https://leanweekly.news/2026-12-19/#2026-12-19-ai-agents-formalize-ai-found-proof-of-gil-kalai-s-conjecture-in): AI and formalization, 2026-12-19
-- [Peter Liang formalizes the long-time derivation of Boltzmann's equation from hard spheres](https://leanweekly.news/2026-12-19/#2026-12-19-peter-liang-formalizes-the-long-time-derivation-of-boltzmann-s-e): AI and formalization, 2026-12-19
-- [Alex Gu proves the 1973 halving lines conjecture in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-alex-gu-proves-the-1973-halving-lines-conjecture-in-lean): AI and formalization, 2026-12-19
-- [Umberto Perna formalizes Hilbert's fifth problem for locally Euclidean topological groups](https://leanweekly.news/2026-12-19/#2026-12-19-umberto-perna-formalizes-hilbert-s-fifth-problem-for-locally-euc): AI and formalization, 2026-12-19
-- [Ting-Chun Huang solves Kuramoto critical connectivity problem with AI and Lean](https://leanweekly.news/2026-12-19/#2026-12-19-ting-chun-huang-solves-kuramoto-critical-connectivity-problem-wi): AI and formalization, 2026-12-18
-- [Saurabh Kumar proves worst-case iteration bounds for constant-time modular inversion in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti): Verification, 2026-12-19
-- [AI models prove and formalize a graphic TSP approximation below 4/3](https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below): AI and formalization, 2026-12-18
 
 ## Weeks (Friday to Thursday)
 

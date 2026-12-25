@@ -30,8 +30,26 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 6</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 186 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 6</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 188 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-05-28-kim-morrison-splits-lean-s-implicit-transparency-level-into-impl">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-28">May 28</time><button class="copy" type="button" hidden data-link="../../../../2026-05-28/#2026-05-28-kim-morrison-splits-lean-s-implicit-transparency-level-into-impl" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison splits Lean's implicit transparency level into implicit and instances</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13637" rel="noopener">A merged pull request</a> by Kim Morrison separates the levels so that @[implicit_reducible] annotations no longer have the side effects @[instance_reducible] has, such as allowing type class search to see through marked declarations. The hierarchy is now none &lt; reducible &lt; instances &lt; implicit &lt; default &lt; all, and a new with_implicit tactic is added.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13637" rel="noopener">lean4#13637</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-05-28-kyle-miller-replaces-lean-s-tactic-configuration-system-with-a-f">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-05-14">May 14</time><button class="copy" type="button" hidden data-link="../../../../2026-05-28/#2026-05-28-kyle-miller-replaces-lean-s-tactic-configuration-system-with-a-f" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kyle Miller replaces Lean's tactic configuration system with a faster one</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13651" rel="noopener">A merged Lean pull request</a> by Kyle Miller adds a tactic configuration system that supports custom configuration syntaxes, and on a simple benchmark configuration evaluation takes 6.2% of the time it used to. <a class="inl" href="https://github.com/leanprover/lean4/pull/13446" rel="noopener">A separate pull request</a> by Kyle Miller makes InfoView hovers include information about specific metavariables.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13651" rel="noopener">lean4#13651</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/13446" rel="noopener">lean4#13446</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-05-28-joachim-breitner-adds-an-impossible-tactic-combinator-to-lean">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -228,24 +246,6 @@
     <h2 class="card-title">David Thrane Christiansen adds a full-page search to Verso</h2>
     <p class="card-text">A merged pull request by David Thrane Christiansen adds a <a class="inl" href="https://github.com/leanprover/verso/pull/847" rel="noopener">full-page search</a> to <a class="inl" href="https://github.com/leanprover/verso" rel="noopener">Verso</a>, accessed by pressing enter in the search field. The page shows more results, provides more context, and has more filtering features.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/verso/pull/847" rel="noopener">verso#847</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-04-30-vscode-lean4-adds-picker-based-input-method-for-unicode-abbrevia">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-04-15">Apr 15</time><button class="copy" type="button" hidden data-link="../../../../2026-04-30/#2026-04-30-vscode-lean4-adds-picker-based-input-method-for-unicode-abbrevia" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">vscode-lean4 adds picker-based input method for Unicode abbreviations</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/vscode-lean4/pull/762" rel="noopener">A merged pull request</a> by Marc Huisinga adds three commands (Find, Copy, and Insert Unicode Symbol) that search symbols by abbreviation or by symbol, making it easier to insert Unicode into non-editor dialogs. Copy and Insert are bound to Ctrl+Alt+\ depending on whether a text editor is focused.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/vscode-lean4/pull/762" rel="noopener">vscode-lean4#762</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-04-09-lean-releases-nerodia-a-work-in-progress-library-for-writing-pyt">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-04-09">Apr 9</time><button class="copy" type="button" hidden data-link="../../../../2026-04-09/#2026-04-09-lean-releases-nerodia-a-work-in-progress-library-for-writing-pyt" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Lean releases Nerodia, a work-in-progress library for writing Python modules in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/nerodia" rel="noopener">Nerodia</a> is a library for Lean/Python FFI inspired by PyO3 that uses <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a>, Lean's build system, and generates type stubs for editors. It has a very limited API and is released primarily as a proof-of-concept and to obtain feedback on its design and build process.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/nerodia" rel="noopener">leanprover/nerodia</a></p>
   </div>
 </article>
 </div>

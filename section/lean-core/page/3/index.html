@@ -30,8 +30,26 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 3</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 186 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 3</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 188 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-09-24-keith-adler-releases-lean-studio-a-native-desktop-ide-for-lean-4">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-24">Sep 24</time><button class="copy" type="button" hidden data-link="../../../../2026-09-24/#2026-09-24-keith-adler-releases-lean-studio-a-native-desktop-ide-for-lean-4" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Keith Adler releases Lean Studio, a native desktop IDE for Lean 4</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/keithadler/leanstudio" rel="noopener">Lean Studio</a> runs on macOS, Windows and Linux and re-checks every declaration from the compiled .olean files with Tenet, a separate implementation of Lean's type checker. Keith Adler's IDE also includes Prove It, which tries 17 tactics on any sorry at once, and an MCP server for AI assistants.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/keithadler/leanstudio" rel="noopener">keithadler/leanstudio</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-09-24-kim-morrison-opens-mathlib-prs-for-certified-root-counting-and-s">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-07">Sep 7</time><button class="copy" type="button" hidden data-link="../../../../2026-09-24/#2026-09-24-kim-morrison-opens-mathlib-prs-for-certified-root-counting-and-s" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison opens Mathlib PRs for certified root counting and sum-of-squares</h2>
+    <p class="card-text">Kim Morrison opened a <a class="inl" href="https://github.com/leanprover-community/mathlib4/pull/43512" rel="noopener">Mathlib pull request</a> adding <code>real_root_count</code>, which checks an untrusted Sturm chain from <a class="inl" href="https://github.com/leanprover/hex" rel="noopener">Hex</a> and shrinks the Abel–Ruffini archive file from 175 to 127 lines. <a class="inl" href="https://github.com/leanprover-community/mathlib4/pull/42336" rel="noopener">A second pull request</a> adds the <code>leanprover/sos</code> sum-of-squares tactic, where CSDP serves as a search oracle outside the trusted base.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover-community/mathlib4/pull/43512" rel="noopener">mathlib4#43512</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover-community/mathlib4/pull/42336" rel="noopener">mathlib4#42336</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-09-24-leo-de-moura-adds-a-polynomial-arithmetic-normalizer-to-lean-s-s">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -230,25 +248,6 @@
     <h2 class="card-title">Lean adds leanchecker-paranoid and lake challenge; Joachim Breitner releases inductive models</h2>
     <p class="card-text">Sebastian Ullrich merged <a class="inl" href="https://github.com/leanprover/lean4/pull/14885" rel="noopener">leanchecker-paranoid</a>, a variant of leanchecker built with allocator hardening, and <a class="inl" href="https://github.com/leanprover/lean4/pull/14884" rel="noopener">lake challenge</a>, a frontend to <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a> that simplifies its setup. Joachim Breitner's <a class="inl" href="https://github.com/nomeata/lean-inductive-models" rel="noopener">lean-inductive-models</a> performs translation validation of user-defined Lean inductives into an extensional type system with a small hard-coded inductive basis.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14885" rel="noopener">lean4#14885</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14884" rel="noopener">lean4#14884</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/nomeata/lean-inductive-models" rel="noopener">nomeata/lean-inductive-models</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/" rel="noopener">arena.lean-lang.org</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-08-27-renaissance-philanthropy-runs-the-cslib-initiative-to-support-cs">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-27">Aug 27</time><button class="copy" type="button" hidden data-link="../../../../2026-08-27/#2026-08-27-renaissance-philanthropy-runs-the-cslib-initiative-to-support-cs" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Renaissance Philanthropy runs the CSLib Initiative to support CSLib's growth</h2>
-    <p class="card-text">The <a class="inl" href="https://www.cslib.io/initiative/" rel="noopener">CSLib Initiative</a>, a program of Renaissance Philanthropy, supports the growth of the <a class="inl" href="https://github.com/leanprover/cslib" rel="noopener">CSLib</a> open-source project (a focused effort on formalizing computer science in Lean) in the same way that the <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> Initiative supports Mathlib. Its site lists a team, a Strategic Advisory Board, and a roadmap of operational goals guiding its funding.</p>
-    <figure class="media"><img src="../../../../assets/img/54253bb5219edd4b-480.webp" srcset="../../../../assets/img/54253bb5219edd4b-480.webp 480w, ../../../../assets/img/54253bb5219edd4b-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="CSLib" loading="lazy" decoding="async"><figcaption class="credit">Image: cslib.io</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://www.cslib.io/initiative/" rel="noopener">cslib.io</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-08-27-sebastian-graf-moves-verina-contracts-onto-programs-and-names-ve">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-08-13">Aug 13</time><button class="copy" type="button" hidden data-link="../../../../2026-08-27/#2026-08-27-sebastian-graf-moves-verina-contracts-onto-programs-and-names-ve" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sebastian Graf moves VERINA contracts onto programs and names verification-condition variables</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/14759" rel="noopener">Two merged Lean pull requests</a> by Sebastian Graf state each VERINA program's requires, ensures and loop invariants on the definition itself, for all 27 programs. <a class="inl" href="https://github.com/leanprover/lean4/pull/14590" rel="noopener">A second pull request</a> names a verification condition's variables after the program (acc, x instead of b✝), so proofs no longer need rename_i.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/14759" rel="noopener">lean4#14759</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/14590" rel="noopener">lean4#14590</a></p>
   </div>
 </article>
 </div>

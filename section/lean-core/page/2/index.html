@@ -30,8 +30,27 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 186 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 2</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 188 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-11-19-naoya-yamashita-releases-leanfran-connecting-lean-with-rust-pyth">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-13">Nov 13</time><button class="copy" type="button" hidden data-link="../../../../2026-11-19/#2026-11-19-naoya-yamashita-releases-leanfran-connecting-lean-with-rust-pyth" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Naoya Yamashita releases leanfran, connecting Lean with Rust, Python, TypeScript and Clojure</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/conao3/lean-leanfran/" rel="noopener">The tool</a> compiles Lean functions to those languages, with proofs checked by Lean during generation and erased from the executable code; in reverse, it translates supported host-language functions to Lean for checking against Lean specifications. Its backends are tested against Lean's native C backend but have not been proved correct in Lean.</p>
+    <figure class="media"><img src="../../../../assets/img/a8ab8d107aaf680a-480.webp" srcset="../../../../assets/img/a8ab8d107aaf680a-480.webp 480w, ../../../../assets/img/a8ab8d107aaf680a-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="LeanとRust・Python・TypeScript・Clojureを双方向につなぐleanfranを作った" loading="lazy" decoding="async"><figcaption class="credit">Image: s.conao3.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanfran/" rel="noopener">conao3/lean-leanfran</a><span class="dot" aria-hidden="true">·</span><a href="https://s.conao3.com/blog/2026/23d62c" rel="noopener">s.conao3.com</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Leanfran.3A.20Write.20and.20prove.20functions.2C.20run.20as.20your.20language/with/641437443" rel="noopener">leanprover.zulipchat.com</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-19">Nov 19</time><button class="copy" type="button" hidden data-link="../../../../2026-11-19/#2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Naoya Yamashita's leanassay checks whether Lean theorems pin down implementations</h2>
+    <p class="card-text">Its <code>#assay f</code> command breaks <code>f</code> in many small ways and reports broken versions that satisfy every theorem about <code>f</code> but change what <code>f</code> returns on an input meeting a theorem's hypotheses. <a class="inl" href="https://github.com/conao3/lean-leanassay" rel="noopener">The Apache-2.0 package</a> for Lean 4.35.0 does not need the proofs, so it also works on theorems that are still <code>sorry</code>.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanassay" rel="noopener">conao3/lean-leanassay</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-11-19-lean-4-repository-has-10-056-github-stars">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -230,24 +249,6 @@
     <h2 class="card-title">lazylean, a lazy-evaluation Lean kernel, competes in the Lean Kernel Arena</h2>
     <p class="card-text"><a class="inl" href="https://github.com/corun1024/lazylean" rel="noopener">lazylean</a>, a C++ type checker for Lean 4, hands computing terms to a Krivine machine with call-by-need thunks, after Coq's cClosure. The <a class="inl" href="https://arena.lean-lang.org/" rel="noopener">Lean Kernel Arena</a>, which tests and benchmarks proof checkers for Lean, lists lazylean 0.3.0 alongside checkers such as tenet 0.11.1, lean4cobol and nanoclo-fortran.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/corun1024/lazylean" rel="noopener">corun1024/lazylean</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/" rel="noopener">arena.lean-lang.org</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-09-24-keith-adler-releases-lean-studio-a-native-desktop-ide-for-lean-4">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-24">Sep 24</time><button class="copy" type="button" hidden data-link="../../../../2026-09-24/#2026-09-24-keith-adler-releases-lean-studio-a-native-desktop-ide-for-lean-4" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Keith Adler releases Lean Studio, a native desktop IDE for Lean 4</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/keithadler/leanstudio" rel="noopener">Lean Studio</a> runs on macOS, Windows and Linux and re-checks every declaration from the compiled .olean files with Tenet, a separate implementation of Lean's type checker. Keith Adler's IDE also includes Prove It, which tries 17 tactics on any sorry at once, and an MCP server for AI assistants.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/keithadler/leanstudio" rel="noopener">keithadler/leanstudio</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-09-24-kim-morrison-opens-mathlib-prs-for-certified-root-counting-and-s">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-07">Sep 7</time><button class="copy" type="button" hidden data-link="../../../../2026-09-24/#2026-09-24-kim-morrison-opens-mathlib-prs-for-certified-root-counting-and-s" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Kim Morrison opens Mathlib PRs for certified root counting and sum-of-squares</h2>
-    <p class="card-text">Kim Morrison opened a <a class="inl" href="https://github.com/leanprover-community/mathlib4/pull/43512" rel="noopener">Mathlib pull request</a> adding <code>real_root_count</code>, which checks an untrusted Sturm chain from <a class="inl" href="https://github.com/leanprover/hex" rel="noopener">Hex</a> and shrinks the Abel–Ruffini archive file from 175 to 127 lines. <a class="inl" href="https://github.com/leanprover-community/mathlib4/pull/42336" rel="noopener">A second pull request</a> adds the <code>leanprover/sos</code> sum-of-squares tactic, where CSDP serves as a search oracle outside the trusted base.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover-community/mathlib4/pull/43512" rel="noopener">mathlib4#43512</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover-community/mathlib4/pull/42336" rel="noopener">mathlib4#42336</a></p>
   </div>
 </article>
 </div>

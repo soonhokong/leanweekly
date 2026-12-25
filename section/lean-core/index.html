@@ -30,8 +30,27 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 186 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 188 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-24">Dec 24</time><button class="copy" type="button" hidden data-link="../../2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean</h2>
+    <p class="card-text">The <a class="inl" href="https://argument.xyz/blog/ix-0-5/" rel="noopener">alpha release</a> includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.</p>
+    <figure class="media"><img src="../../assets/img/c215124cdfe849c0-480.webp" srcset="../../assets/img/c215124cdfe849c0-480.webp 480w, ../../assets/img/c215124cdfe849c0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Argument Computer Corporation — Accelerate Certified Computing." loading="lazy" decoding="async"><figcaption class="credit">Image: argument.xyz</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://argument.xyz/blog/ix-0-5/" rel="noopener">argument.xyz</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-25">Dec 25</time><button class="copy" type="button" hidden data-link="../../2026-12-25/#2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">AI agents write Doppio, a Lean proof checker in x86-64 assembly</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/doppio" rel="noopener">Doppio</a>'s machine code comes with a Lean proof: when Doppio accepts a file, the theorems and definitions in it have a model in every set theory, and none of them proves False. The leanprover research preview checks by the rules of <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>, a proof checker written in Lean, and accepted <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> in 55.76 seconds.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/doppio" rel="noopener">leanprover/doppio</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-12-24-jeremy-chen-adds-verified-typechecker-metalean-to-the-lean-kerne">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -233,25 +252,6 @@
     <h2 class="card-title">Lean's CI now builds and tests Lean Beam on every Linux run</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean-beam" rel="noopener">Lean Beam</a> (leanprover/lean-beam) lets AI agents try commands and tactics in a file's context without changing its source. Sebastian Ullrich's <a class="inl" href="https://github.com/leanprover/lean4/pull/16447" rel="noopener">pull request #16447</a> makes PRs that break Lean Beam's build or tests fail before reaching a nightly, and unstamped PR toolchains now bundle it like releases do.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-beam" rel="noopener">leanprover/lean-beam</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16447" rel="noopener">lean4#16447</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-11-19-naoya-yamashita-releases-leanfran-connecting-lean-with-rust-pyth">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-13">Nov 13</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-naoya-yamashita-releases-leanfran-connecting-lean-with-rust-pyth" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Naoya Yamashita releases leanfran, connecting Lean with Rust, Python, TypeScript and Clojure</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/conao3/lean-leanfran/" rel="noopener">The tool</a> compiles Lean functions to those languages, with proofs checked by Lean during generation and erased from the executable code; in reverse, it translates supported host-language functions to Lean for checking against Lean specifications. Its backends are tested against Lean's native C backend but have not been proved correct in Lean.</p>
-    <figure class="media"><img src="../../assets/img/a8ab8d107aaf680a-480.webp" srcset="../../assets/img/a8ab8d107aaf680a-480.webp 480w, ../../assets/img/a8ab8d107aaf680a-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="LeanとRust・Python・TypeScript・Clojureを双方向につなぐleanfranを作った" loading="lazy" decoding="async"><figcaption class="credit">Image: s.conao3.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanfran/" rel="noopener">conao3/lean-leanfran</a><span class="dot" aria-hidden="true">·</span><a href="https://s.conao3.com/blog/2026/23d62c" rel="noopener">s.conao3.com</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Leanfran.3A.20Write.20and.20prove.20functions.2C.20run.20as.20your.20language/with/641437443" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-19">Nov 19</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Naoya Yamashita's leanassay checks whether Lean theorems pin down implementations</h2>
-    <p class="card-text">Its <code>#assay f</code> command breaks <code>f</code> in many small ways and reports broken versions that satisfy every theorem about <code>f</code> but change what <code>f</code> returns on an input meeting a theorem's hypotheses. <a class="inl" href="https://github.com/conao3/lean-leanassay" rel="noopener">The Apache-2.0 package</a> for Lean 4.35.0 does not need the proofs, so it also works on theorems that are still <code>sorry</code>.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanassay" rel="noopener">conao3/lean-leanassay</a></p>
   </div>
 </article>
 </div>
