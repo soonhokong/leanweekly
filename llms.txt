@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Kaarel Kurik registers AI-written Lean proof the Mandelbrot set is locally connected](https://leanweekly.news/2026-12-25/#2026-12-25-kaarel-kurik-registers-ai-written-lean-proof-the-mandelbrot-set): AI and formalization, 2026-12-25
+- [GPT-Astra 6.3 obtains and formalizes a thin tree result in Lean](https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean): AI and formalization, 2026-12-25
 - [Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4](https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje): AI and formalization, 2026-12-23
 - [Alex Gu disproves Graham's pebbling conjecture in Lean, with LLM assistance](https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm): AI and formalization, 2026-12-24
 - [ChatGPT develops Lean-checked proof answering Grothendieck's 1955 (LF)-space question](https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195): AI and formalization, 2026-12-23
@@ -102,11 +104,10 @@
 - [Ting-Chun Huang solves Kuramoto critical connectivity problem with AI and Lean](https://leanweekly.news/2026-12-19/#2026-12-19-ting-chun-huang-solves-kuramoto-critical-connectivity-problem-wi): AI and formalization, 2026-12-18
 - [Saurabh Kumar proves worst-case iteration bounds for constant-time modular inversion in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-saurabh-kumar-proves-worst-case-iteration-bounds-for-constant-ti): Verification, 2026-12-19
 - [AI models prove and formalize a graphic TSP approximation below 4/3](https://leanweekly.news/2026-12-19/#2026-12-19-ai-models-prove-and-formalize-a-graphic-tsp-approximation-below): AI and formalization, 2026-12-18
-- [Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean](https://leanweekly.news/2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound): AI and formalization, 2026-12-18
-- [OpenAI Codex formalizes finiteness proof for Hilbert's sixteenth problem, part II](https://leanweekly.news/2026-12-19/#2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth): AI and formalization, 2026-12-18
 
 ## Weeks (Friday to Thursday)
 
+- [Lean news, Dec 25 to Dec 31, 2026](https://leanweekly.news/week/2026-12-31/)
 - [Lean news, Dec 18 to Dec 24, 2026](https://leanweekly.news/week/2026-12-24/)
 - [Lean news, Dec 11 to Dec 17, 2026](https://leanweekly.news/week/2026-12-17/)
 - [Lean news, Dec 4 to Dec 10, 2026](https://leanweekly.news/week/2026-12-10/)
@@ -150,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 25, 2026](https://leanweekly.news/2026-12-25/items.md)
 - [Published Dec 24, 2026](https://leanweekly.news/2026-12-24/items.md)
 - [Published Dec 23, 2026](https://leanweekly.news/2026-12-23/items.md)
 - [Published Dec 22, 2026](https://leanweekly.news/2026-12-22/items.md)

@@ -32,6 +32,26 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 9</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-10">Dec 10</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF</h2>
+    <p class="card-text">QED_LEAF adds checks atop Lean 4.35.0's validation layer (lake check, lake <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a>): it protects theorem statements, allows only approved axioms and compiled code, and decides through a Lean function with 20 proved theorems. The formalization (70,418 modules including imports) passed in 8 hours 39 minutes, and QED_LEAF rejected or refused all 20 test attacks.</p>
+    <figure class="media media-paper"><img src="../../assets/img/548c4485daa0bed5-480.webp" srcset="../../assets/img/548c4485daa0bed5-480.webp 480w, ../../assets/img/548c4485daa0bed5-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.17783" rel="noopener">arXiv:2612.17783</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/vaibhav-baj/QED_LEAF" rel="noopener">vaibhav-baj/QED_LEAF</a></p>
+  </div>
+</article>
+<article class="card c-papers" id="2026-12-15-paper-shows-the-fifo-queue-is-in-common2-answering-a-1993-questi">
+  <span class="avatar" aria-hidden="true">¶</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/papers/">Papers and events</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-14">Dec 14</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-paper-shows-the-fifo-queue-is-in-common2-answering-a-1993-questi" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Paper shows the FIFO queue is in Common2, answering a 1993 question</h2>
+    <p class="card-text">Laxman Dhulipala, Matěj Kripner and Goran Žužić construct <a class="inl" href="https://arxiv.org/abs/2612.22825" rel="noopener">a wait-free queue</a> from registers and test-and-set bits, with every operation taking a number of steps linear in the number of processes, which is optimal. Under unbounded concurrency, the queue also remains in Common2, the class defined by Afek, Weisberger and Weisman.</p>
+    <figure class="media media-paper"><img src="../../assets/img/9703285e587dfc0b-480.webp" srcset="../../assets/img/9703285e587dfc0b-480.webp 480w, ../../assets/img/9703285e587dfc0b-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.22825" rel="noopener">arXiv:2612.22825</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-14-rupert-levene-formalizes-the-failure-of-the-connes-embedding-pro">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -237,25 +257,6 @@
     <h2 class="card-title">Tacit Research releases Lean on Lanes, a framework for verified web applications</h2>
     <p class="card-text"><a class="inl" href="https://github.com/tacitresearch/lanes" rel="noopener">Lean on Lanes</a> treats routes, SERIALIZABLE database transactions, and typed HTML views as pure values with zero IO, leaving IO to a per-core runtime, so the exact deployed code runs through Lean 4 kernel proofs and a model checker that explores concurrent request and worker interleavings. <a class="inl" href="https://reservoir.lean-lang.org/@tacitresearch/lanes" rel="noopener">Version 0.1.0</a> is experimental and Apache 2.0 licensed.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/tacitresearch/lanes" rel="noopener">tacitresearch/lanes</a><span class="dot" aria-hidden="true">·</span><a href="https://reservoir.lean-lang.org/@tacitresearch/lanes" rel="noopener">reservoir.lean-lang.org</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-10">Dec 10</time><button class="copy" type="button" hidden data-link="../../2026-12-12/#2026-12-12-google-releases-lean-virtio-an-executable-lean-4-specification-o" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Google releases lean-virtio, an executable Lean 4 specification of VIRTIO 1.4</h2>
-    <p class="card-text"><a class="inl" href="https://x.com/kw_udon_/status/2131009787458650302" rel="noopener">Announced on X</a> by Keiichi Watanabe, <a class="inl" href="https://github.com/google/lean-virtio" rel="noopener">the project</a> formalizes VIRTIO 1.4, a standard for virtual machine I/O, as Lean 4 specifications with one-to-one mirrored proofs and concrete examples. It also ships an executable test oracle compiled directly from the specification, so real VMMs and device implementations can be audited offline.</p>
-    <figure class="media"><img src="../../assets/img/c434e75f5a900711-480.webp" srcset="../../assets/img/c434e75f5a900711-480.webp 480w, ../../assets/img/c434e75f5a900711-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="683" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: x.com/kw_udon_</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/google/lean-virtio" rel="noopener">google/lean-virtio</a><span class="dot" aria-hidden="true">·</span><a href="https://x.com/kw_udon_/status/2131009787458650302" rel="noopener">@kw_udon_ on X</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-12-ruben-de-groot-uses-lean-to-check-cross-references-in-dutch-law">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-12">Dec 12</time><button class="copy" type="button" hidden data-link="../../2026-12-12/#2026-12-12-ruben-de-groot-uses-lean-to-check-cross-references-in-dutch-law" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Ruben de Groot uses Lean to check cross-references in Dutch law</h2>
-    <p class="card-text">The <a class="inl" href="https://github.com/degrootruben/lean-dutch-law" rel="noopener">lean-dutch-law repository</a> turns Dutch national regelingen in force on December 9, 2026, into Lean 4 data; the Lean kernel checks about 581,000 tagged cross-references in 22,377 regelingen and lists the 1,079 that point nowhere. The README states that the project is not an official version of Dutch law.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/degrootruben/lean-dutch-law" rel="noopener">degrootruben/lean-dutch-law</a></p>
   </div>
 </article>
 </div>

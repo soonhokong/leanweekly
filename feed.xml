@@ -6,7 +6,23 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Kaarel Kurik registers AI-written Lean proof the Mandelbrot set is locally connected</title>
+<link>https://leanweekly.news/2026-12-25/#2026-12-25-kaarel-kurik-registers-ai-written-lean-proof-the-mandelbrot-set</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-kaarel-kurik-registers-ai-written-lean-proof-the-mandelbrot-set</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The statement, &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000167&amp;amp;version=1" rel="noopener"&gt;the MLC conjecture of Douady and Hubbard&lt;/a&gt;, uses &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; definitions only and is proved without additional hypotheses or axioms. &lt;a class="inl" href="https://github.com/KaarelKurik/mandelbrot-mlc" rel="noopener"&gt;The proof&lt;/a&gt; adapts Manvir Jaswal's December 2026 preprints, replacing a cited theorem of Dzmitry Dudko and Mikhail Lyubich with a rigidity argument found by AI agents; no human expert has reviewed the work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000167&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/KaarelKurik/mandelbrot-mlc"&gt;KaarelKurik/mandelbrot-mlc&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>GPT-Astra 6.3 obtains and formalizes a thin tree result in Lean</title>
+<link>https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Prompted by Jannis Blauth and Rico Zenklusen, GPT-Astra 6.3 constructed, for any x in the spanning tree polytope, &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1" rel="noopener"&gt;a tree costing at most x&lt;/a&gt; whose edges on every cut number at most a constant times the cut's x-mass, plus a distribution with exact edge marginals. &lt;a class="inl" href="https://github.com/JannisBl/cost-preserving-thin-trees" rel="noopener"&gt;All 13 numbered results&lt;/a&gt; are formalized, including polynomial-time bounds.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/JannisBl/cost-preserving-thin-trees"&gt;JannisBl/cost-preserving-thin-trees&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4</title>
 <link>https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje</link>
@@ -390,22 +406,6 @@
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.35345" rel="noopener"&gt;The arXiv paper&lt;/a&gt; constructs, for each positive integer r, arbitrarily large r-connected graphs in which every vertex set meeting all longest paths or all longest cycles has size at least logarithmic in the number of vertices, answering a question of Walther and Zamfirescu negatively. A &lt;a class="inl" href="https://github.com/dct-cell/graph-theory-results" rel="noopener"&gt;companion GitHub repository&lt;/a&gt; holds partial formalizations in Lean 4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.35345"&gt;arXiv:2612.35345&lt;/a&gt;, &lt;a href="https://github.com/dct-cell/graph-theory-results"&gt;dct-cell/graph-theory-results&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Four authors prove Thompson's group F isn't automatic, using AI and Lean</title>
-<link>https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;In &lt;a class="inl" href="https://arxiv.org/abs/2612.37669" rel="noopener"&gt;a preprint&lt;/a&gt;, James Belk, Collin Bleak, MJ Johnson and Francesco Matucci describe an AI-assisted proof that Thompson's group F is not asynchronously automatic, and hence not automatic, answering a question Rips asked in 1994. All results are verified in Lean; the formalization, released as &lt;a class="inl" href="https://github.com/jimbelk/FNotAutomatic" rel="noopener"&gt;FNotAutomatic&lt;/a&gt;, was written by ChatGPT 6.3 Astra.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.37669"&gt;arXiv:2612.37669&lt;/a&gt;, &lt;a href="https://github.com/jimbelk/FNotAutomatic"&gt;jimbelk/FNotAutomatic&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.37669.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Tim Gehrunger proves Nash-Williams' matroid intersection conjecture in Lean with GPT-6.3 Astra</title>
-<link>https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu</guid>
-<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Tim Gehrunger obtained &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000228&amp;amp;version=1" rel="noopener"&gt;the proof&lt;/a&gt; by running ProofCouncil with GPT-6.3 Astra; Codex, again with GPT-6.3 Astra, then &lt;a class="inl" href="https://github.com/GTimG/NashWilliams-FinitaryMatroids" rel="noopener"&gt;formalized it in Lean&lt;/a&gt;. The conjecture is LPBench problem P114, whose statement the LPBench team had already formalized; Attila Joó established its countable case in 2021, while the Lean theorem allows uncountable ground sets.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/GTimG/NashWilliams-FinitaryMatroids"&gt;GTimG/NashWilliams-FinitaryMatroids&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000228&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
