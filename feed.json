@@ -6,6 +6,58 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving",
+   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving",
+   "title": "Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof",
+   "content_html": "<p><a class=\"inl\" href=\"https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/\" rel=\"noopener\">Kim Morrison</a> modified the original C code of Brendan McKay's nauty, keeping a proof that, under CompCert's C semantics, it implements the same algorithm as HexGraphIso, a proved-correct Lean implementation. Compiled with unverified gcc, the proved C runs 2.0× faster than gcc-compiled nauty on dense graphs and 1.15× on sparse graphs.</p><p>Sources: <a href=\"https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/\">kim-em.github.io</a></p>",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "Verification",
+    "nauty",
+    "compcert",
+    "optimization"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re",
+   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re",
+   "title": "eunomia-bpf publishes rupti, a Lean-verified Rust GPU profiler replacing NVIDIA CUPTI",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/eunomia-bpf/rupti\" rel=\"noopener\">rupti</a> replaces libcupti via LD_PRELOAD for PyTorch and native CUDA applications, and the project reports 2.2 to 28 times lower profiling overhead than NVIDIA CUPTI. Its dual-layer Lean 4 verification, built on Charon and Hax/<a class=\"inl\" href=\"https://github.com/AeneasVerif/aeneas\" rel=\"noopener\">Aeneas</a> extraction, has 1,720 theorems across 21,610 audited declarations and covers all 43 Rust files with zero proof holes.</p><p>Sources: <a href=\"https://github.com/eunomia-bpf/rupti\">eunomia-bpf/rupti</a></p>",
+   "date_published": "2026-12-26T12:00:00Z",
+   "tags": [
+    "Verification",
+    "rust",
+    "gpu",
+    "aeneas"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru",
+   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru",
+   "title": "Janaka's anicut compiles formally verified Lean 4 backends to Rust",
+   "content_html": "<p>Humans lock domain invariants in Lean 4 specs (<code>Spec.lean</code>), engineers or AI agents implement stateful machines and discharge the proofs, and the verified core compiles into a generic multi-port Rust TCP runtime, with PostgreSQL, Kafka/Redpanda, Aklivity Zilla, and React as external clients. The <a class=\"inl\" href=\"https://github.com/janakact/anicut\" rel=\"noopener\">Apache-2.0 repository</a> reports zero <code>sorry</code> and zero custom axioms.</p><p>Sources: <a href=\"https://github.com/janakact/anicut\">janakact/anicut</a>, <a href=\"https://janakact.github.io/anicut/\">janakact.github.io</a></p>",
+   "date_published": "2026-12-26T12:00:00Z",
+   "tags": [
+    "Verification",
+    "rust",
+    "ai agents",
+    "backends"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr",
+   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr",
+   "title": "Cryptography firm Symbolic Software says Claude's Lean-proved crypto notes overstate security",
+   "content_html": "<p><a class=\"inl\" href=\"https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/\" rel=\"noopener\">Symbolic Software</a> argues the &quot;proved in Lean&quot; label on the Claude-written cryptography notes Anthropic posted on GitHub often claims more than the proofs deliver, mostly quoting limits the notes state themselves. In a Lean security proof for NIST's ML-DSA signature standard (FIPS 204), the firm says, no theorem bounds the reductions' running time.</p><p>Sources: <a href=\"https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/\">mlq.ai</a></p>",
+   "date_published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "Papers and events",
+    "cryptography",
+    "claude",
+    "critique"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures",
    "url": "https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures",
    "title": "Niels Martin Møller disproves Calabi's hypersurface conjectures in an AI-assisted, Lean-formalized paper",
@@ -601,58 +653,6 @@
     "tiling",
     "undecidability",
     "ai-assisted"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-yoshihiro-maruyama-and-kiyoshi-seya-present-lean-proof-of-intern",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-yoshihiro-maruyama-and-kiyoshi-seya-present-lean-proof-of-intern",
-   "title": "Yoshihiro Maruyama and Kiyoshi Seya present Lean proof of internal language conjecture",
-   "content_html": "<p>The internal language conjecture asks whether elementary ∞-toposes correspond to strict models of homotopy type theory with enough univalent universes; a previously published proof needed machine checking. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.37071\" rel=\"noopener\">The formalization</a> works directly with quasicategories in Lean 4 and <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, and its <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.37071.html\" rel=\"noopener\">2,120-module archive</a> proves the main theorem, which depends on 25,507 project declarations.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.37071\">arXiv:2612.37071</a>, <a href=\"https://paperswithlean.com/paper/2612.37071.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "homotopy type theory",
-    "mathlib",
-    "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-serge-gaspers-s-paper-refuting-eth-has-all-formal-statements-pro",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-serge-gaspers-s-paper-refuting-eth-has-all-formal-statements-pro",
-   "title": "Serge Gaspers's paper refuting #ETH has all formal statements proved in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.34699\" rel=\"noopener\">The paper</a> generalizes recent subexponential-time #k-SAT algorithms, which refute the counting Exponential Time Hypothesis (#ETH), to Ring CSPs, whose constraints take values in a commutative ring. <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.34699.html\" rel=\"noopener\">The Lean 4 development</a> over <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, Cslib and the Algolean query-complexity library also proves the cited results the proofs rely on, using only Mathlib's standard axioms.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.34699.html\">paperswithlean.com</a>, <a href=\"https://arxiv.org/abs/2612.34699\">arXiv:2612.34699</a></p>",
-   "date_published": "2026-12-21T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "complexity",
-    "algorithms",
-    "cslib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-zhengbo-chen-and-xiao-dong-zhang-prove-alon-krivelevich-sudakov",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-zhengbo-chen-and-xiao-dong-zhang-prove-alon-krivelevich-sudakov",
-   "title": "Zhengbo Chen and Xiao-Dong Zhang prove Alon-Krivelevich-Sudakov conjecture, with Lean 4 formalization",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.32737\" rel=\"noopener\">The paper's main theorem</a> states that, for some absolute constant C, a d-regular graph on n vertices contains every n-vertex tree of maximum degree at most Δ when all its adjacency eigenvalues except the largest are at most d/(CΔ⁴) in absolute value. <a class=\"inl\" href=\"https://github.com/chenzb911/On-the-Alon-Krivelevich-Sudakov-Conjecture-for-Spanning-Trees\" rel=\"noopener\">A GitHub repository</a> formalizes it in Lean 4.19.0 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> v4.19.0.</p><p>Sources: <a href=\"https://github.com/chenzb911/On-the-Alon-Krivelevich-Sudakov-Conjecture-for-Spanning-Trees\">chenzb911/On-the-Alon-Krivelevich-Sudakov-Conjecture-for-Spanning-Trees</a>, <a href=\"https://arxiv.org/abs/2612.32737\">arXiv:2612.32737</a></p>",
-   "date_published": "2026-12-20T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "combinatorics",
-    "graph theory",
-    "mathlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-daidipya-mathur-formalizes-invariant-subset-problem-counterexamp",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-daidipya-mathur-formalizes-invariant-subset-problem-counterexamp",
-   "title": "Daidipya Mathur formalizes Invariant Subset Problem counterexamples on reflexive L^p spaces",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/DaidipyaMathur/InvariantSubset-LP\" rel=\"noopener\">The Lean 4 proof</a> shows that, for every finite p above 1, real or complex L^p(ℕ × [0, 1)) admits an operator with every non-zero vector hypercyclic for it and its transpose, so neither has a non-trivial closed non-empty invariant subset. <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000054&amp;version=1\" rel=\"noopener\">Checks</a> confirm the space is infinite-dimensional and the identity operator has one.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000054&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/DaidipyaMathur/InvariantSubset-LP\">DaidipyaMathur/InvariantSubset-LP</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "functional analysis",
-    "invariant subsets",
-    "palomar"
    ]
   }
  ]

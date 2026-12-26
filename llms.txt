@@ -4,6 +4,10 @@
 
 ## Latest items
 
+- [Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof](https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving): Verification, 2026-12-22
+- [eunomia-bpf publishes rupti, a Lean-verified Rust GPU profiler replacing NVIDIA CUPTI](https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re): Verification, 2026-12-26
+- [Janaka's anicut compiles formally verified Lean 4 backends to Rust](https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru): Verification, 2026-12-26
+- [Cryptography firm Symbolic Software says Claude's Lean-proved crypto notes overstate security](https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr): Papers and events, 2026-12-23
 - [Niels Martin Møller disproves Calabi's hypersurface conjectures in an AI-assisted, Lean-formalized paper](https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures): AI and formalization, 2026-12-24
 - [Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean](https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo): Lean core, 2026-12-24
 - [AI agents write Doppio, a Lean proof checker in x86-64 assembly](https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly): Lean core, 2026-12-25
@@ -100,10 +104,6 @@
 - [ISAKit compiles official instruction set architecture specifications into Lean, SMT-LIB, and C](https://leanweekly.news/2026-12-22/#2026-12-22-isakit-compiles-official-instruction-set-architecture-specificat): Verification, 2026-12-22
 - [Researchers co-develop a QR solver and its Lean-verified error bound with AI](https://leanweekly.news/2026-12-22/#2026-12-22-researchers-co-develop-a-qr-solver-and-its-lean-verified-error-b): Verification, 2026-12-19
 - [Rabimba Karanjai and coauthors prove OAuth repair for AI agents in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-rabimba-karanjai-and-coauthors-prove-oauth-repair-for-ai-agents): Verification, 2026-12-20
-- [Yiming Xiang and coauthors prove eBPF compiler passes correct in Lean 4](https://leanweekly.news/2026-12-22/#2026-12-22-yiming-xiang-and-coauthors-prove-ebpf-compiler-passes-correct-in): Verification, 2026-12-20
-- [Tian publishes Lean framework for proving universally composable security in MPC inference](https://leanweekly.news/2026-12-22/#2026-12-22-tian-publishes-lean-framework-for-proving-universally-composable): Verification, 2026-12-22
-- [Cong Li and coauthors' prover, revive, verifies LLVM's aggressive -O3 optimizations](https://leanweekly.news/2026-12-22/#2026-12-22-cong-li-and-coauthors-prover-revive-verifies-llvm-s-aggressive-o): Verification, 2026-12-18
-- [Shreyas Srinivas releases LeanVHDL, which embeds and simulates VHDL in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-shreyas-srinivas-releases-leanvhdl-which-embeds-and-simulates-vh): Verification, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 
@@ -151,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 26, 2026](https://leanweekly.news/2026-12-26/items.md)
 - [Published Dec 25, 2026](https://leanweekly.news/2026-12-25/items.md)
 - [Published Dec 24, 2026](https://leanweekly.news/2026-12-24/items.md)
 - [Published Dec 23, 2026](https://leanweekly.news/2026-12-23/items.md)

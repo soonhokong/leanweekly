@@ -30,8 +30,36 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 2</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 245 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 2</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 248 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-22-kim-morrison-s-asm-extern-replaces-lean-functions-with-verified">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-22">Dec 22</time><button class="copy" type="button" hidden data-link="../../../../2026-12-22/#2026-12-22-kim-morrison-s-asm-extern-replaces-lean-functions-with-verified" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Kim Morrison's asm_extern replaces Lean functions with verified x86-64 assembly</h2>
+    <p class="card-text">Lean's @[extern] replaces a definition's compiled code with a call to a foreign symbol, without checking that the two agree. With <a class="inl" href="https://github.com/kim-em/asm_extern" rel="noopener">asm_extern</a>, Lean requires a proof, in Kraken's semantic model, that the x86-64 assembly computes the Lean definition, a requirement <a class="inl" href="https://kim-em.github.io/asm_extern/" rel="noopener">the manual</a> says can constrain AI agents writing the proof or the assembly.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/kim-em/asm_extern" rel="noopener">kim-em/asm_extern</a><span class="dot" aria-hidden="true">·</span><a href="https://kim-em.github.io/asm_extern/" rel="noopener">kim-em.github.io</a></p>
+  </div>
+</article>
+<article class="card c-verification" id="2026-12-22-levant-labs-analoglean-turns-analog-circuit-netlists-into-machin">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-22">Dec 22</time><button class="copy" type="button" hidden data-link="../../../../2026-12-22/#2026-12-22-levant-labs-analoglean-turns-analog-circuit-netlists-into-machin" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Levant Labs' AnalogLean turns analog circuit netlists into machine-checked Lean theorems</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/levantlabs/analoglean" rel="noopener">AnalogLean</a> takes a SPICE netlist and ranges of process, supply and temperature, searches for a proof that the circuit meets its specification at every point, and has Lean check it. Examples include an OTA's loop gain of at least 100 on fitted Sky130 devices and a Miller buffer's phase margin of at least 30°.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/levantlabs/analoglean" rel="noopener">levantlabs/analoglean</a></p>
+  </div>
+</article>
+<article class="card c-verification" id="2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-21">Dec 21</time><button class="copy" type="button" hidden data-link="../../../../2026-12-22/#2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">KiroLean's coding agents model agent harnesses in Lean and prove contracts</h2>
+    <p class="card-text">Yaroslav Kharkov, Ferhat Erata, Behrooz Omidvar-Tehrani, and Rajdeep Mukherjee applied <a class="inl" href="https://arxiv.org/abs/2612.33911" rel="noopener">KiroLean</a>, using Kiro CLI with Claude, to open-source KiroCrew, whose harness manages context, memory, and tools. The coding agents replayed Lean-found counterexamples against the Python implementation, and across 39 target contracts the analysis yielded six reproduced findings and two merged fixes.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/9307039c027cf4b2-480.webp" srcset="../../../../assets/img/9307039c027cf4b2-480.webp 480w, ../../../../assets/img/9307039c027cf4b2-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.33911" rel="noopener">arXiv:2612.33911</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.33911.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-22-leonardo-hernandez-cano-and-coauthors-develop-a-compiler-for-kv">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -232,36 +260,6 @@
     <h2 class="card-title">Lachesis uses Lean 4 to prove GPU kernels, including FlashAttention-4, safe</h2>
     <p class="card-text"><a class="inl" href="https://github.com/builtin-pb/Lachesis" rel="noopener">Lachesis</a> formally models PTX, the language every NVIDIA GPU kernel compiles to, and proves that the PTX of five production kernels never races on memory, does anything PTX leaves undefined, or hangs. For several, including FlashAttention-4 and NVIDIA TransformerEngine's FusedAdam optimizer, every output also stays within a proven error bound of the exact result.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/builtin-pb/Lachesis" rel="noopener">builtin-pb/Lachesis</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-heidi-howard-et-al-verify-microsoft-s-ccf-in-lean-with-ai-agents">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-15">Dec 15</time><button class="copy" type="button" hidden data-link="../../../../2026-12-16/#2026-12-16-heidi-howard-et-al-verify-microsoft-s-ccf-in-lean-with-ai-agents" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Heidi Howard et al. verify Microsoft's CCF in Lean with AI agents</h2>
-    <p class="card-text">AI coding agents proved 69 safety and liveness-style properties of Lean models of the <a class="inl" href="https://github.com/microsoft/CCF" rel="noopener">Confidential Consortium Framework</a>'s protocols, and trace validation checks the C++ production code's traces against the models in continuous integration. Proofs take a couple of hours to generate and minutes to repair; the effort uncovered seven implementation bugs earlier verification missed.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/be6b47c6076677ac-480.webp" srcset="../../../../assets/img/be6b47c6076677ac-480.webp 480w, ../../../../assets/img/be6b47c6076677ac-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.24719" rel="noopener">arXiv:2612.24719</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.24719.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/microsoft/CCF" rel="noopener">microsoft/CCF</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-14">Dec 14</time><button class="copy" type="button" hidden data-link="../../../../2026-12-16/#2026-12-16-tilecert-a-lean-4-tool-finds-memory-layout-bugs-in-gpu-kernels" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">TileCert, a Lean 4 tool, finds memory layout bugs in GPU kernels</h2>
-    <p class="card-text"><a class="inl" href="https://djsaunde.github.io/tilecert.html" rel="noopener">TileCert</a> verifies memory layouts and global memory coalescing in NVIDIA PTX, AMD AMDGPU assembly, and Triton IR, and can export its findings as Lean theorems, recheckable without trusting TileCert's checking logic. Audits of open source kernel repos led to 45 upstream PRs (5 merged), including a 1.38x flash attention speedup in llama.cpp.</p>
-    <figure class="media"><img src="../../../../assets/img/b7fe9675eb32d4fe-480.webp" srcset="../../../../assets/img/b7fe9675eb32d4fe-480.webp 480w, ../../../../assets/img/b7fe9675eb32d4fe-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: djsaunde.github.io</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://djsaunde.github.io/tilecert.html" rel="noopener">djsaunde.github.io</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-16-pace-paper-proves-its-reference-resolution-protocols-correct-in">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-14">Dec 14</time><button class="copy" type="button" hidden data-link="../../../../2026-12-16/#2026-12-16-pace-paper-proves-its-reference-resolution-protocols-correct-in" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">PACE paper proves its reference-resolution protocols correct in Lean 4</h2>
-    <p class="card-text">Emaan Atique, Michael Noguera, Aishwarya Ganesan, and Ramnatthan Alagappan propose <a class="inl" href="https://arxiv.org/abs/2612.23372" rel="noopener">PACE</a>, which reduces latency in object-store-backed systems by publishing metadata references before their target data is durable. <a class="inl" href="https://paperswithlean.com/paper/2612.23372.html" rel="noopener">Lean 4 proofs</a> show that SRef and Q-SRef, its protocols for resolving the resulting dangling references, satisfy the paper's stability and correctness conditions.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/a354402576c3e53b-480.webp" srcset="../../../../assets/img/a354402576c3e53b-480.webp 480w, ../../../../assets/img/a354402576c3e53b-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.23372" rel="noopener">arXiv:2612.23372</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.23372.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>
