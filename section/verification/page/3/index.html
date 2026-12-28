@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 3</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 248 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 3</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 249 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-16">Dec 16</time><button class="copy" type="button" hidden data-link="../../../../2026-12-16/#2026-12-16-lachesis-uses-lean-4-to-prove-gpu-kernels-including-flashattenti" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lachesis uses Lean 4 to prove GPU kernels, including FlashAttention-4, safe</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/builtin-pb/Lachesis" rel="noopener">Lachesis</a> formally models PTX, the language every NVIDIA GPU kernel compiles to, and proves that the PTX of five production kernels never races on memory, does anything PTX leaves undefined, or hangs. For several, including FlashAttention-4 and NVIDIA TransformerEngine's FusedAdam optimizer, every output also stays within a proven error bound of the exact result.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/builtin-pb/Lachesis" rel="noopener">builtin-pb/Lachesis</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-16-heidi-howard-et-al-verify-microsoft-s-ccf-in-lean-with-ai-agents">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -252,15 +261,6 @@
     <p class="card-text"><a class="inl" href="https://x.com/kw_udon_/status/2131009787458650302" rel="noopener">Announced on X</a> by Keiichi Watanabe, <a class="inl" href="https://github.com/google/lean-virtio" rel="noopener">the project</a> formalizes VIRTIO 1.4, a standard for virtual machine I/O, as Lean 4 specifications with one-to-one mirrored proofs and concrete examples. It also ships an executable test oracle compiled directly from the specification, so real VMMs and device implementations can be audited offline.</p>
     <figure class="media"><img src="../../../../assets/img/c434e75f5a900711-480.webp" srcset="../../../../assets/img/c434e75f5a900711-480.webp 480w, ../../../../assets/img/c434e75f5a900711-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="683" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: x.com/kw_udon_</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/google/lean-virtio" rel="noopener">google/lean-virtio</a><span class="dot" aria-hidden="true">·</span><a href="https://x.com/kw_udon_/status/2131009787458650302" rel="noopener">@kw_udon_ on X</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-12-ruben-de-groot-uses-lean-to-check-cross-references-in-dutch-law">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-12">Dec 12</time><button class="copy" type="button" hidden data-link="../../../../2026-12-12/#2026-12-12-ruben-de-groot-uses-lean-to-check-cross-references-in-dutch-law" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Ruben de Groot uses Lean to check cross-references in Dutch law</h2>
-    <p class="card-text">The <a class="inl" href="https://github.com/degrootruben/lean-dutch-law" rel="noopener">lean-dutch-law repository</a> turns Dutch national regelingen in force on December 9, 2026, into Lean 4 data; the Lean kernel checks about 581,000 tagged cross-references in 22,377 regelingen and lists the 1,079 that point nowhere. The README states that the project is not an official version of Dutch law.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/degrootruben/lean-dutch-law" rel="noopener">degrootruben/lean-dutch-law</a></p>
   </div>
 </article>
 </div>

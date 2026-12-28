@@ -4,6 +4,9 @@
 
 ## Latest items
 
+- [peregrine-project publishes Hydropus, a verified compiler for Lean 4](https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea): Verification, 2026-12-27
+- [Distillery, from leanprover, automates specification abstraction for Lean](https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f): Lean core, 2026-12-27
+- [Michael Eaton adds Diesis Largo, a C# checker with a consistency proof](https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p): Lean core, 2026-12-27
 - [Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof](https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving): Verification, 2026-12-22
 - [eunomia-bpf publishes rupti, a Lean-verified Rust GPU profiler replacing NVIDIA CUPTI](https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re): Verification, 2026-12-26
 - [Janaka's anicut compiles formally verified Lean 4 backends to Rust](https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru): Verification, 2026-12-26
@@ -101,9 +104,6 @@
 - [Levant Labs' AnalogLean turns analog circuit netlists into machine-checked Lean theorems](https://leanweekly.news/2026-12-22/#2026-12-22-levant-labs-analoglean-turns-analog-circuit-netlists-into-machin): Verification, 2026-12-22
 - [KiroLean's coding agents model agent harnesses in Lean and prove contracts](https://leanweekly.news/2026-12-22/#2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove): Verification, 2026-12-21
 - [Leonardo Hernandez Cano and coauthors develop a compiler for KV cache reuse](https://leanweekly.news/2026-12-22/#2026-12-22-leonardo-hernandez-cano-and-coauthors-develop-a-compiler-for-kv): Verification, 2026-12-17
-- [ISAKit compiles official instruction set architecture specifications into Lean, SMT-LIB, and C](https://leanweekly.news/2026-12-22/#2026-12-22-isakit-compiles-official-instruction-set-architecture-specificat): Verification, 2026-12-22
-- [Researchers co-develop a QR solver and its Lean-verified error bound with AI](https://leanweekly.news/2026-12-22/#2026-12-22-researchers-co-develop-a-qr-solver-and-its-lean-verified-error-b): Verification, 2026-12-19
-- [Rabimba Karanjai and coauthors prove OAuth repair for AI agents in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-rabimba-karanjai-and-coauthors-prove-oauth-repair-for-ai-agents): Verification, 2026-12-20
 
 ## Weeks (Friday to Thursday)
 
@@ -151,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 27, 2026](https://leanweekly.news/2026-12-27/items.md)
 - [Published Dec 26, 2026](https://leanweekly.news/2026-12-26/items.md)
 - [Published Dec 25, 2026](https://leanweekly.news/2026-12-25/items.md)
 - [Published Dec 24, 2026](https://leanweekly.news/2026-12-24/items.md)

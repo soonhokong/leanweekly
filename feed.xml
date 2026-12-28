@@ -6,7 +6,31 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>peregrine-project publishes Hydropus, a verified compiler for Lean 4</title>
+<link>https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/peregrine-project/hydropus" rel="noopener"&gt;Hydropus&lt;/a&gt; targets the LLVM dialect of VeIR, a formalisation of MLIR in Lean, from which LLVM produces machine code. A Lean theorem states that if a checked program has a value and its run handles fewer than 2³² references, the module returns that value and frees its memory, or the model of the run fails.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/peregrine-project/hydropus"&gt;peregrine-project/hydropus&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Distillery, from leanprover, automates specification abstraction for Lean</title>
+<link>https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<category>Lean core</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/leanprover/distillery" rel="noopener"&gt;Distillery&lt;/a&gt; turns a concrete program into a simpler abstract program and proves that the concrete program refines it, so properties proved of the abstract program also hold for the concrete one. It builds on Lean's vcgen tactic and generalizes AutoCorres2; a demo chains refinements from x86-64 machine code to a program over arrays.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/distillery"&gt;leanprover/distillery&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Michael Eaton adds Diesis Largo, a C# checker with a consistency proof</title>
+<link>https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<category>Lean core</category>
+<description>&lt;p&gt;The &lt;a class="inl" href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener"&gt;Lean Kernel Arena entry&lt;/a&gt; uses &lt;a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener"&gt;con-leche&lt;/a&gt;'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the &lt;a class="inl" href="https://github.com/michaelreaton/Diesis" rel="noopener"&gt;Diesis kernel&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arena.lean-lang.org/checker/diesis-largo/"&gt;arena.lean-lang.org&lt;/a&gt;, &lt;a href="https://github.com/leanprover/lean-kernel-arena/pull/626"&gt;lean-kernel-arena#626&lt;/a&gt;, &lt;a href="https://github.com/michaelreaton/Diesis"&gt;michaelreaton/Diesis&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof</title>
 <link>https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving</link>
@@ -382,30 +406,6 @@
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;Terence Tao and Alex Kontorovich co-organized PNT+, which developed formalizations of different versions of the prime number theorem; Kim Morrison led &lt;a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661" rel="noopener"&gt;the move&lt;/a&gt;. Further development should happen in &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and in &lt;a class="inl" href="https://taucetiproject.github.io/TauCeti/" rel="noopener"&gt;Tau Ceti&lt;/a&gt; (part of the Formal Commons project), and projects depending on the PNT+ repository should update lakefile.toml to point to them.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Claude Code formalizes every numbered theorem of Claude E. Shannon's 1948 paper</title>
-<link>https://leanweekly.news/2026-12-23/#2026-12-23-claude-code-formalizes-every-numbered-theorem-of-claude-e-shanno</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-claude-code-formalizes-every-numbered-theorem-of-claude-e-shanno</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Written in Lean 4 at the request of The-Anh Vu-Le, &lt;a class="inl" href="https://github.com/vltanh/lean4-shannon1948" rel="noopener"&gt;the formalization&lt;/a&gt; also proves the literature results its proofs use, with the general theory in two packages, MarkovChains and InformationTheory. Claims false as printed are proved in the closest correct form, with counterexamples to the printed versions where the difference is of substance.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/vltanh/lean4-shannon1948"&gt;vltanh/lean4-shannon1948&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000100&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Daniel Kmita and Carlos Lizama formalize invariant subspace theorems for hyponormal operators</title>
-<link>https://leanweekly.news/2026-12-23/#2026-12-23-daniel-kmita-and-carlos-lizama-formalize-invariant-subspace-theo</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-daniel-kmita-and-carlos-lizama-formalize-invariant-subspace-theo</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Of the three theorems proved in Lean, the main one states that every bounded hyponormal operator on an infinite-dimensional complex Hilbert space has a nonzero proper closed invariant subspace; another yields a nontrivial hyperinvariant subspace under rational cyclicity or a rank-one self-commutator. OpenAI's ChatGPT contributed to the mathematics and generated &lt;a class="inl" href="https://github.com/CarlosLizamaChile/hyponormal-lean-palomar" rel="noopener"&gt;the formalization&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000161&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/CarlosLizamaChile/hyponormal-lean-palomar"&gt;CarlosLizamaChile/hyponormal-lean-palomar&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Erik D. Demaine and Stefan Langerman prove and formalize single-polyomino tiling undecidability</title>
-<link>https://leanweekly.news/2026-12-23/#2026-12-23-erik-d-demaine-and-stefan-langerman-prove-and-formalize-single-p</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-erik-d-demaine-and-stefan-langerman-prove-and-formalize-single-p</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Deciding whether a single (possibly disconnected) polyomino tiles the plane is co-RE-complete, hence undecidable; one such polyomino tiles yet admits no periodic tiling. AI was used heavily to find and formalize &lt;a class="inl" href="https://arxiv.org/abs/2612.35666" rel="noopener"&gt;the proof&lt;/a&gt;, and &lt;a class="inl" href="https://paperswithlean.com/paper/2612.35666.html" rel="noopener"&gt;audits&lt;/a&gt; confirm &lt;a class="inl" href="https://github.com/slef/one-tile-paper" rel="noopener"&gt;the complete Lean formalization&lt;/a&gt; has no unfinished proofs and uses only Lean's three standard axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/slef/one-tile-paper"&gt;slef/one-tile-paper&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.35666"&gt;arXiv:2612.35666&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.35666.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
