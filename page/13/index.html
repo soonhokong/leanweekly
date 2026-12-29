@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 13</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-09-chunhui-shi-checks-authorization-policy-compilation-across-data">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-09">Dec 9</time><button class="copy" type="button" hidden data-link="../../2026-12-09/#2026-12-09-chunhui-shi-checks-authorization-policy-compilation-across-data" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Chunhui Shi checks authorization policy compilation across data platforms with Lean</h2>
+    <p class="card-text">Chunhui Shi's <a class="inl" href="https://arxiv.org/abs/2612.14398" rel="noopener">4BAC</a> uses Lean-verified checkers that re-derive Cedar policy decisions and prove that translated authorization models for Apache Ranger, PostgreSQL, Snowflake, and Unity Catalog preserve them. Ranger agreed with the expected decisions on all 122,880 generated requests, and a fault study rejected all 157 injected faulty artifacts.</p>
+    <figure class="media media-paper"><img src="../../assets/img/39b7b7acdd1c7de8-480.webp" srcset="../../assets/img/39b7b7acdd1c7de8-480.webp 480w, ../../assets/img/39b7b7acdd1c7de8-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.14398" rel="noopener">arXiv:2612.14398</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.14398.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -244,16 +254,6 @@
     <h2 class="card-title">Olaoluwa Osuntokun publishes Lean proofs for a 384-bit analogue of Bitcoin's secp256k1</h2>
     <p class="card-text">The Lean 4 proofs show the curve has a prime number of points and that field and scalar limb code extracted from the repository's Go implementation returns the right residues. SEC 2 never defined a <a class="inl" href="https://github.com/Roasbeef/secp384k1" rel="noopener">secp384k1</a>; the curve keeps the cheap endomorphism libsecp256k1 uses for its GLV speedup but has had no outside review.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/Roasbeef/secp384k1" rel="noopener">Roasbeef/secp384k1</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-08-lei-yang-and-coauthors-present-dgptype-a-lean-verified-statistic">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-04">Dec 4</time><button class="copy" type="button" hidden data-link="../../2026-12-08/#2026-12-08-lei-yang-and-coauthors-present-dgptype-a-lean-verified-statistic" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Lei Yang and coauthors present DGPType, a Lean-verified statistical assumption checker</h2>
-    <p class="card-text">Users write data-generating processes and contracts, such as independence or moment bounds, in Python; a <a class="inl" href="https://arxiv.org/abs/2612.06863" rel="noopener">Lean 4 checker</a> compiled to a native binary returns CERTIFIED, REFUTED or UNKNOWN. Its CERTIFIED and REFUTED answers are proved correct against a <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> measure-theoretic semantics, and the checker decides 245 of the 354 well-formed benchmark queries.</p>
-    <figure class="media media-paper"><img src="../../assets/img/804949681f098ef2-480.webp" srcset="../../assets/img/804949681f098ef2-480.webp 480w, ../../assets/img/804949681f098ef2-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.06863" rel="noopener">arXiv:2612.06863</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.06863.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

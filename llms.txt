@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn](https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland): AI and formalization, 2026-12-29
 - [Amla Labs publishes Fictionet, a Rust TCP/IP stack proved to follow RFCs](https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll): Verification, 2026-12-29
 - [Yufan Luo proves Galois lifting theorem; AI-assisted Lean formalization covers one case](https://leanweekly.news/2026-12-29/#2026-12-29-yufan-luo-proves-galois-lifting-theorem-ai-assisted-lean-formali): AI and formalization, 2026-12-28
 - [Four researchers use Lean to settle Knuth's conjecture on counting modulo 3](https://leanweekly.news/2026-12-29/#2026-12-29-four-researchers-use-lean-to-settle-knuth-s-conjecture-on-counti): AI and formalization, 2026-12-28
@@ -103,7 +104,6 @@
 - [Keshav Srinivasan answers Yates's Problem negatively, with a Lean formalization](https://leanweekly.news/2026-12-22/#2026-12-22-keshav-srinivasan-answers-yates-s-problem-negatively-with-a-lean): AI and formalization, 2026-12-18
 - [OpenAI Codex proves Erdős problem 509 in Lean under Sepehr Karimi's direction](https://leanweekly.news/2026-12-22/#2026-12-22-openai-codex-proves-erd-s-problem-509-in-lean-under-sepehr-karim): AI and formalization, 2026-12-20
 - [Toru Tanaka's AI-assisted Lean proof resolves an open FIFO queue problem](https://leanweekly.news/2026-12-22/#2026-12-22-toru-tanaka-s-ai-assisted-lean-proof-resolves-an-open-fifo-queue): AI and formalization, 2026-12-20
-- [Gabriel Dahia formalizes the exponential induced Ramsey bound conjectured by Erdős](https://leanweekly.news/2026-12-22/#2026-12-22-gabriel-dahia-formalizes-the-exponential-induced-ramsey-bound-co): AI and formalization, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 

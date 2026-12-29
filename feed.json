@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland",
+   "title": "Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn",
+   "content_html": "<p>The proofs (<a class=\"inl\" href=\"https://math.mit.edu/~drew/gln/\" rel=\"noopener\">constantterm/gln</a>, 18,164,373 lines) have passed 5 of 8 checks against their author's challenge file, with one still running, two giving no verdict and none rejecting them. The checks do not answer whether that file's statements say what their names suggest: it defines everything they use on top of <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, in 37,779 lines.</p><p>Sources: <a href=\"https://math.mit.edu/~drew/gln/\">math.mit.edu</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "langlands",
+    "proof checking",
+    "formalization"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll",
    "url": "https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll",
    "title": "Amla Labs publishes Fictionet, a Rust TCP/IP stack proved to follow RFCs",
@@ -640,19 +653,6 @@
     "number theory",
     "ai formalization",
     "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-thomas-beretti-arnulf-jentzen-benno-kuckuck-prove-lyapunov-s-189",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-thomas-beretti-arnulf-jentzen-benno-kuckuck-prove-lyapunov-s-189",
-   "title": "Thomas Beretti, Arnulf Jentzen, Benno Kuckuck prove Lyapunov's 1892 conjecture in Lean",
-   "content_html": "<p>The converse Lagrange-Dirichlet conjecture asks whether, for analytic kinetic metrics and potentials, Lyapunov stability of an equilibrium implies a strict local minimum of the potential energy; <a class=\"inl\" href=\"https://arxiv.org/abs/2612.37970\" rel=\"noopener\">the paper</a> proves it in wider generality. Every theorem, lemma and example is <a class=\"inl\" href=\"https://github.com/formalmaths/lagrange-dirichlet-converse\" rel=\"noopener\">formalized in Lean 4</a>, with a paper-to-Lean index and <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> as the sole direct dependency.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.37970\">arXiv:2612.37970</a>, <a href=\"https://github.com/formalmaths/lagrange-dirichlet-converse\">formalmaths/lagrange-dirichlet-converse</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "formalization",
-    "mathlib",
-    "dynamical systems"
    ]
   }
  ]

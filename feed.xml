@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn</title>
+<link>https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The proofs (&lt;a class="inl" href="https://math.mit.edu/~drew/gln/" rel="noopener"&gt;constantterm/gln&lt;/a&gt;, 18,164,373 lines) have passed 5 of 8 checks against their author's challenge file, with one still running, two giving no verdict and none rejecting them. The checks do not answer whether that file's statements say what their names suggest: it defines everything they use on top of &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;, in 37,779 lines.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://math.mit.edu/~drew/gln/"&gt;math.mit.edu&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Amla Labs publishes Fictionet, a Rust TCP/IP stack proved to follow RFCs</title>
 <link>https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll</guid>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The complete Lean 4 and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; proof of Matveev's theorem (2000), an explicit lower bound for linear forms in logarithms of algebraic numbers, was written largely autonomously and assumes nothing beyond Lean's three standard axioms. &lt;a class="inl" href="https://github.com/jcobosmeta/lean-matveev-theorem" rel="noopener"&gt;The repository&lt;/a&gt; also proves Baker's theorem and the Baker–Wüstholz bound; no priority over other formalizations is claimed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000059&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/jcobosmeta/lean-matveev-theorem"&gt;jcobosmeta/lean-matveev-theorem&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Thomas Beretti, Arnulf Jentzen, Benno Kuckuck prove Lyapunov's 1892 conjecture in Lean</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-thomas-beretti-arnulf-jentzen-benno-kuckuck-prove-lyapunov-s-189</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-thomas-beretti-arnulf-jentzen-benno-kuckuck-prove-lyapunov-s-189</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The converse Lagrange-Dirichlet conjecture asks whether, for analytic kinetic metrics and potentials, Lyapunov stability of an equilibrium implies a strict local minimum of the potential energy; &lt;a class="inl" href="https://arxiv.org/abs/2612.37970" rel="noopener"&gt;the paper&lt;/a&gt; proves it in wider generality. Every theorem, lemma and example is &lt;a class="inl" href="https://github.com/formalmaths/lagrange-dirichlet-converse" rel="noopener"&gt;formalized in Lean 4&lt;/a&gt;, with a paper-to-Lean index and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; as the sole direct dependency.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.37970"&gt;arXiv:2612.37970&lt;/a&gt;, &lt;a href="https://github.com/formalmaths/lagrange-dirichlet-converse"&gt;formalmaths/lagrange-dirichlet-converse&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
