@@ -230,3 +230,44 @@ mark { background: var(--mark); color: inherit; padding: 0 1px; }
 @media (prefers-reduced-motion: reduce) {
   .card.fresh, .card:target { animation: none; }
 }
+
+/* stat/: news items per month (lw/assets/stat.js, D3). */
+.stat { margin: 0; padding: 16px 18px 10px; border-bottom: 1px solid var(--rule); }
+.stat-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 10px; padding: 0; list-style: none;
+  font: 400 13px/1.4 var(--sans); color: var(--graphite); }
+.stat-legend .sw { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px;
+  background: var(--k); }
+.stat-legend a:hover { color: var(--ink); text-decoration: underline; }
+#stat-chart { min-height: 240px; }
+#stat-chart svg { display: block; width: 100%; height: auto; font: 400 11px var(--sans); }
+#stat-chart .s-ai rect { fill: var(--k-ai); }
+#stat-chart .s-verification rect { fill: var(--k-verification); }
+#stat-chart .s-lean-core rect { fill: var(--k-lean-core); }
+#stat-chart .s-papers rect { fill: var(--k-papers); }
+.stat-grid line { stroke: var(--rule); }
+.stat-grid text, .stat-axis text { fill: var(--graphite); }
+.stat-axis text { text-anchor: middle; }
+.stat-axis line { stroke: var(--graphite); }
+.stat-year { font-weight: 600; }
+.stat-total { fill: var(--ink); font-weight: 600; text-anchor: middle; }
+.stat-hit { fill: transparent; }
+.stat-hit:hover { fill: var(--wash); }
+.stat-readout { min-height: 1.5em; margin: 6px 0 0; font: 400 14px/1.5 var(--sans); color: var(--graphite); }
+.stat-numbers { padding: 16px 18px 24px; overflow-x: auto; }
+.stat-table { width: 100%; border-collapse: collapse;
+  font: 400 14px/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.stat-table caption { margin-bottom: 8px; text-align: left; font: 650 18px/1.25 var(--serif); }
+.stat-table th, .stat-table td { padding: 5px 0 5px 10px; text-align: right; border-bottom: 1px solid var(--rule); }
+.stat-table th:first-child, .stat-table td:first-child { padding-left: 0; text-align: left; }
+.stat-table thead th { font-weight: 600; color: var(--graphite); vertical-align: bottom; }
+.stat-table tbody th { font-weight: 400; white-space: nowrap; }
+.stat-table .m-short { display: none; }
+.stat-table tfoot th, .stat-table tfoot td { font-weight: 650; border-bottom: 0; }
+@media (max-width: 560px) {
+  .stat { padding: 14px 14px 8px; }
+  .stat-numbers { padding: 14px 14px 20px; }
+  .stat-table { font-size: 12.5px; }
+  .stat-table th, .stat-table td { padding-left: 6px; }
+  .stat-table .m-long { display: none; }
+  .stat-table .m-short { display: inline; }
+}
