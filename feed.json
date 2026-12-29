@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
+   "url": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
+   "title": "Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.43062\" rel=\"noopener\">The paper's</a> first example, an endomorphism of the second Weyl algebra, is proven nonbijective in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> using <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.43062.html\" rel=\"noopener\">AI-written code</a>, refuting the conjecture's claim that every endomorphism of the Weyl algebra is bijective. A second example, defined over the rationals, also disproves the Poisson and Jacobian conjectures PC_2 and JC_4.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.43062\">arXiv:2612.43062</a>, <a href=\"https://paperswithlean.com/paper/2612.43062.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-26T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "dixmier conjecture",
+    "mathlib",
+    "ai"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea",
    "url": "https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea",
    "title": "peregrine-project publishes Hydropus, a verified compiler for Lean 4",
@@ -640,19 +653,6 @@
     "o-minimality",
     "mathlib",
     "ai-assisted proofs"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c",
-   "title": "PNT+ archived after all its material moved into Mathlib and Tau Ceti",
-   "content_html": "<p>Terence Tao and Alex Kontorovich co-organized PNT+, which developed formalizations of different versions of the prime number theorem; Kim Morrison led <a class=\"inl\" href=\"https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661\" rel=\"noopener\">the move</a>. Further development should happen in <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and in <a class=\"inl\" href=\"https://taucetiproject.github.io/TauCeti/\" rel=\"noopener\">Tau Ceti</a> (part of the Formal Commons project), and projects depending on the PNT+ repository should update lakefile.toml to point to them.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661\">leanprover.zulipchat.com</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "prime number theorem",
-    "mathlib",
-    "tau ceti"
    ]
   }
  ]

@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample](https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm): AI and formalization, 2026-12-26
 - [peregrine-project publishes Hydropus, a verified compiler for Lean 4](https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea): Verification, 2026-12-27
 - [Distillery, from leanprover, automates specification abstraction for Lean](https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f): Lean core, 2026-12-27
 - [Michael Eaton adds Diesis Largo, a C# checker with a consistency proof](https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p): Lean core, 2026-12-27
@@ -103,7 +104,6 @@
 - [Kim Morrison's asm_extern replaces Lean functions with verified x86-64 assembly](https://leanweekly.news/2026-12-22/#2026-12-22-kim-morrison-s-asm-extern-replaces-lean-functions-with-verified): Verification, 2026-12-22
 - [Levant Labs' AnalogLean turns analog circuit netlists into machine-checked Lean theorems](https://leanweekly.news/2026-12-22/#2026-12-22-levant-labs-analoglean-turns-analog-circuit-netlists-into-machin): Verification, 2026-12-22
 - [KiroLean's coding agents model agent harnesses in Lean and prove contracts](https://leanweekly.news/2026-12-22/#2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove): Verification, 2026-12-21
-- [Leonardo Hernandez Cano and coauthors develop a compiler for KV cache reuse](https://leanweekly.news/2026-12-22/#2026-12-22-leonardo-hernandez-cano-and-coauthors-develop-a-compiler-for-kv): Verification, 2026-12-17
 
 ## Weeks (Friday to Thursday)
 
@@ -151,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 28, 2026](https://leanweekly.news/2026-12-28/items.md)
 - [Published Dec 27, 2026](https://leanweekly.news/2026-12-27/items.md)
 - [Published Dec 26, 2026](https://leanweekly.news/2026-12-26/items.md)
 - [Published Dec 25, 2026](https://leanweekly.news/2026-12-25/items.md)

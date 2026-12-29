@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample</title>
+<link>https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.43062" rel="noopener"&gt;The paper's&lt;/a&gt; first example, an endomorphism of the second Weyl algebra, is proven nonbijective in Lean 4 with &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; using &lt;a class="inl" href="https://paperswithlean.com/paper/2612.43062.html" rel="noopener"&gt;AI-written code&lt;/a&gt;, refuting the conjecture's claim that every endomorphism of the Weyl algebra is bijective. A second example, defined over the rationals, also disproves the Poisson and Jacobian conjectures PC_2 and JC_4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.43062"&gt;arXiv:2612.43062&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.43062.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>peregrine-project publishes Hydropus, a verified compiler for Lean 4</title>
 <link>https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/archernikov/abel-formalization" rel="noopener"&gt;The Mathlib-only project&lt;/a&gt; formalizes a private manuscript's new proof, obtained using GPT6 Astra. &lt;a class="inl" href="https://arxiv.org/abs/2612.33644" rel="noopener"&gt;The accompanying arXiv paper&lt;/a&gt; by Artem Chernikov, Elliot Kaplan and Adele Padgett shows that expanding the real field by restricted analytic functions and an Abel function, whose inverse eventually exceeds every iterate of the exponential, gives an o-minimal structure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/archernikov/abel-formalization"&gt;archernikov/abel-formalization&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.33644"&gt;arXiv:2612.33644&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.33644.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>PNT+ archived after all its material moved into Mathlib and Tau Ceti</title>
-<link>https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Terence Tao and Alex Kontorovich co-organized PNT+, which developed formalizations of different versions of the prime number theorem; Kim Morrison led &lt;a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661" rel="noopener"&gt;the move&lt;/a&gt;. Further development should happen in &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and in &lt;a class="inl" href="https://taucetiproject.github.io/TauCeti/" rel="noopener"&gt;Tau Ceti&lt;/a&gt; (part of the Formal Commons project), and projects depending on the PNT+ repository should update lakefile.toml to point to them.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/113486-General-announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/with/653939661"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
