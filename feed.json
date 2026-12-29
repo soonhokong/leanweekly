@@ -6,6 +6,253 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll",
+   "title": "Amla Labs publishes Fictionet, a Rust TCP/IP stack proved to follow RFCs",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/amlalabs/fictionet-sdk\" rel=\"noopener\">Fictionet</a> runs inside a program, provides TCP and UDP sockets, is no_std and does no I/O of its own. Its Rust code is translated to Lean 4, where a theorem says the stack's behavior, for any incoming packets and program calls, is allowed by the RFCs of its four layers, apart from listed departures.</p><p>Sources: <a href=\"https://github.com/amlalabs/fictionet-sdk\">amlalabs/fictionet-sdk</a>, <a href=\"https://reservoir.lean-lang.org/@amlalabs/fictionet\">reservoir.lean-lang.org</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "Verification",
+    "rust",
+    "networking",
+    "rfc"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-yufan-luo-proves-galois-lifting-theorem-ai-assisted-lean-formali",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-yufan-luo-proves-galois-lifting-theorem-ai-assisted-lean-formali",
+   "title": "Yufan Luo proves Galois lifting theorem; AI-assisted Lean formalization covers one case",
+   "content_html": "<p>Every continuous mod p Galois representation of a global field lifts to characteristic zero, unramified outside a finite set of primes. With AI model assistance, the case where the field's characteristic is not p was formalized in Lean 4; <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.44356.html\" rel=\"noopener\">the formalization</a> is sorry-free and depends only on standard axioms (Classical.choice, propext, Quot.sound).</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44356\">arXiv:2612.44356</a>, <a href=\"https://paperswithlean.com/paper/2612.44356.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "number-theory",
+    "galois-representations",
+    "ai-assisted"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-four-researchers-use-lean-to-settle-knuth-s-conjecture-on-counti",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-four-researchers-use-lean-to-settle-knuth-s-conjecture-on-counti",
+   "title": "Four researchers use Lean to settle Knuth's conjecture on counting modulo 3",
+   "content_html": "<p>Nikolai Chukhin, Alexander Golovnev, Arist Kojevnikov and Alexander S. Kulikov determine the exact number of binary gates needed to count modulo 3, where Stockmeyer's 1977 lower bound had stood for nearly fifty years. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.45030\" rel=\"noopener\">A self-contained proof</a> gives a lower bound, and <a class=\"inl\" href=\"https://github.com/aristk/knuth-conjecture\" rel=\"noopener\">a Lean-verified refinement</a> closes the gap to the value Knuth conjectured in 2015.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.45030\">arXiv:2612.45030</a>, <a href=\"https://github.com/aristk/knuth-conjecture\">aristk/knuth-conjecture</a>, <a href=\"https://paperswithlean.com/paper/2612.45030.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "circuit complexity",
+    "lower bounds",
+    "knuth"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-philipp-hungerl-nder-proves-a-crossing-lemma-with-constant-2-27",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-philipp-hungerl-nder-proves-a-crossing-lemma-with-constant-2-27",
+   "title": "Philipp Hungerländer proves a crossing lemma with constant 2/27 in Lean 4",
+   "content_html": "<p>The crossing lemma, a lower bound on crossings in drawings of a graph, holds with every constant below 2/27 (1/13.5) for graphs with enough edges per vertex; the best earlier constants were 1/27.3 and 1/26.42. Anthropic's Claude Opus 5.6 developed most of <a class=\"inl\" href=\"https://arxiv.org/abs/2612.44886\" rel=\"noopener\">the arguments</a> and wrote <a class=\"inl\" href=\"https://github.com/philipphungerlaender-coder/crossing-lemma\" rel=\"noopener\">the new Lean code</a>, building on OpenAI's formal proofs.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44886\">arXiv:2612.44886</a>, <a href=\"https://github.com/philipphungerlaender-coder/crossing-lemma\">philipphungerlaender-coder/crossing-lemma</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "combinatorics",
+    "crossing lemma",
+    "ai-assisted proofs"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-researchers-amend-and-verify-j-z-imbrie-s-many-body-localization",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-researchers-amend-and-verify-j-z-imbrie-s-many-body-localization",
+   "title": "Researchers amend and verify J. Z. Imbrie's many-body localization proof in Lean",
+   "content_html": "<p>The 2016 proof for the mixed-field Ising model assumes limited level attraction and has been hard to check by hand; for that model with a weak-link disorder distribution, <a class=\"inl\" href=\"https://arxiv.org/abs/2612.43760\" rel=\"noopener\">the paper</a> also proves full-spectrum many-body localization without any assumption on level statistics. The authors extend <a class=\"inl\" href=\"https://github.com/sonnerm/imbrie\" rel=\"noopener\">the formalized result</a> to XXZ and XYZ chains.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.43760\">arXiv:2612.43760</a>, <a href=\"https://github.com/sonnerm/imbrie\">sonnerm/imbrie</a></p>",
+   "date_published": "2026-12-24T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "physics",
+    "formalization",
+    "spin chains"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-zhen-he-and-zhiwu-lin-prove-coulomb-mean-field-limit-verified-in",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-zhen-he-and-zhiwu-lin-prove-coulomb-mean-field-limit-verified-in",
+   "title": "Zhen He and Zhiwu Lin prove Coulomb mean-field limit, verified in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.42283\" rel=\"noopener\">The paper</a> proves the mean-field limit for the three-dimensional repulsive Coulomb system without cutoff, with the complete proof of its main results formally verified in Lean 4. A clean build of <a class=\"inl\" href=\"https://github.com/d3c9dent/coulomb-r3-lean-\" rel=\"noopener\">the Mathlib-based repository</a> checked 1,807 project modules and audited 26,435 declarations, reporting only the axioms propext, Classical.choice and Quot.sound.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.42283\">arXiv:2612.42283</a>, <a href=\"https://github.com/d3c9dent/coulomb-r3-lean-\">d3c9dent/coulomb-r3-lean-</a></p>",
+   "date_published": "2026-12-25T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "mathlib",
+    "analysis"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-zhen-he-and-zhiwu-lin-verify-short-time-newtonian-mean-field-lim",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-zhen-he-and-zhiwu-lin-verify-short-time-newtonian-mean-field-lim",
+   "title": "Zhen He and Zhiwu Lin verify short-time Newtonian mean-field limit in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.43694\" rel=\"noopener\">The arXiv paper</a> proves the limit for point masses under the attractive inverse-square law with no cutoff, starting from independent samples of one smooth, compactly supported density. The complete proof is verified in Lean 4 on <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, and <a class=\"inl\" href=\"https://github.com/d3c9dent/newton-i-lean\" rel=\"noopener\">the repository's verification script</a> audits axiom use and replays all local declarations with the Lean kernel.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.43694\">arXiv:2612.43694</a>, <a href=\"https://github.com/d3c9dent/newton-i-lean\">d3c9dent/newton-i-lean</a></p>",
+   "date_published": "2026-12-27T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "analysis",
+    "probability",
+    "mathlib"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-tejasvi-singh-tomar-formalizes-six-body-case-of-smale-s-sixth-pr",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-tejasvi-singh-tomar-formalizes-six-body-case-of-smale-s-sixth-pr",
+   "title": "Tejasvi Singh Tomar formalizes six-body case of Smale's sixth problem in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.44272\" rel=\"noopener\">The preprint</a> proves that six bodies with any positive masses have, up to similarity, finitely many planar central configurations (figures that, with suitable velocities, turn like a rigid body). Lean's kernel checked the proof's parts separately, and <a class=\"inl\" href=\"https://github.com/tejasvi/smale6-six-bodies\" rel=\"noopener\">Tejasvi Singh Tomar's programs</a> checked that they fit together; the theorem rests only on Lean's three standard axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44272\">arXiv:2612.44272</a>, <a href=\"https://github.com/tejasvi/smale6-six-bodies\">tejasvi/smale6-six-bodies</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "n-body problem",
+    "smale's sixth problem"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-xiaolin-bu-and-coauthors-prove-efx-for-four-agents-verified-in-l",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-xiaolin-bu-and-coauthors-prove-efx-for-four-agents-verified-in-l",
+   "title": "Xiaolin Bu and coauthors prove EFX for four agents, verified in Lean",
+   "content_html": "<p>EFX (envy-free up to any good) allocations of indivisible goods with additive valuations always exist for four agents, a previously open case of a central question in discrete fair division; existence was known for three agents. The preliminary proof was developed with OpenAI's Codex, and <a class=\"inl\" href=\"https://github.com/BiaoshuaiTao/EFX-Existence-FourAgents\" rel=\"noopener\">the final result</a> was formally verified in Lean 4.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.45371\">arXiv:2612.45371</a>, <a href=\"https://github.com/BiaoshuaiTao/EFX-Existence-FourAgents\">BiaoshuaiTao/EFX-Existence-FourAgents</a>, <a href=\"https://paperswithlean.com/paper/2612.45371.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "fair division",
+    "codex",
+    "formalization"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-reuven-hodges-and-hanzhang-yin-prove-the-schubert-problem-is-in",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-reuven-hodges-and-hanzhang-yin-prove-the-schubert-problem-is-in",
+   "title": "Reuven Hodges and Hanzhang Yin prove the Schubert problem is in #P",
+   "content_html": "<p>The problem, computing type A Schubert structure constants, is thus #P-complete under polynomial-time metric reductions, given the authors' earlier reduction from #SAT. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.45309\" rel=\"noopener\">The paper</a> also proves Sottile's transversality conjecture in type A, and all proofs were formalized in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, aided by LLMs, and machine-checked using only standard classical axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.45309\">arXiv:2612.45309</a>, <a href=\"https://paperswithlean.com/paper/2612.45309.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "mathlib",
+    "llm",
+    "combinatorics"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-ren-hu-and-hua-liu-prove-conformal-welding-theorem-formalized-in",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-ren-hu-and-hua-liu-prove-conformal-welding-theorem-formalized-in",
+   "title": "Ren Hu and Hua Liu prove conformal welding theorem, formalized in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.41680\" rel=\"noopener\">The paper</a> shows that Jordan curves with a given realisable conformal welding form either one Möbius class or continuum many, the first case occurring exactly for conformally removable curves. <a class=\"inl\" href=\"https://github.com/renhu9120/conformal-welding-removability\" rel=\"noopener\">The Lean formalization</a> proves the local obstruction theorem (the main step) without additional hypotheses, while the other results retain one to three explicit classical inputs.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.41680\">arXiv:2612.41680</a>, <a href=\"https://github.com/renhu9120/conformal-welding-removability\">renhu9120/conformal-welding-removability</a></p>",
+   "date_published": "2026-12-25T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "conformal welding",
+    "formalization",
+    "mathlib"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-felippe-guimar-es-embeds-the-hyperbolic-plane-isometrically-into",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-felippe-guimar-es-embeds-the-hyperbolic-plane-isometrically-into",
+   "title": "Felippe Guimarães embeds the hyperbolic plane isometrically into R^4, with Lean autoformalization",
+   "content_html": "<p>Gromov conjectured that hyperbolic space H^n admits a proper real analytic isometric embedding into R^{2n}; <a class=\"inl\" href=\"https://arxiv.org/abs/2612.45043\" rel=\"noopener\">the arXiv paper</a> constructs such an embedding of the hyperbolic plane into R^4, plus smooth isometric immersions of H^n into R^{2n} for every n ≥ 2. Its main theorems were <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.45043.html\" rel=\"noopener\">autoformalized in Lean 4</a> with an AI model.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.45043.html\">paperswithlean.com</a>, <a href=\"https://arxiv.org/abs/2612.45043\">arXiv:2612.45043</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "autoformalization",
+    "geometry",
+    "arxiv"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-claude-formalizes-quantum-memory-parity-learning-lower-bound-in",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-claude-formalizes-quantum-memory-parity-learning-lower-bound-in",
+   "title": "Claude formalizes quantum-memory parity learning lower bound in Lean 4",
+   "content_html": "<p>Yassine Hamoudi, Frédéric Magniez, Thomas Vidick and Pei Wu prove a <a class=\"inl\" href=\"https://arxiv.org/abs/2612.45339\" rel=\"noopener\">tight time-space lower bound for parity learning</a> (learning an unknown string from a stream of random linear equations); the bound treats classical and quantum memory alike. Claude wrote the main proof's <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.45339.html\" rel=\"noopener\">Lean 4 formalization</a>, which uses <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and has a public repository.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.45339.html\">paperswithlean.com</a>, <a href=\"https://arxiv.org/abs/2612.45339\">arXiv:2612.45339</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "quantum",
+    "complexity theory",
+    "claude"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-yaro-kharkov-introduces-pi-lean-a-coding-agent-fully-written-in",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-yaro-kharkov-introduces-pi-lean-a-coding-agent-fully-written-in",
+   "title": "Yaro Kharkov introduces Pi-Lean, a coding agent fully written in Lean",
+   "content_html": "<p>Pi-Lean, a port of pi, includes more than 150 theorems proving key properties of the agentic loop. <a class=\"inl\" href=\"https://x.com/plank_scale/status/2137622302304895317\" rel=\"noopener\">Yaro Kharkov writes</a> that it was created because the formal verification paradigms for agent-generated software also apply to agent harness code, often written in TS, Python or Rust.</p><p>Sources: <a href=\"https://x.com/plank_scale/status/2137622302304895317\">@plank_scale on X</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "Verification",
+    "coding agents",
+    "software verification",
+    "pi-lean"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-researchers-verify-a-floating-point-square-root-unit-with-ai-ass",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-researchers-verify-a-floating-point-square-root-unit-with-ai-ass",
+   "title": "Researchers verify a floating-point square root unit with AI-assisted Lean proofs",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.42169\" rel=\"noopener\">Ashraf Alam, Louis-Emile Ploix and Thomas Melham</a> translated model-checked lemmas about the open-source C910/FPNew unit into Lean, where the AI tool Aristotle produced most of <a class=\"inl\" href=\"https://github.com/OX-FV/fpnew-sqrt-formal\" rel=\"noopener\">the proof of compliance</a> with the IEEE-754 floating-point standard. A key non-linear equality that timed out after 24 hours in a model checker was discharged in Lean.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.42169\">arXiv:2612.42169</a>, <a href=\"https://github.com/OX-FV/fpnew-sqrt-formal\">OX-FV/fpnew-sqrt-formal</a>, <a href=\"https://paperswithlean.com/paper/2612.42169.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-25T12:00:00Z",
+   "tags": [
+    "Verification",
+    "hardware",
+    "floating-point",
+    "aristotle"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding",
+   "title": "ArchLean uses Lean 4 to audit 44 open-source simulators, finding 23 bugs",
+   "content_html": "<p>Zekai Chen and coauthors built <a class=\"inl\" href=\"https://arxiv.org/abs/2612.44098\" rel=\"noopener\">ArchLean</a> for pre-RTL computer architecture simulation and auditing; <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.44098.html\" rel=\"noopener\">its kernel</a> (6,438 lines, no <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> dependency, no sorry, no custom axioms) derives contention and quota primitives and a timing algebra from two postulates. In 192 agentic co-design rounds across four LLM families, ArchLean cut final violations from 56.3% to 0%.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44098\">arXiv:2612.44098</a>, <a href=\"https://paperswithlean.com/paper/2612.44098.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "Verification",
+    "computer architecture",
+    "simulation",
+    "llm agents"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-alexandru-oltean-and-coauthors-verify-llm-generated-rust-query-e",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-alexandru-oltean-and-coauthors-verify-llm-generated-rust-query-e",
+   "title": "Alexandru Oltean and coauthors verify LLM-generated Rust query engines in Lean",
+   "content_html": "<p>In <a class=\"inl\" href=\"https://arxiv.org/abs/2612.44661\" rel=\"noopener\">LeanDB</a>, Charon and <a class=\"inl\" href=\"https://github.com/AeneasVerif/aeneas\" rel=\"noopener\">Aeneas</a> extract <a class=\"inl\" href=\"https://github.com/alexoltean61/leandb\" rel=\"noopener\">the Rust code</a> into Lean, where a coding agent, Codex CLI, proves it refines a first-order relational calculus specification of SQL queries. <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.44661.html\" rel=\"noopener\">The proofs</a>, which imply termination and panic freedom, took roughly 6 to 18 minutes per query, at an estimated API cost of about $1.4 to $2.7.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44661\">arXiv:2612.44661</a>, <a href=\"https://paperswithlean.com/paper/2612.44661.html\">paperswithlean.com</a>, <a href=\"https://github.com/alexoltean61/leandb\">alexoltean61/leandb</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "Verification",
+    "aeneas",
+    "rust",
+    "ai agents"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-zhejiang-university-researchers-present-scalepsi-protocol-with-c",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-zhejiang-university-researchers-present-scalepsi-protocol-with-c",
+   "title": "Zhejiang University researchers present ScalePSI protocol with core lemmas mechanized in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.41783\" rel=\"noopener\">ScalePSI</a>, a protocol letting two parties evaluate a function over their set intersection while keeping matching items secret, hides the intersection cardinality that McPSI and SH-DOPRF reveal. The <a class=\"inl\" href=\"https://github.com/litchi-leeDUT/ScalePSI\" rel=\"noopener\">GitHub repository</a>'s 83 Lean 4.19 modules mechanize the security proof's core algebraic, probabilistic, and compositional lemmas; all 41 audited declarations depend only on Lean's standard axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.41783\">arXiv:2612.41783</a>, <a href=\"https://github.com/litchi-leeDUT/ScalePSI\">litchi-leeDUT/ScalePSI</a></p>",
+   "date_published": "2026-12-25T12:00:00Z",
+   "tags": [
+    "Verification",
+    "cryptography",
+    "psi",
+    "security proofs"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-pleb-a-self-hosted-systems-language-replays-law-proof-certificat",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-pleb-a-self-hosted-systems-language-replays-law-proof-certificat",
+   "title": "Pleb, a self-hosted systems language, replays law proof certificates in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://pleblang.org/\" rel=\"noopener\">Pleb</a> is statically typed, with ownership and borrowing, explicit (value, err) error handling and no recursion, and its 59 standard library modules carry 326 laws (blocks that verify pure, loop-free functions). Its <a class=\"inl\" href=\"https://github.com/pleblang/pleb\" rel=\"noopener\">ownership and borrow checker</a> is formally proved in Lean 4.34.0, while parsing, type checking and native code emission are tested.</p><p>Sources: <a href=\"https://github.com/pleblang/pleb\">pleblang/pleb</a>, <a href=\"https://pleblang.org/\">pleblang.org</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "Verification",
+    "pleb",
+    "programming languages",
+    "proof certificates"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
    "url": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
    "title": "Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample",
@@ -406,253 +653,6 @@
     "formalization",
     "mathlib",
     "dynamical systems"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-three-authors-prove-superpolynomial-lower-bound-for-sink-finding",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-three-authors-prove-superpolynomial-lower-bound-for-sink-finding",
-   "title": "Three authors prove superpolynomial lower bound for sink-finding, machine-checked in Lean",
-   "content_html": "<p>Júlia Baligács, Yann Disser and Nils Mosis answer Szabó and Welzl's 2001 question negatively: every randomized algorithm needs a superpolynomial number of queries in expectation to find the sink of an acyclic unique sink orientation (hypercube edges oriented so every face has a unique sink). <a class=\"inl\" href=\"https://github.com/basicfeasible/USOsuperpolynomial-lean\" rel=\"noopener\">An accompanying Lean 4 verification</a> covers all numbered statements.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.37748\">arXiv:2612.37748</a>, <a href=\"https://github.com/basicfeasible/USOsuperpolynomial-lean\">basicfeasible/USOsuperpolynomial-lean</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "formalization",
-    "complexity",
-    "algorithms"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-ai-agents-formalize-haruhisa-enomoto-s-counterexamples-to-the-au",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-ai-agents-formalize-haruhisa-enomoto-s-counterexamples-to-the-au",
-   "title": "AI agents formalize Haruhisa Enomoto's counterexamples to the Auslander–Reiten conjecture",
-   "content_html": "<p>The conjecture asks whether certain modules must be projective; one ring, free of finite rank over the integers, gives <a class=\"inl\" href=\"https://github.com/haruhisa-enomoto/integral-arc-counterexample\" rel=\"noopener\">counterexamples</a> over every nonzero commutative ring, and a related symmetric ring refutes Tachikawa's conjectures and the Nakayama conjecture. Haruhisa Enomoto directed agents including Claude Code and OpenAI Codex; no independent human review is recorded.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000158&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/haruhisa-enomoto/integral-arc-counterexample\">haruhisa-enomoto/integral-arc-counterexample</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "representation theory",
-    "ai agents",
-    "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-chufeng-xiao-proves-hickerson-s-conjecture-on-products-of-factor",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-chufeng-xiao-proves-hickerson-s-conjecture-on-products-of-factor",
-   "title": "Chufeng Xiao proves Hickerson's conjecture on products of factorials in Lean",
-   "content_html": "<p>Exactly four factorizations of n! into smaller factorials with indices between 2 and n-2 exist (one each at n = 9 and 16, two at n = 10), sharpening the finiteness result for Erdős problem 373. GPT-6.3 Astra was used extensively through OpenAI Codex to develop the mathematical arguments and <a class=\"inl\" href=\"https://github.com/xiaocf0610/hickerson-lean\" rel=\"noopener\">formalize the proofs</a>.</p><p>Sources: <a href=\"https://github.com/xiaocf0610/hickerson-lean\">xiaocf0610/hickerson-lean</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000190&amp;version=1\">palomar-registry.org</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "number theory",
-    "erdős problems",
-    "ai-assisted proof"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-adithya-prabha-and-yash-pattekar-prove-the-foley-ho-ng-merkel-co",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-adithya-prabha-and-yash-pattekar-prove-the-foley-ho-ng-merkel-co",
-   "title": "Adithya Prabha and Yash Pattekar prove the Foley-Hoàng-Merkel conjecture in Lean",
-   "content_html": "<p>The conjecture says every graph with no induced claw and no induced net has an e-positive chromatic symmetric function. The authors prove it for independence number at most three and reduce the rest to Vailaya's theorem, from a recent preprint, that proper circular arc graphs are e-positive; <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.37998.html\" rel=\"noopener\">the Lean proof</a> imports Vailaya's formalization.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.37998\">arXiv:2612.37998</a>, <a href=\"https://paperswithlean.com/paper/2612.37998.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "combinatorics",
-    "graph theory",
-    "mathlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-langify-org-is-formalizing-web-standards-in-lean-4-with-weblib",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-langify-org-is-formalizing-web-standards-in-lean-4-with-weblib",
-   "title": "langify.org is formalizing Web standards in Lean 4 with Weblib",
-   "content_html": "<p>Billed as &quot;<a class=\"inl\" href=\"https://github.com/langify-org/weblib\" rel=\"noopener\">a Mathlib for the Web</a>,&quot; the library has the long-term goal of formalizing every standard that makes the Web work, so developers can reuse the proofs when verifying applications. ABNF grammars, URI reference resolution, UTF-8 validation, server-sent event parsing and the JSON grammar are already usable in Lean.</p><p>Sources: <a href=\"https://github.com/langify-org/weblib\">langify-org/weblib</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "web standards",
-    "protocols",
-    "library"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-the-anh-vu-le-s-lean-proofs-show-reversals-in-a-numpy-sampler-mo",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-the-anh-vu-le-s-lean-proofs-show-reversals-in-a-numpy-sampler-mo",
-   "title": "The-Anh Vu-Le's Lean proofs show reversals in a NumPy sampler model",
-   "content_html": "<p>In <a class=\"inl\" href=\"https://github.com/formal-audit/lean4-numpy-hypergeometric\" rel=\"noopener\">a 53-bit model of NumPy's hypergeometric sampler</a>, the chance of including the only marked item can fall when the sample grows. The scale prescribed by Ernst Stadlober's 1990 theorem, used in UNU.RAN and ROOT, can miss binomial and hypergeometric mass even in exact arithmetic, and <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000064&amp;version=1\" rel=\"noopener\">the work</a> gives a corrected rule.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000064&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/formal-audit/lean4-numpy-hypergeometric\">formal-audit/lean4-numpy-hypergeometric</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "numpy",
-    "sampling",
-    "counterexamples"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-corvidae-coding-projects-publishes-leanpds-a-formally-verified-b",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-corvidae-coding-projects-publishes-leanpds-a-formally-verified-b",
-   "title": "Corvidae Coding Projects publishes LeanPDS, a formally verified Bluesky server",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/Corvidae-Coding-Projects/leanpds\" rel=\"noopener\">LeanPDS</a>, written in Lean 4, is a Personal Data Server (the home server holding a user's identity, posts, photos, videos, and social connections). Computer-checked proofs cover its core storage engine: edits in any order produce the same data tree, and every update broadcast to the Bluesky network matches the server's state bit-for-bit.</p><p>Sources: <a href=\"https://github.com/Corvidae-Coding-Projects/leanpds\">Corvidae-Coding-Projects/leanpds</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "bluesky",
-    "at protocol",
-    "verified software"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-anrg-usc-s-rattle2rust-checks-risc-v-machine-code-from-scalar-ra",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-anrg-usc-s-rattle2rust-checks-risc-v-machine-code-from-scalar-ra",
-   "title": "ANRG USC's Rattle2Rust checks RISC-V machine code from scalar Rattle in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/ANRGUSC/rattle2rust\" rel=\"noopener\">Rattle2Rust</a>'s experimental route to RV32 (32-bit RISC-V) goes through safe, allocation-free no_std Rust, whereas Anthropic's pinned compiler supports x86-64 Linux only. All 14 upstream functions with explicit postcondition proofs have AnTT and Lean checks, and Lean verified domains and result relations for 28 RV32 images; whole-crate resolution, MIR simulation and program effects remain open.</p><p>Sources: <a href=\"https://github.com/ANRGUSC/rattle2rust\">ANRGUSC/rattle2rust</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "risc-v",
-    "rust",
-    "rattle"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-jeremy-chen-adds-verified-typechecker-metalean-to-the-lean-kerne",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-jeremy-chen-adds-verified-typechecker-metalean-to-the-lean-kerne",
-   "title": "Jeremy Chen adds verified typechecker Metalean to the Lean Kernel Arena",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/intgrah/metalean\" rel=\"noopener\">Metalean</a> formalizes Lean's type theory in Lean, proving type checking decidable and the theory consistent relative to inaccessible cardinals. The arena lists <a class=\"inl\" href=\"https://arena.lean-lang.org/checker/metalean-safe-fast/\" rel=\"noopener\">SafeFast</a>, one of Metalean's four checkers, which uses safe code only and is complete; known issues, especially with nested inductives, are not planned to be fixed and should not affect most code.</p><p>Sources: <a href=\"https://github.com/intgrah/metalean\">intgrah/metalean</a>, <a href=\"https://arena.lean-lang.org/checker/metalean-safe-fast/\">arena.lean-lang.org</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "kernel",
-    "typechecker",
-    "type theory"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-elixir-em-foco-plans-another-episode-about-lean-next-year",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-elixir-em-foco-plans-another-episode-about-lean-next-year",
-   "title": "Elixir em Foco plans another episode about Lean next year",
-   "content_html": "<p>In <a class=\"inl\" href=\"https://x.com/adolfont/status/2135336507216916571\" rel=\"noopener\">a post on X</a>, adolfoneto (@adolfont) said the episode will be with Sofia. The same post says the BBC ran a story about Lean and Leo de Moura.</p><p>Sources: <a href=\"https://x.com/adolfont/status/2135336507216916571\">@adolfont on X</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "press",
-    "bbc",
-    "elixir em foco"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-tachim-talks-to-fast-company-about-lean-and-the-verification-bot",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-tachim-talks-to-fast-company-about-lean-and-the-verification-bot",
-   "title": "@tachim talks to Fast Company about Lean and the verification bottleneck",
-   "content_html": "<p><a class=\"inl\" href=\"https://x.com/FastCompany/status/2135347639465955421\" rel=\"noopener\">The Fast Company article</a> presents Lean as the programming language behind AI's biggest math results. <a class=\"inl\" href=\"https://x.com/HarmonicMath/status/2135451133816541217\" rel=\"noopener\">Harmonic's post</a> about it quotes the line: &quot;If your plane can crash, or your smart contract loses money, or your chip tape-out fails, there's real consequences.&quot;</p><p>Sources: <a href=\"https://x.com/HarmonicMath/status/2135451133816541217\">@HarmonicMath on X</a>, <a href=\"https://x.com/FastCompany/status/2135347639465955421\">@FastCompany on X</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "press",
-    "harmonic",
-    "verification"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-david-jordan-and-anthropic-engineers-formalize-quantum-topology",
-   "title": "David Jordan and Anthropic engineers formalize quantum topology in Lean",
-   "content_html": "<p>In <a class=\"inl\" href=\"https://www.anthropic.com/research/tools-for-a-golden-library\" rel=\"noopener\">an Anthropic guest post</a>, quantum topologist David Jordan describes the resulting library: about 77 million lines of Lean, written with Claude and including proofs of the cobordism hypothesis (a foundational result in quantum topology) and geometric Langlands. The work also produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale.</p><p>Sources: <a href=\"https://www.anthropic.com/research/tools-for-a-golden-library\">anthropic.com</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "quantum topology",
-    "autoformalization",
-    "anthropic"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry",
-   "title": "Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/haruhisa-enomoto/gorenstein-symmetry-counterexample\" rel=\"noopener\">The project</a> proves Theorem A of Haruhisa Enomoto's preprint (Hexagon 2612.01488v1): over every field, some finite-dimensional algebra's left regular module has finite injective dimension and its right regular module infinite, although Gorenstein symmetry predicts that finiteness on either side implies finiteness on the other for Artin algebras. AI agents wrote the Lean proofs.</p><p>Sources: <a href=\"https://github.com/haruhisa-enomoto/gorenstein-symmetry-counterexample\">haruhisa-enomoto/gorenstein-symmetry-counterexample</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000024&amp;version=1\">palomar-registry.org</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "representation theory",
-    "counterexample",
-    "ai agents"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-gabriel-p-paternain-posts-ai-assisted-tensor-tomography-proof-wi",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-gabriel-p-paternain-posts-ai-assisted-tensor-tomography-proof-wi",
-   "title": "Gabriel P. Paternain posts AI-assisted tensor tomography proof with Lean certificates",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.35865\" rel=\"noopener\">The paper</a> proves solenoidal injectivity of the geodesic X-ray transform on simple manifolds in every tensor rank and dimension, previously known only in special cases, via two Lean-checked local theorems. OpenAI's ChatGPT and Codex helped discover the proofs and build <a class=\"inl\" href=\"https://github.com/gpaternain/tensor-tomography\" rel=\"noopener\">the formalization</a>; Gabriel P. Paternain directed the investigation and checked the formal statements.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.35865\">arXiv:2612.35865</a>, <a href=\"https://github.com/gpaternain/tensor-tomography\">gpaternain/tensor-tomography</a>, <a href=\"https://paperswithlean.com/paper/2612.35865.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-21T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "ai",
-    "openai",
-    "geometry"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-ai-develops-and-formalizes-a-proof-of-the-strong-nonlinear-carle",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-ai-develops-and-formalizes-a-proof-of-the-strong-nonlinear-carle",
-   "title": "AI develops and formalizes a proof of the strong nonlinear Carleson conjecture",
-   "content_html": "<p>Pavel Gubkin and Sergey Denisov's <a class=\"inl\" href=\"https://github.com/gubkinpavel/strong-nonlinear-carleson\" rel=\"noopener\">Lean project</a> proves strong maximal estimates for the SU(1,1) nonlinear Fourier transform on the integer lattice and real line; the real-line estimate contains Conjecture 1.2 of Camil Muscalu, Terence Tao and Christoph Thiele. Claude Code agents formalized an AI-written manuscript whose arguments no human has verified.</p><p>Sources: <a href=\"https://github.com/gubkinpavel/strong-nonlinear-carleson\">gubkinpavel/strong-nonlinear-carleson</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000051&amp;version=1\">palomar-registry.org</a>, <a href=\"https://data.palomar-registry.org/entries/PALOMAR-2026-12-23-000051-v1.json\">data.palomar-registry.org</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "carleson",
-    "ai-generated proofs",
-    "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-axiom-math-releases-a-lean-formalization-of-bchm",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-axiom-math-releases-a-lean-formalization-of-bchm",
-   "title": "Axiom Math releases a Lean formalization of BCHM",
-   "content_html": "<p>Axiom Math released a Lean formalization of BCHM, the 2010 proof that minimal models exist in every dimension for a broad class of algebraic varieties. <a class=\"inl\" href=\"https://x.com/axiommathai/status/2135057722106384548\" rel=\"noopener\">The announcement on X</a> frames the release around the question of how far a shape defined by polynomial equations can be simplified.</p><p>Sources: <a href=\"https://x.com/axiommathai/status/2135057722106384548\">@axiommathai on X</a></p>",
-   "date_published": "2026-12-21T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "formalization",
-    "algebraic geometry",
-    "axiom math"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-jack-mccarthy-and-collaborators-resolve-hilbert-s-tenth-problem",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-jack-mccarthy-and-collaborators-resolve-hilbert-s-tenth-problem",
-   "title": "Jack McCarthy and collaborators resolve Hilbert's tenth problem over ℚ in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/elliotglazer/diophantine-z-q/tree/main/comparator\" rel=\"noopener\">The hypothesis-free proof</a> gives one integer polynomial, with at most 292,890,231,498 variables, whose rational zeros have exactly the integers as first coordinates, so no algorithm decides whether integer polynomials have rational zeros. It also refutes Mazur's conjecture on the topology of rational points and uses OpenAI's math library for abc and elliptic-curve results.</p><p>Sources: <a href=\"https://github.com/elliotglazer/diophantine-z-q/tree/main/comparator\">elliotglazer/diophantine-z-q</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/.E2.84.A4.20is.20Diophantine.20in.20.E2.84.9A/with/654317027\">leanprover.zulipchat.com</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "number theory",
-    "hilbert's tenth problem",
-    "openai"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-angela-a-albanese-and-coauthors-answer-grothendieck-era-question",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-angela-a-albanese-and-coauthors-answer-grothendieck-era-question",
-   "title": "Angela A. Albanese and coauthors answer Grothendieck-era question with Lean-checked counterexample",
-   "content_html": "<p>Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth construct <a class=\"inl\" href=\"https://arxiv.org/abs/2612.35460\" rel=\"noopener\">a regular (LB)-space</a> (a countable inductive limit of Banach spaces) that is not complete, solving a problem more than seventy years old. This counterexample and two further constructions, generated with ChatGPT's assistance, are formalized in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.35460\">arXiv:2612.35460</a>, <a href=\"https://paperswithlean.com/paper/2612.35460.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-21T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "functional analysis",
-    "mathlib",
-    "chatgpt"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-23/#2026-12-23-artem-chernikov-publishes-lean-proof-that-a-transexponential-o-m",
-   "url": "https://leanweekly.news/2026-12-23/#2026-12-23-artem-chernikov-publishes-lean-proof-that-a-transexponential-o-m",
-   "title": "Artem Chernikov publishes Lean proof that a transexponential o-minimal structure exists",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/archernikov/abel-formalization\" rel=\"noopener\">The Mathlib-only project</a> formalizes a private manuscript's new proof, obtained using GPT6 Astra. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.33644\" rel=\"noopener\">The accompanying arXiv paper</a> by Artem Chernikov, Elliot Kaplan and Adele Padgett shows that expanding the real field by restricted analytic functions and an Abel function, whose inverse eventually exceeds every iterate of the exponential, gives an o-minimal structure.</p><p>Sources: <a href=\"https://github.com/archernikov/abel-formalization\">archernikov/abel-formalization</a>, <a href=\"https://arxiv.org/abs/2612.33644\">arXiv:2612.33644</a>, <a href=\"https://paperswithlean.com/paper/2612.33644.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-20T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "o-minimality",
-    "mathlib",
-    "ai-assisted proofs"
    ]
   }
  ]
