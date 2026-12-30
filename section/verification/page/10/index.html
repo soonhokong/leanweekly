@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 10</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 267 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 10</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 268 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-10-26">Oct 26</time><button class="copy" type="button" hidden data-link="../../../../2026-10-26/#2026-10-26-cedar-policy-publishes-lean-parser-generator-which-generates-val" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">cedar-policy publishes lean-parser-generator, which generates validated LR(1) parsers in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">The tool</a> turns an LR(1) grammar in a .lig file into a compiled Lean parser, plus certificates that Lean checks to prove the parser agrees with a generated dependent specification. It follows the a-posteriori validation architecture also used by Menhir's verified back end, so the automaton construction and code generator need not be trusted.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/cedar-policy/lean-parser-generator" rel="noopener">cedar-policy/lean-parser-generator</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-10-26-natalie-marleny-announces-formal-git-modelling-about-30-of-git-i">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -248,16 +257,6 @@
     <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2609.19352" rel="noopener">FloatLib</a> is a verified arbitrary-precision floating-point arithmetic library in Lean 4 that unifies IEEE binary and decimal arithmetic, arbitrary-width posits, P3109, and user-defined formats and rounding rules. Every certified backend is proved equal to a complete encoded specification, and the library, proofs, and benchmarks are released as open source.</p>
     <figure class="media media-paper"><img src="../../../../assets/img/f03b79c6cc23d575-480.webp" srcset="../../../../assets/img/f03b79c6cc23d575-480.webp 480w, ../../../../assets/img/f03b79c6cc23d575-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2609.19352" rel="noopener">arXiv:2609.19352</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-09-17-certora-proves-zlib-s-inflate-table-memory-safe-and-terminating">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-09-10">Sep 10</time><button class="copy" type="button" hidden data-link="../../../../2026-09-17/#2026-09-17-certora-proves-zlib-s-inflate-table-memory-safe-and-terminating" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Certora proves zlib's inflate_table memory-safe and terminating in Lean</h2>
-    <p class="card-text">In under two weeks, <a class="inl" href="https://www.certora.com/blog/formally-verifying-zlib-memory-safety-with-lean" rel="noopener">Certora</a> built an experimental C-to-Lean pipeline and proved that the Clight (CompCert's C intermediate representation) model of zlib's 266-line inflate_table function is memory-safe and terminating. The proof, around 20,000 lines of Lean, was written almost entirely by LLMs, and the Lean kernel checked every step.</p>
-    <figure class="media"><img src="../../../../assets/img/2140867fb096f152-480.webp" srcset="../../../../assets/img/2140867fb096f152-480.webp 480w, ../../../../assets/img/2140867fb096f152-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Formally Verifying zlib Memory Safety with Lean | Certora" loading="lazy" decoding="async"><figcaption class="credit">Image: certora.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://www.certora.com/blog/formally-verifying-zlib-memory-safety-with-lean" rel="noopener">certora.com</a></p>
   </div>
 </article>
 </div>

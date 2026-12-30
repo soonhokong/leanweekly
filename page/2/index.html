@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-29-alexandru-oltean-and-coauthors-verify-llm-generated-rust-query-e">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-28">Dec 28</time><button class="copy" type="button" hidden data-link="../../2026-12-29/#2026-12-29-alexandru-oltean-and-coauthors-verify-llm-generated-rust-query-e" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Alexandru Oltean and coauthors verify LLM-generated Rust query engines in Lean</h2>
+    <p class="card-text">In <a class="inl" href="https://arxiv.org/abs/2612.44661" rel="noopener">LeanDB</a>, Charon and <a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener">Aeneas</a> extract <a class="inl" href="https://github.com/alexoltean61/leandb" rel="noopener">the Rust code</a> into Lean, where a coding agent, Codex CLI, proves it refines a first-order relational calculus specification of SQL queries. <a class="inl" href="https://paperswithlean.com/paper/2612.44661.html" rel="noopener">The proofs</a>, which imply termination and panic freedom, took roughly 6 to 18 minutes per query, at an estimated API cost of about $1.4 to $2.7.</p>
+    <figure class="media media-paper"><img src="../../assets/img/a674bc945e4fff43-480.webp" srcset="../../assets/img/a674bc945e4fff43-480.webp 480w, ../../assets/img/a674bc945e4fff43-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.44661" rel="noopener">arXiv:2612.44661</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.44661.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/alexoltean61/leandb" rel="noopener">alexoltean61/leandb</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-29-zhejiang-university-researchers-present-scalepsi-protocol-with-c">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -246,16 +256,6 @@
     <h2 class="card-title">Lambek previews a formally verified systems compiler stack built in Lean 4</h2>
     <p class="card-text">The <a class="inl" href="https://github.com/lambek-lang/lambek" rel="noopener">GC-free, zero-reference-counting stack</a> compiles pure Lean 4 and Isabelle/HOL into freestanding, zero-libc native binaries, and self-hosts bit-identically across x86-64, aarch64, Wasm32, and a 512 MiB Raspberry Pi Zero W. Closed, single-threaded scalar x86-64 Linux ELFs are proved correct down to machine bytes against Anthropic's x86-model, and a standalone proof kernel audits .olean files.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/lambek-lang/lambek" rel="noopener">lambek-lang/lambek</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-24">Dec 24</time><button class="copy" type="button" hidden data-link="../../2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Vihren publishes Belay, a Lean library for verifying SQLite schema migrations</h2>
-    <p class="card-text"><a class="inl" href="https://vihren.dev/belay" rel="noopener">Belay</a>, an <a class="inl" href="https://github.com/vihren-dev/belay" rel="noopener">MIT-licensed semantic model of SQLite</a> in Lean 4, lets users state and prove facts about SQL schemas, migrations and queries: a search finds the rows that break a claim, and Lean's kernel checks proofs that a coding agent can write. The model is checked against 5,525 cases replayed on native SQLite.</p>
-    <figure class="media"><img src="../../assets/img/0d5e78ef5db9b634-480.webp" srcset="../../assets/img/0d5e78ef5db9b634-480.webp 480w, ../../assets/img/0d5e78ef5db9b634-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Belay, formal verification for SQL, above a winter photo of the peaks Vihren and Kutelo." loading="lazy" decoding="async"><figcaption class="credit">Image: vihren.dev</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/vihren-dev/belay" rel="noopener">vihren-dev/belay</a><span class="dot" aria-hidden="true">·</span><a href="https://reservoir.lean-lang.org/@vihren-dev/belay" rel="noopener">reservoir.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://vihren.dev/belay" rel="noopener">vihren.dev</a></p>
   </div>
 </article>
 </div>

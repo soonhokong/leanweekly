@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 7</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 267 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 7</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 268 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-11-28-mlc-ai-s-txverify-verifies-compiled-production-gpu-kernels-with">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-28">Nov 28</time><button class="copy" type="button" hidden data-link="../../../../2026-11-28/#2026-11-28-mlc-ai-s-txverify-verifies-compiled-production-gpu-kernels-with" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">mlc-ai's TxVerify verifies compiled production GPU kernels with Lean proofs</h2>
+    <p class="card-text">A shared core holds the rules the PTX manual states clearly; conditions a kernel needs beyond the core become assumptions, listed in its theorem for a person to review. Lean checks proofs of four properties, including safety (no undefined behaviour or data races), for kernels such as FlashAttention-4 forward (4,897 PTX instructions).</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/mlc-ai/tx-verify" rel="noopener">mlc-ai/tx-verify</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-11-28-naoya-yamashita-finds-17-unreported-clojure-bugs-using-lean-and">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -252,15 +261,6 @@
     <p class="card-text"><a class="inl" href="https://github.com/conao3/lean-leanfran/" rel="noopener">The tool</a> compiles Lean functions to those languages, with proofs checked by Lean during generation and erased from the executable code; in reverse, it translates supported host-language functions to Lean for checking against Lean specifications. Its backends are tested against Lean's native C backend but have not been proved correct in Lean.</p>
     <figure class="media"><img src="../../../../assets/img/a8ab8d107aaf680a-480.webp" srcset="../../../../assets/img/a8ab8d107aaf680a-480.webp 480w, ../../../../assets/img/a8ab8d107aaf680a-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="LeanとRust・Python・TypeScript・Clojureを双方向につなぐleanfranを作った" loading="lazy" decoding="async"><figcaption class="credit">Image: s.conao3.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanfran/" rel="noopener">conao3/lean-leanfran</a><span class="dot" aria-hidden="true">·</span><a href="https://s.conao3.com/blog/2026/23d62c" rel="noopener">s.conao3.com</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Leanfran.3A.20Write.20and.20prove.20functions.2C.20run.20as.20your.20language/with/641437443" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-19">Nov 19</time><button class="copy" type="button" hidden data-link="../../../../2026-11-19/#2026-11-19-naoya-yamashita-s-leanassay-checks-whether-lean-theorems-pin-dow" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Naoya Yamashita's leanassay checks whether Lean theorems pin down implementations</h2>
-    <p class="card-text">Its <code>#assay f</code> command breaks <code>f</code> in many small ways and reports broken versions that satisfy every theorem about <code>f</code> but change what <code>f</code> returns on an input meeting a theorem's hypotheses. <a class="inl" href="https://github.com/conao3/lean-leanassay" rel="noopener">The Apache-2.0 package</a> for Lean 4.35.0 does not need the proofs, so it also works on theorems that are still <code>sorry</code>.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/conao3/lean-leanassay" rel="noopener">conao3/lean-leanassay</a></p>
   </div>
 </article>
 </div>
