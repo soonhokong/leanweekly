@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 8</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 266 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 8</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 267 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-11-17-lean-harness-forshor-verifies-shor-s-algorithm-including-its-asy">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-16">Nov 16</time><button class="copy" type="button" hidden data-link="../../../../2026-11-17/#2026-11-17-lean-harness-forshor-verifies-shor-s-algorithm-including-its-asy" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean harness ForShor verifies Shor's algorithm, including its asymptotic gate cost</h2>
+    <p class="card-text">Anirudh Suresh, Joshua M. Courtney, Runzhou Tao, and Yudong Cao prove correctness and gate-count theorems once for all valid policies (Toom-Cook multiplication designs, possibly from AI agents) and publish an open challenge at <a class="inl" href="https://github.com/VerifiedQC/ForShor" rel="noopener">forshor.ai</a>. At 2048 bits, a varying-arity policy gives about 1.685 trillion T-gates, against 1.820 trillion for the best single arity.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/fbeb4097112ca8ee-480.webp" srcset="../../../../assets/img/fbeb4097112ca8ee-480.webp 480w, ../../../../assets/img/fbeb4097112ca8ee-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.20342" rel="noopener">arXiv:2611.20342</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/VerifiedQC/ForShor" rel="noopener">VerifiedQC/ForShor</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2611.20342.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-11-17-qeclean-a-lean-framework-proves-an-ibm-quantum-code-has-distance">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -244,16 +254,6 @@
     <h2 class="card-title">yaneurao publishes Lean 4 proofs for a shogi AI opening-book algorithm</h2>
     <p class="card-text">The algorithm, <a class="inl" href="https://github.com/yaneurao/peta-shock" rel="noopener">peta-shock conversion</a>, propagates evaluation values recorded in a shogi AI's opening book backward from the end positions and covers books containing ordinary and perpetual-check repetitions. PaperClaims.lean links the accompanying paper's theorem numbers to Lean theorem names, and Audit.lean checks the axioms the theorems depend on.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/yaneurao/peta-shock" rel="noopener">yaneurao/peta-shock</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-10-andreas-andreakis-extends-dblog-to-delete-orphan-rows-with-lean">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-07">Nov 7</time><button class="copy" type="button" hidden data-link="../../../../2026-11-10/#2026-11-10-andreas-andreakis-extends-dblog-to-delete-orphan-rows-with-lean" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Andreas Andreakis extends DBLog to delete orphan rows, with Lean 4 proofs</h2>
-    <p class="card-text">DBLog-based incremental snapshots, adopted by Debezium and Flink CDC, originally did not handle orphan rows (in the sink, absent at the source); <a class="inl" href="https://arxiv.org/abs/2611.10810" rel="noopener">the extension</a> deletes keys a chunk read did not return. Safety and convergence are proved in Isabelle/HOL and, except for the Flink CDC theory, in Lean 4, with no unfinished proofs.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/a9df7a85ac025403-480.webp" srcset="../../../../assets/img/a9df7a85ac025403-480.webp 480w, ../../../../assets/img/a9df7a85ac025403-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.10810" rel="noopener">arXiv:2611.10810</a><span class="dot" aria-hidden="true">·</span><a href="https://doi.org/10.5281/zenodo.24035424" rel="noopener">doi.org</a></p>
   </div>
 </article>
 </div>

@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Yoichi Hirai publishes tally, a Lean 4 tactic for fast kernel computation</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-yoichi-hirai-publishes-tally-a-lean-4-tactic-for-fast-kernel-com</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-yoichi-hirai-publishes-tally-a-lean-4-tactic-for-fast-kernel-com</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;Inspired by HOL4's cv_compute and built with Opus 5.6, &lt;a class="inl" href="https://github.com/pirapira/lean-tally" rel="noopener"&gt;tally&lt;/a&gt; proves closed goals such as isPrime n = true without kernel changes or extra axioms. The kernel checks all steps of a loop together, packed into one large natural number: a 1,000,000-step sum loop takes 0.34 s, against 28 s with decide +kernel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/pirapira/lean-tally"&gt;pirapira/lean-tally&lt;/a&gt;, &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/tally.2C.20a.20tactic.20for.20proving.20closed.20goals.20.28sometimes.29.20fast/with/656929169"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The statement, &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000167&amp;amp;version=1" rel="noopener"&gt;the MLC conjecture of Douady and Hubbard&lt;/a&gt;, uses &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; definitions only and is proved without additional hypotheses or axioms. &lt;a class="inl" href="https://github.com/KaarelKurik/mandelbrot-mlc" rel="noopener"&gt;The proof&lt;/a&gt; adapts Manvir Jaswal's December 2026 preprints, replacing a cited theorem of Dzmitry Dudko and Mikhail Lyubich with a rigidity argument found by AI agents; no human expert has reviewed the work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000167&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/KaarelKurik/mandelbrot-mlc"&gt;KaarelKurik/mandelbrot-mlc&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-Astra 6.3 obtains and formalizes a thin tree result in Lean</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean</guid>
-<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Prompted by Jannis Blauth and Rico Zenklusen, GPT-Astra 6.3 constructed, for any x in the spanning tree polytope, &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1" rel="noopener"&gt;a tree costing at most x&lt;/a&gt; whose edges on every cut number at most a constant times the cut's x-mass, plus a distribution with exact edge marginals. &lt;a class="inl" href="https://github.com/JannisBl/cost-preserving-thin-trees" rel="noopener"&gt;All 13 numbered results&lt;/a&gt; are formalized, including polynomial-time bounds.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/JannisBl/cost-preserving-thin-trees"&gt;JannisBl/cost-preserving-thin-trees&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

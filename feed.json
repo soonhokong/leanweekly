@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-yoichi-hirai-publishes-tally-a-lean-4-tactic-for-fast-kernel-com",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-yoichi-hirai-publishes-tally-a-lean-4-tactic-for-fast-kernel-com",
+   "title": "Yoichi Hirai publishes tally, a Lean 4 tactic for fast kernel computation",
+   "content_html": "<p>Inspired by HOL4's cv_compute and built with Opus 5.6, <a class=\"inl\" href=\"https://github.com/pirapira/lean-tally\" rel=\"noopener\">tally</a> proves closed goals such as isPrime n = true without kernel changes or extra axioms. The kernel checks all steps of a loop together, packed into one large natural number: a 1,000,000-step sum loop takes 0.34 s, against 28 s with decide +kernel.</p><p>Sources: <a href=\"https://github.com/pirapira/lean-tally\">pirapira/lean-tally</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/tally.2C.20a.20tactic.20for.20proving.20closed.20goals.20.28sometimes.29.20fast/with/656929169\">leanprover.zulipchat.com</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "Verification",
+    "tactic",
+    "kernel",
+    "ai-authored"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs",
    "title": "Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems",
@@ -640,19 +653,6 @@
     "mandelbrot set",
     "mlc conjecture",
     "ai agents"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-gpt-astra-6-3-obtains-and-formalizes-a-thin-tree-result-in-lean",
-   "title": "GPT-Astra 6.3 obtains and formalizes a thin tree result in Lean",
-   "content_html": "<p>Prompted by Jannis Blauth and Rico Zenklusen, GPT-Astra 6.3 constructed, for any x in the spanning tree polytope, <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;version=1\" rel=\"noopener\">a tree costing at most x</a> whose edges on every cut number at most a constant times the cut's x-mass, plus a distribution with exact edge marginals. <a class=\"inl\" href=\"https://github.com/JannisBl/cost-preserving-thin-trees\" rel=\"noopener\">All 13 numbered results</a> are formalized, including polynomial-time bounds.</p><p>Sources: <a href=\"https://github.com/JannisBl/cost-preserving-thin-trees\">JannisBl/cost-preserving-thin-trees</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;version=1\">palomar-registry.org</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "ai",
-    "combinatorial optimizati",
-    "spanning trees"
    ]
   }
  ]
