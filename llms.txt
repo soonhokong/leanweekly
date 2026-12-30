@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws](https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau): Verification, 2026-12-29
 - [Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4](https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f): Verification, 2026-12-29
 - [Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn](https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland): AI and formalization, 2026-12-29
 - [Amla Labs publishes Fictionet, a Rust TCP/IP stack proved to follow RFCs](https://leanweekly.news/2026-12-29/#2026-12-29-amla-labs-publishes-fictionet-a-rust-tcp-ip-stack-proved-to-foll): Verification, 2026-12-29
@@ -103,7 +104,6 @@
 - [GPT Astra 6.3 proves superpolynomial secret-sharing lower bound in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound): AI and formalization, 2026-12-19
 - [AI agent autonomously produces Lean 4 proof of Gell-Mann-Brueckner formula](https://leanweekly.news/2026-12-22/#2026-12-22-ai-agent-autonomously-produces-lean-4-proof-of-gell-mann-brueckn): AI and formalization, 2026-12-21
 - [Keshav Srinivasan answers Yates's Problem negatively, with a Lean formalization](https://leanweekly.news/2026-12-22/#2026-12-22-keshav-srinivasan-answers-yates-s-problem-negatively-with-a-lean): AI and formalization, 2026-12-18
-- [OpenAI Codex proves Erdős problem 509 in Lean under Sepehr Karimi's direction](https://leanweekly.news/2026-12-22/#2026-12-22-openai-codex-proves-erd-s-problem-509-in-lean-under-sepehr-karim): AI and formalization, 2026-12-20
 
 ## Weeks (Friday to Thursday)
 

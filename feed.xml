@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws</title>
+<link>https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;Certificates for these two relatives of checkers contain over a billion small claims, each checkable by looking one move ahead. &lt;a class="inl" href="https://arxiv.org/abs/2612.47009" rel="noopener"&gt;A Lean 4 verifier&lt;/a&gt;, proved in Lean to accept only if the starting position is a draw under the formalized rules, accepted them all; its Brazilian check took a single 25-hour run.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.47009"&gt;arXiv:2612.47009&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.47009.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4</title>
 <link>https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f</guid>
@@ -398,14 +406,6 @@
 <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;In 1955 Grothendieck asked whether an (LF)-space is complete whenever all its closed bounded subsets are complete. Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner and Jochen Wengenroth answer no over the real and complex fields; ChatGPT generated &lt;a class="inl" href="https://paperswithlean.com/paper/2612.38577.html" rel="noopener"&gt;the Lean 4 formalization&lt;/a&gt;, checked with Lean 4.19.0 and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.38577"&gt;arXiv:2612.38577&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.38577.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Yixuan Sun proves the S combinator word problem decidable, formalized in Lean</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-yixuan-sun-proves-the-s-combinator-word-problem-decidable-formal</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-yixuan-sun-proves-the-s-combinator-word-problem-decidable-formal</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.37850" rel="noopener"&gt;The paper&lt;/a&gt; answers RTA Problem 97, asked by Barendregt in 1975: its algorithm decides whether two terms built from S and application are connected by finitely many applications of the S rule in either direction. The algorithm and its correctness proof are &lt;a class="inl" href="https://github.com/Lampese/s-word-problem" rel="noopener"&gt;formalized end to end&lt;/a&gt; using only Lean 4 and its standard library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.37850"&gt;arXiv:2612.37850&lt;/a&gt;, &lt;a href="https://github.com/Lampese/s-word-problem"&gt;Lampese/s-word-problem&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.37850.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

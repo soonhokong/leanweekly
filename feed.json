@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau",
+   "title": "Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws",
+   "content_html": "<p>Certificates for these two relatives of checkers contain over a billion small claims, each checkable by looking one move ahead. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.47009\" rel=\"noopener\">A Lean 4 verifier</a>, proved in Lean to accept only if the starting position is a draw under the formalized rules, accepted them all; its Brazilian check took a single 25-hour run.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.47009\">arXiv:2612.47009</a>, <a href=\"https://paperswithlean.com/paper/2612.47009.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "Verification",
+    "game solving",
+    "draughts",
+    "verified checker"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f",
    "url": "https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f",
    "title": "Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4",
@@ -640,19 +653,6 @@
     "chatgpt",
     "mathlib",
     "functional analysis"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-yixuan-sun-proves-the-s-combinator-word-problem-decidable-formal",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-yixuan-sun-proves-the-s-combinator-word-problem-decidable-formal",
-   "title": "Yixuan Sun proves the S combinator word problem decidable, formalized in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.37850\" rel=\"noopener\">The paper</a> answers RTA Problem 97, asked by Barendregt in 1975: its algorithm decides whether two terms built from S and application are connected by finitely many applications of the S rule in either direction. The algorithm and its correctness proof are <a class=\"inl\" href=\"https://github.com/Lampese/s-word-problem\" rel=\"noopener\">formalized end to end</a> using only Lean 4 and its standard library.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.37850\">arXiv:2612.37850</a>, <a href=\"https://github.com/Lampese/s-word-problem\">Lampese/s-word-problem</a>, <a href=\"https://paperswithlean.com/paper/2612.37850.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "combinatory logic",
-    "decidability",
-    "open problem"
    ]
   }
  ]
