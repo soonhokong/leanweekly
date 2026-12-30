@@ -12,7 +12,7 @@
    "content_html": "<p>Each proof, a few hundred kilobytes and verifiable in milliseconds, shows that a set of Lean definitions and theorems is well-typed. Generating one for all of <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> took 42 minutes on a single RTX PRO 6000 GPU, and reusing it to certify the additional declarations in a Riemann Hypothesis formalization took 25 minutes.</p><p>Sources: <a href=\"https://blog.zksecurity.xyz/posts/vlean/\">blog.zksecurity.xyz</a></p>",
    "date_published": "2026-12-27T12:00:00Z",
    "tags": [
-    "Lean core",
+    "Verification",
     "proof checking",
     "cryptography",
     "mathlib"

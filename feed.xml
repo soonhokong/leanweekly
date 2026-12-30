@@ -12,7 +12,7 @@
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs</guid>
 <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
+<category>Verification</category>
 <description>&lt;p&gt;Each proof, a few hundred kilobytes and verifiable in milliseconds, shows that a set of Lean definitions and theorems is well-typed. Generating one for all of &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; took 42 minutes on a single RTX PRO 6000 GPU, and reusing it to certify the additional declarations in a Riemann Hypothesis formalization took 25 minutes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blog.zksecurity.xyz/posts/vlean/"&gt;blog.zksecurity.xyz&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>

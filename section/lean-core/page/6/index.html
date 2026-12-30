@@ -30,17 +30,8 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 6</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 191 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 6</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 190 items, newest first.</p></header>
 <div class="stream">
-<article class="card c-lean-core" id="2026-06-18-wojciech-r-owski-adds-the-cbv-tactic-to-grind-s-interactive-sym">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-06-11">Jun 11</time><button class="copy" type="button" hidden data-link="../../../../2026-06-18/#2026-06-18-wojciech-r-owski-adds-the-cbv-tactic-to-grind-s-interactive-sym" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Wojciech Różowski adds the cbv tactic to grind's interactive sym mode</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13971" rel="noopener">A merged Lean 4 pull request</a> by Wojciech Różowski makes the cbv tactic available inside <a class="inl" href="https://lean-lang.org/doc/reference/latest/The--grind--tactic/" rel="noopener">grind</a>'s interactive sym =&gt; mode. The tactic reduces the goal using call-by-value evaluation, supports at locations for hypotheses, and closes equation goals via refl when reduction finishes the proof.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13971" rel="noopener">lean4#13971</a></p>
-  </div>
-</article>
 <article class="card c-lean-core" id="2026-06-18-sofia-rodrigues-s-pull-request-linking-openssl-merged-into-lean">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -246,6 +237,15 @@
     <h2 class="card-title">Joachim Breitner's experimental nanobruijn kernel type-checks all of Mathlib</h2>
     <p class="card-text"><a class="inl" href="https://github.com/nomeata/nanobruijn" rel="noopener">nanobruijn</a>, an experimental Lean 4 type checker in Rust forked from nanoda_lib, keeps expressions as pure de Bruijn indices with shift-homomorphic caching, and type-checks all of <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> (670k declarations) with 0 errors and 0 timeouts. The code changes were written by Claude (Anthropic), directed by Joachim Breitner.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/nomeata/nanobruijn" rel="noopener">nomeata/nanobruijn</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-04-30-lake-gains-builtin-environment-linting-through-new-lake-lint-fla">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-04-22">Apr 22</time><button class="copy" type="button" hidden data-link="../../../../2026-04-30/#2026-04-30-lake-gains-builtin-environment-linting-through-new-lake-lint-fla" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lake gains builtin environment linting through new lake lint flags</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13431" rel="noopener">A pull request</a> by Wojciech Różowski, merged on 2026-04-22, adds builtin environment linting support to <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a>, accessible via <code>lake lint</code> flags such as <code>--builtin-lint</code> and <code>--clippy</code>. It also introduces two builtin linters upstreamed from <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> (<code>defLemma</code> and <code>checkUnivs</code>) and a <code>builtinLint</code> package configuration option.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13431" rel="noopener">lean4#13431</a></p>
   </div>
 </article>
 </div>
