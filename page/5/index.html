@@ -7,7 +7,7 @@
 <title>The latest, page 5 · Lean Weekly</title>
 <meta name="description" content="News about Lean, the theorem prover and programming language.">
 <link rel="preload" href="../../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="../../assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../../feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../../feed.json">
 <script defer src="../../assets/lw.js?v=d000a0f320"></script>
@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 5</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-19">Dec 19</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">GPT Astra 6.3 proves superpolynomial secret-sharing lower bound in Lean</h2>
+    <p class="card-text">Authors Jarosław Błasiok, Jeffrey Champion, Valerio Cini, Paul Lou and Giulio Malavolta checked <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000232&amp;version=1" rel="noopener">the formal statement</a>, <a class="inl" href="https://github.com/valeriocini/superpolynomial-secret-sharing" rel="noopener">a share-size bound for perfect schemes</a> (authorized sets learn the secret, others learn nothing); the proof's correctness rests on the Lean kernel and independent checkers. The best general bound previously known to the authors was László Csirmaz's (1997).</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000232&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/valeriocini/superpolynomial-secret-sharing" rel="noopener">valeriocini/superpolynomial-secret-sharing</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-22-ai-agent-autonomously-produces-lean-4-proof-of-gell-mann-brueckn">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -249,16 +258,6 @@
     <h2 class="card-title">Levant Labs' AnalogLean turns analog circuit netlists into machine-checked Lean theorems</h2>
     <p class="card-text"><a class="inl" href="https://github.com/levantlabs/analoglean" rel="noopener">AnalogLean</a> takes a SPICE netlist and ranges of process, supply and temperature, searches for a proof that the circuit meets its specification at every point, and has Lean check it. Examples include an OTA's loop gain of at least 100 on fitted Sky130 devices and a Miller buffer's phase margin of at least 30°.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/levantlabs/analoglean" rel="noopener">levantlabs/analoglean</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-21">Dec 21</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-kirolean-s-coding-agents-model-agent-harnesses-in-lean-and-prove" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">KiroLean's coding agents model agent harnesses in Lean and prove contracts</h2>
-    <p class="card-text">Yaroslav Kharkov, Ferhat Erata, Behrooz Omidvar-Tehrani, and Rajdeep Mukherjee applied <a class="inl" href="https://arxiv.org/abs/2612.33911" rel="noopener">KiroLean</a>, using Kiro CLI with Claude, to open-source KiroCrew, whose harness manages context, memory, and tools. The coding agents replayed Lean-found counterexamples against the Python implementation, and across 39 target contracts the analysis yielded six reproduced findings and two merged fixes.</p>
-    <figure class="media media-paper"><img src="../../assets/img/9307039c027cf4b2-480.webp" srcset="../../assets/img/9307039c027cf4b2-480.webp 480w, ../../assets/img/9307039c027cf4b2-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.33911" rel="noopener">arXiv:2612.33911</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.33911.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

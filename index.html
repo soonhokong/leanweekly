@@ -7,7 +7,7 @@
 <title>Lean Weekly</title>
 <meta name="description" content="News about Lean, the theorem prover and programming language.">
 <link rel="preload" href="./assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="./assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="./feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="./feed.json">
 <script defer src="./assets/lw.js?v=d000a0f320"></script>
@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <h1 class="sr-only">Lean Weekly: the latest news</h1>
 <div class="stream">
+<article class="card c-verification" id="2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="./section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-29">Dec 29</time><button class="copy" type="button" hidden data-link="./2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4</h2>
+    <p class="card-text">Anuj Sharma, Kunal Parewa and Suresh Kumar prove <a class="inl" href="https://arxiv.org/abs/2612.46395" rel="noopener">per-round error bounds</a> under arbitrary Byzantine submissions for rules such as Krum and Bulyan, the standard defense against faulty or malicious clients. Built on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> and optlib, <a class="inl" href="https://paperswithlean.com/paper/2612.46395.html" rel="noopener">the library</a> has no unproved steps; writing its specifications exposed a Robbins-Siegmund recurrence that Mathlib's conventions satisfy vacuously.</p>
+    <figure class="media media-paper"><img src="./assets/img/a680193b7c434bcc-480.webp" srcset="./assets/img/a680193b7c434bcc-480.webp 480w, ./assets/img/a680193b7c434bcc-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.46395" rel="noopener">arXiv:2612.46395</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.46395.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -255,16 +265,6 @@
     <h2 class="card-title">Distillery, from leanprover, automates specification abstraction for Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/distillery" rel="noopener">Distillery</a> turns a concrete program into a simpler abstract program and proves that the concrete program refines it, so properties proved of the abstract program also hold for the concrete one. It builds on Lean's vcgen tactic and generalizes AutoCorres2; a demo chains refinements from x86-64 machine code to a program over arrays.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/distillery" rel="noopener">leanprover/distillery</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="./section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-27">Dec 27</time><button class="copy" type="button" hidden data-link="./2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Michael Eaton adds Diesis Largo, a C# checker with a consistency proof</h2>
-    <p class="card-text">The <a class="inl" href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener">Lean Kernel Arena entry</a> uses <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the <a class="inl" href="https://github.com/michaelreaton/Diesis" rel="noopener">Diesis kernel</a>.</p>
-    <figure class="media"><img src="./assets/img/c63ec36e10d0d3c0-480.webp" srcset="./assets/img/c63ec36e10d0d3c0-480.webp 480w, ./assets/img/c63ec36e10d0d3c0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="600" alt="Prove your C# code right for every input. Independent proof checker for Lean 4. - michaelreaton/Diesis" loading="lazy" decoding="async"><figcaption class="credit">Image: github.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener">arena.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean-kernel-arena/pull/626" rel="noopener">lean-kernel-arena#626</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/michaelreaton/Diesis" rel="noopener">michaelreaton/Diesis</a></p>
   </div>
 </article>
 </div>

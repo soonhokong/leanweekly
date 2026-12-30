@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4</title>
+<link>https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;Anuj Sharma, Kunal Parewa and Suresh Kumar prove &lt;a class="inl" href="https://arxiv.org/abs/2612.46395" rel="noopener"&gt;per-round error bounds&lt;/a&gt; under arbitrary Byzantine submissions for rules such as Krum and Bulyan, the standard defense against faulty or malicious clients. Built on &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and optlib, &lt;a class="inl" href="https://paperswithlean.com/paper/2612.46395.html" rel="noopener"&gt;the library&lt;/a&gt; has no unproved steps; writing its specifications exposed a Robbins-Siegmund recurrence that Mathlib's conventions satisfy vacuously.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.46395"&gt;arXiv:2612.46395&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.46395.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn</title>
 <link>https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland</guid>
@@ -398,14 +406,6 @@
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.37850" rel="noopener"&gt;The paper&lt;/a&gt; answers RTA Problem 97, asked by Barendregt in 1975: its algorithm decides whether two terms built from S and application are connected by finitely many applications of the S rule in either direction. The algorithm and its correctness proof are &lt;a class="inl" href="https://github.com/Lampese/s-word-problem" rel="noopener"&gt;formalized end to end&lt;/a&gt; using only Lean 4 and its standard library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.37850"&gt;arXiv:2612.37850&lt;/a&gt;, &lt;a href="https://github.com/Lampese/s-word-problem"&gt;Lampese/s-word-problem&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.37850.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic's Claude, guided by Javier Cobos del Álamo, formalizes Matveev's theorem</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-anthropic-s-claude-guided-by-javier-cobos-del-lamo-formalizes-ma</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-anthropic-s-claude-guided-by-javier-cobos-del-lamo-formalizes-ma</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The complete Lean 4 and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; proof of Matveev's theorem (2000), an explicit lower bound for linear forms in logarithms of algebraic numbers, was written largely autonomously and assumes nothing beyond Lean's three standard axioms. &lt;a class="inl" href="https://github.com/jcobosmeta/lean-matveev-theorem" rel="noopener"&gt;The repository&lt;/a&gt; also proves Baker's theorem and the Baker–Wüstholz bound; no priority over other formalizations is claimed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000059&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/jcobosmeta/lean-matveev-theorem"&gt;jcobosmeta/lean-matveev-theorem&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

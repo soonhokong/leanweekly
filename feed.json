@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f",
+   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f",
+   "title": "Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4",
+   "content_html": "<p>Anuj Sharma, Kunal Parewa and Suresh Kumar prove <a class=\"inl\" href=\"https://arxiv.org/abs/2612.46395\" rel=\"noopener\">per-round error bounds</a> under arbitrary Byzantine submissions for rules such as Krum and Bulyan, the standard defense against faulty or malicious clients. Built on <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and optlib, <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.46395.html\" rel=\"noopener\">the library</a> has no unproved steps; writing its specifications exposed a Robbins-Siegmund recurrence that Mathlib's conventions satisfy vacuously.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.46395\">arXiv:2612.46395</a>, <a href=\"https://paperswithlean.com/paper/2612.46395.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "Verification",
+    "federated learning",
+    "robustness",
+    "mathlib"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland",
    "url": "https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland",
    "title": "Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn",
@@ -640,19 +653,6 @@
     "combinatory logic",
     "decidability",
     "open problem"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-anthropic-s-claude-guided-by-javier-cobos-del-lamo-formalizes-ma",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-anthropic-s-claude-guided-by-javier-cobos-del-lamo-formalizes-ma",
-   "title": "Anthropic's Claude, guided by Javier Cobos del Álamo, formalizes Matveev's theorem",
-   "content_html": "<p>The complete Lean 4 and <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> proof of Matveev's theorem (2000), an explicit lower bound for linear forms in logarithms of algebraic numbers, was written largely autonomously and assumes nothing beyond Lean's three standard axioms. <a class=\"inl\" href=\"https://github.com/jcobosmeta/lean-matveev-theorem\" rel=\"noopener\">The repository</a> also proves Baker's theorem and the Baker–Wüstholz bound; no priority over other formalizations is claimed.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000059&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/jcobosmeta/lean-matveev-theorem\">jcobosmeta/lean-matveev-theorem</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "number theory",
-    "ai formalization",
-    "palomar"
    ]
   }
  ]

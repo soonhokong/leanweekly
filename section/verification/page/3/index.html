@@ -7,7 +7,7 @@
 <title>Verification, page 3 · Lean Weekly</title>
 <meta name="description" content="Software, hardware, protocols, and cryptography verified with Lean.">
 <link rel="preload" href="../../../../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../../../assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="../../../../assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../../../../feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../../../../feed.json">
 <script defer src="../../../../assets/lw.js?v=d000a0f320"></script>
@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 3</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 256 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 3</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 257 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-19">Dec 19</time><button class="copy" type="button" hidden data-link="../../../../2026-12-19/#2026-12-19-verilean-s-sparkle-compiles-hardware-written-in-lean-4-to-system" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Verilean's Sparkle compiles hardware written in Lean 4 to SystemVerilog</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/Verilean/sparkle" rel="noopener">Sparkle</a> is a type-safe hardware description language whose verified synthesis commands return the synthesized module with a kernel-checked theorem that the module computes what the Lean source computes. Such theorems exist only for supported circuit shapes (others are refused) and do not cover the later optimizer, the printed SystemVerilog, or timing.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/Verilean/sparkle" rel="noopener">Verilean/sparkle</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-17-tacit-research-and-quint-apply-lean-proofs-to-machine-code-and-s">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -252,15 +261,6 @@
     <h2 class="card-title">QEDIT releases Keal for formal verification of Rust in Lean 4</h2>
     <p class="card-text">The <a class="inl" href="https://github.com/QED-it/keal" rel="noopener">experimental tool</a> orchestrates Charon and <a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener">Aeneas</a> (which translate Rust to Lean), pins the source and toolchain by commit, and rechecks the Lean models in CI on every push. Code outside Aeneas's supported subset surfaces as named holes in a committed gap report, each closed by a patch, hand-written fill or trusted axiom.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/QED-it/keal" rel="noopener">QED-it/keal</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-13-verified-systems-engineering-lab-s-tamalean-verifies-tamarin-mod">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-12">Dec 12</time><button class="copy" type="button" hidden data-link="../../../../2026-12-13/#2026-12-13-verified-systems-engineering-lab-s-tamalean-verifies-tamarin-mod" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Verified Systems Engineering Lab's Tamalean verifies Tamarin-modelled security protocols in Lean</h2>
-    <p class="card-text">The <a class="inl" href="https://github.com/verse-lab/tamalean" rel="noopener">library</a>, by Linard Arquint, Yueyang Feng and Ilya Sergey, states each lemma of a Tamarin model as a Lean proposition over all protocol traces. Its certify tactic runs an untrusted search, and the Lean kernel checks the result: a proof plan, through a checker proved sound in Lean, or an attack trace.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/verse-lab/tamalean" rel="noopener">verse-lab/tamalean</a><span class="dot" aria-hidden="true">·</span><a href="https://reservoir.lean-lang.org/@verse-lab/tamalean" rel="noopener">reservoir.lean-lang.org</a></p>
   </div>
 </article>
 </div>

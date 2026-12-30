@@ -7,7 +7,7 @@
 <title>The latest, page 7 · Lean Weekly</title>
 <meta name="description" content="News about Lean, the theorem prover and programming language.">
 <link rel="preload" href="../../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="../../assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../../feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../../feed.json">
 <script defer src="../../assets/lw.js?v=d000a0f320"></script>
@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 7</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-18">Dec 18</time><button class="copy" type="button" hidden data-link="../../2026-12-19/#2026-12-19-xihe-qiu-formalizes-erd-s-problem-52-s-integer-sum-product-bound" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Xihe Qiu formalizes Erdős problem 52's integer sum-product bound in Lean</h2>
+    <p class="card-text">For each ε between 0 and 1, every set of N integers has a sumset or product set of at least C times N to the power 2 − ε elements, with C positive and depending only on ε. <a class="inl" href="https://github.com/jxzd123452/erdos-52-lean" rel="noopener">The OpenAI Codex-assisted proof</a> combines finite entropy and sampling estimates with arithmetic logarithmic Jacobian bounds.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/jxzd123452/erdos-52-lean" rel="noopener">jxzd123452/erdos-52-lean</a><span class="dot" aria-hidden="true">·</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000108&amp;version=1" rel="noopener">palomar-registry.org</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-19-openai-codex-formalizes-finiteness-proof-for-hilbert-s-sixteenth">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -243,16 +252,6 @@
     <h2 class="card-title">Przemysław Uznański shows quadratic-time thin matrix multiplication, formalized in Lean</h2>
     <p class="card-text">Przemysław Uznański (Pathway) gives a circuit that applies an N-by-N matrix to N^0.49 vectors at once, over every field, with O(N²) field operations (additions and scalar multiplications included), the bound for one vector. The circuit's bilinear product count has an optimal leading constant, and <a class="inl" href="https://github.com/izulin/thinmatmul" rel="noopener">the Lean formalization</a> includes two proofs of the result.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/izulin/thinmatmul" rel="noopener">izulin/thinmatmul</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-17-agenticglobalizer-closes-24-of-212-open-miplib-2017-problems-wit">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-15">Dec 15</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-agenticglobalizer-closes-24-of-212-open-miplib-2017-problems-wit" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">AgenticGlobalizer closes 24 of 212 open MIPLIB 2017 problems with Lean-proved rules</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.25630" rel="noopener">AgenticGlobalizer's LLM agents</a> develop rules reformulating Mixed-Integer Programming models (linear constraints only) into MiniZinc models with high-level global constraints, proving each sound in Lean, though Lean does not certify the C++ implementations. On the remaining open problems, the method improves the best known solution on 8 and the best known lower bound on 81.</p>
-    <figure class="media media-paper"><img src="../../assets/img/788e15437444b20b-480.webp" srcset="../../assets/img/788e15437444b20b-480.webp 480w, ../../assets/img/788e15437444b20b-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.25630" rel="noopener">arXiv:2612.25630</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.25630.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

@@ -7,7 +7,7 @@
 <title>The latest, page 21 · Lean Weekly</title>
 <meta name="description" content="News about Lean, the theorem prover and programming language.">
 <link rel="preload" href="../../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="../../assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../../feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../../feed.json">
 <script defer src="../../assets/lw.js?v=d000a0f320"></script>
@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 21</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-11-17-qeclean-a-lean-framework-proves-an-ibm-quantum-code-has-distance">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-16">Nov 16</time><button class="copy" type="button" hidden data-link="../../2026-11-17/#2026-11-17-qeclean-a-lean-framework-proves-an-ibm-quantum-code-has-distance" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">QECLean, a Lean framework, proves an IBM quantum code has distance 24</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/QECLean/QECLean" rel="noopener">Stavan Jain, Nithin Raveendran and Aws Albarghouthi's framework</a>, built on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a>, backs every claimed property of quantum error-correcting codes with a machine-checked proof. Its new code combinators prove distance compositionally for large codes beyond algorithmic techniques (24 was previously only an upper bound), and it formalizes entire code families such as the surface code.</p>
+    <figure class="media media-paper"><img src="../../assets/img/8df294fe2fd23b4d-480.webp" srcset="../../assets/img/8df294fe2fd23b4d-480.webp 480w, ../../assets/img/8df294fe2fd23b4d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.21236" rel="noopener">arXiv:2611.21236</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/QECLean/QECLean" rel="noopener">QECLean/QECLean</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-11-17-hassana-labs-defines-eleutherai-s-pythia-14m-exactly-over-the-re">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -246,15 +256,6 @@
     <h2 class="card-title">okcontract publishes Solidity Spec, an executable formal model of Solidity in Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/okcontract/solidity-spec" rel="noopener">The Lean 4.29.0 package</a> targets Solidity 0.8.36 and comes with a paper on its semantics and trust boundary. Conformance checks compare selected executions with the pinned compiler and a local Cancun EVM; okcontract calls the formalization incomplete and notes that compiler compatibility, scoped to viaIR: true, is not a proof of general compiler conformance.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/okcontract/solidity-spec" rel="noopener">okcontract/solidity-spec</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-13-mathematics-inc-runs-linux-s-wireguard-handshake-code-in-lean-fi">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-13">Nov 13</time><button class="copy" type="button" hidden data-link="../../2026-11-13/#2026-11-13-mathematics-inc-runs-linux-s-wireguard-handshake-code-in-lean-fi" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">mathematics-inc runs Linux's WireGuard handshake code in Lean, finding undefined behaviour</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/mathematics-inc/wireguard-handshake-cerberus-lean" rel="noopener">The repository</a> holds the Cerberus Core of a program running a complete two-peer WireGuard handshake, as readable Lean modules with one definition per WireGuard C function. Running it under a C semantics in Cerberus-Lean produced output identical to an independent reference implementation and also found limitations of Cerberus and Cerberus-Lean.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/mathematics-inc/wireguard-handshake-cerberus-lean" rel="noopener">mathematics-inc/wireguard-handshake-cerberus-lean</a></p>
   </div>
 </article>
 </div>

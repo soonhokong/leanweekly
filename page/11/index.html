@@ -7,7 +7,7 @@
 <title>The latest, page 11 · Lean Weekly</title>
 <meta name="description" content="News about Lean, the theorem prover and programming language.">
 <link rel="preload" href="../../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/lw.css?v=ccdabc5137">
+<link rel="stylesheet" href="../../assets/lw.css?v=54fb88b738">
 <link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../../feed.xml">
 <link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../../feed.json">
 <script defer src="../../assets/lw.js?v=d000a0f320"></script>
@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 11</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-13">Dec 13</time><button class="copy" type="button" hidden data-link="../../2026-12-13/#2026-12-13-wenlan-wei-formalizes-jake-brukhman-s-proof-of-thomass-s-directe" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Wenlan Wei formalizes Jake Brukhman's proof of Thomassé's directed path conjecture</h2>
+    <p class="card-text">The <a class="inl" href="https://github.com/weiwenlan/thomasse-directed-path-lean" rel="noopener">Lean 4 formalization</a>, registered on <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000019&amp;version=1" rel="noopener">Palomar</a>, covers the preprint's whole argument that every finite nonempty oriented graph (no arcs in both directions) of minimum outdegree at least d contains a directed path of length 2d. It was AI-generated with the GitHub Copilot CLI agent running Claude Opus 5.5 and is not human-refereed.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000019&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/weiwenlan/thomasse-directed-path-lean" rel="noopener">weiwenlan/thomasse-directed-path-lean</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-13-qedit-releases-keal-for-formal-verification-of-rust-in-lean-4">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -247,16 +256,6 @@
     <h2 class="card-title">GitHub user maria-rcks encodes Chile's constitution as a Lean 4 program</h2>
     <p class="card-text">The <a class="inl" href="https://github.com/maria-rcks/chiLEAN" rel="noopener">chiLEAN repository</a> replays all 1,009 edits since 1980 byte for byte, checked by Lean's kernel. It finds that 26,898 of the 55,985 words in force (48.0%) regulate things that already happened, and lists 15 contradictions: 2 proved in Lean, the rest found by an AI-assisted reading that no lawyer has reviewed.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/maria-rcks/chiLEAN" rel="noopener">maria-rcks/chiLEAN</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-12-ye-yang-has-ai-agents-write-quantlib-changes-and-lean-proof-comp">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-10">Dec 10</time><button class="copy" type="button" hidden data-link="../../2026-12-12/#2026-12-12-ye-yang-has-ai-agents-write-quantlib-changes-and-lean-proof-comp" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Ye Yang has AI agents write QuantLib changes and Lean proof companions</h2>
-    <p class="card-text">Eight of nine changes to QuantLib, a quantitative-finance library, carried <a class="inl" href="https://github.com/runchee/proof-companion" rel="noopener">a companion</a>: a machine-checked Lean theorem stating the value, limit or bound the change claims. Deriving one limit showed an engine silently depends on the smoothness of its interpolated exercise boundary, which the C++ cannot check; changes cost 0.17M to 4.5M output tokens each.</p>
-    <figure class="media media-paper"><img src="../../assets/img/46d4943feb397957-480.webp" srcset="../../assets/img/46d4943feb397957-480.webp 480w, ../../assets/img/46d4943feb397957-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.16166" rel="noopener">arXiv:2612.16166</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.16166.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/runchee/proof-companion" rel="noopener">runchee/proof-companion</a></p>
   </div>
 </article>
 </div>
