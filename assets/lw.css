@@ -231,7 +231,7 @@ mark { background: var(--mark); color: inherit; padding: 0 1px; }
   .card.fresh, .card:target { animation: none; }
 }
 
-/* stat/: news items per month (lw/assets/month-chart.js, D3). */
+/* stats/: news items per month (lw/assets/month-chart.js, D3). */
 .stat { margin: 0; padding: 16px 18px 10px; border-bottom: 1px solid var(--rule); }
 .stat-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 10px; padding: 0; list-style: none;
   font: 400 13px/1.4 var(--sans); color: var(--graphite); }

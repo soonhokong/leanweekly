@@ -1,4 +1,4 @@
-/* Lean Weekly: the chart on stat/ (news items per month, stacked by section).
+/* Lean Weekly: the chart on stats/ (news items per month, stacked by section).
    Drawn with D3 v7, self-hosted in assets/vendor/. The numbers come from the
    JSON in #stat-data; the table under the chart shows the same numbers, so the
    page reads without JavaScript. Colors are the section inks of lw.css (CSS

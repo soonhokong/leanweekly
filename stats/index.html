@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<script src="../assets/theme.js?v=1fe176d120"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean news by month · Lean Weekly</title>
+<meta name="description" content="News items per month, December 2025 to December 2026, by section.">
+<link rel="preload" href="../assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/lw.css?v=d036e81e53">
+<link rel="alternate" type="application/rss+xml" title="Lean Weekly (RSS)" href="../feed.xml">
+<link rel="alternate" type="application/feed+json" title="Lean Weekly (JSON Feed)" href="../feed.json">
+<script defer src="../assets/lw.js?v=d000a0f320"></script>
+<script defer src="../assets/vendor/d3.min.js"></script>
+<script defer src="../assets/month-chart.js?v=716fa97d49"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the news</a>
+<header class="bar">
+<div class="bar-row">
+  <div class="brand"><a class="wordmark" href="../" aria-label="Lean Weekly"><img class="logo" src="../assets/lean-logo.svg" alt="Lean" width="80" height="30"><span>Weekly</span></a>
+  <p class="tagline">News about Lean, the theorem prover and programming language.</p></div>
+  <button class="theme" type="button" hidden aria-label="Switch to night mode"><svg class="i-moon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+  <form class="search" role="search" action="../search/" method="get">
+    <label class="sr-only" for="q">Search Lean news</label>
+    <input id="q" name="q" type="search" placeholder="Search Lean news" autocomplete="off" spellcheck="false" aria-controls="search-results" aria-expanded="false">
+    <kbd aria-hidden="true">/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </form>
+</div>
+<nav class="tabs" aria-label="Sections"><a class="t-latest" href="../">Latest</a><a class="t-ai" href="../section/ai/">AI and formalization</a><a class="t-verification" href="../section/verification/">Verification</a><a class="t-lean-core" href="../section/lean-core/">Lean core</a><a class="t-papers" href="../section/papers/">Papers and events</a><span class="tabs-gap"></span><a class="quiet" href="../stats/">Stats</a><a class="quiet" href="../about/">About</a><a class="quiet" href="../feed.xml">RSS</a></nav>
+</header>
+<main id="main">
+<div class="frame"><div class="timeline">
+<header class="page-head"><h1 class="page-title">Lean news by month</h1><p class="page-blurb">902 items since December 2025, counted in the month of the news. The latest month runs to Dec 30.</p></header>
+<figure class="stat"><ul class="stat-legend"><li class="c-ai"><span class="sw"></span><a href="../section/ai/">AI and formalization</a></li><li class="c-verification"><span class="sw"></span><a href="../section/verification/">Verification</a></li><li class="c-lean-core"><span class="sw"></span><a href="../section/lean-core/">Lean core</a></li><li class="c-papers"><span class="sw"></span><a href="../section/papers/">Papers and events</a></li></ul><div id="stat-chart"></div><p class="stat-readout" id="stat-readout" aria-live="polite"></p></figure>
+<div class="stat-numbers"><table class="stat-table"><caption>The numbers</caption><thead><tr><th scope="col">Month</th><th scope="col">AI and formalization</th><th scope="col">Verification</th><th scope="col">Lean core</th><th scope="col">Papers and events</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row"><span class="m-long">December 2026</span><span class="m-short">Dec 2026</span></th><td>188</td><td>127</td><td>17</td><td>25</td><td>357</td></tr><tr><th scope="row"><span class="m-long">November 2026</span><span class="m-short">Nov 2026</span></th><td>98</td><td>72</td><td>17</td><td>22</td><td>209</td></tr><tr><th scope="row"><span class="m-long">October 2026</span><span class="m-short">Oct 2026</span></th><td>26</td><td>30</td><td>24</td><td>11</td><td>91</td></tr><tr><th scope="row"><span class="m-long">September 2026</span><span class="m-short">Sep 2026</span></th><td>4</td><td>7</td><td>18</td><td>5</td><td>34</td></tr><tr><th scope="row"><span class="m-long">August 2026</span><span class="m-short">Aug 2026</span></th><td>13</td><td>2</td><td>23</td><td>7</td><td>45</td></tr><tr><th scope="row"><span class="m-long">July 2026</span><span class="m-short">Jul 2026</span></th><td>1</td><td>3</td><td>20</td><td>6</td><td>30</td></tr><tr><th scope="row"><span class="m-long">June 2026</span><span class="m-short">Jun 2026</span></th><td>1</td><td>1</td><td>13</td><td>3</td><td>18</td></tr><tr><th scope="row"><span class="m-long">May 2026</span><span class="m-short">May 2026</span></th><td>1</td><td>2</td><td>19</td><td>4</td><td>26</td></tr><tr><th scope="row"><span class="m-long">April 2026</span><span class="m-short">Apr 2026</span></th><td>3</td><td>6</td><td>14</td><td>7</td><td>30</td></tr><tr><th scope="row"><span class="m-long">March 2026</span><span class="m-short">Mar 2026</span></th><td>4</td><td>2</td><td>5</td><td>10</td><td>21</td></tr><tr><th scope="row"><span class="m-long">February 2026</span><span class="m-short">Feb 2026</span></th><td>0</td><td>4</td><td>12</td><td>3</td><td>19</td></tr><tr><th scope="row"><span class="m-long">January 2026</span><span class="m-short">Jan 2026</span></th><td>3</td><td>2</td><td>8</td><td>6</td><td>19</td></tr><tr><th scope="row"><span class="m-long">December 2025</span><span class="m-short">Dec 2025</span></th><td>0</td><td>1</td><td>1</td><td>1</td><td>3</td></tr></tbody><tfoot><tr><th scope="row">All months</th><td>342</td><td>259</td><td>191</td><td>110</td><td>902</td></tr></tfoot></table></div>
+<script type="application/json" id="stat-data">{"label": "News items per month, December 2025 to December 2026", "topics": [{"slug": "ai", "label": "AI and formalization"}, {"slug": "verification", "label": "Verification"}, {"slug": "lean-core", "label": "Lean core"}, {"slug": "papers", "label": "Papers and events"}], "months": [{"month": "2025-12", "ai": 0, "verification": 1, "lean-core": 1, "papers": 1, "total": 3}, {"month": "2026-01", "ai": 3, "verification": 2, "lean-core": 8, "papers": 6, "total": 19}, {"month": "2026-02", "ai": 0, "verification": 4, "lean-core": 12, "papers": 3, "total": 19}, {"month": "2026-03", "ai": 4, "verification": 2, "lean-core": 5, "papers": 10, "total": 21}, {"month": "2026-04", "ai": 3, "verification": 6, "lean-core": 14, "papers": 7, "total": 30}, {"month": "2026-05", "ai": 1, "verification": 2, "lean-core": 19, "papers": 4, "total": 26}, {"month": "2026-06", "ai": 1, "verification": 1, "lean-core": 13, "papers": 3, "total": 18}, {"month": "2026-07", "ai": 1, "verification": 3, "lean-core": 20, "papers": 6, "total": 30}, {"month": "2026-08", "ai": 13, "verification": 2, "lean-core": 23, "papers": 7, "total": 45}, {"month": "2026-09", "ai": 4, "verification": 7, "lean-core": 18, "papers": 5, "total": 34}, {"month": "2026-10", "ai": 26, "verification": 30, "lean-core": 24, "papers": 11, "total": 91}, {"month": "2026-11", "ai": 98, "verification": 72, "lean-core": 17, "papers": 22, "total": 209}, {"month": "2026-12", "ai": 188, "verification": 127, "lean-core": 17, "papers": 25, "total": 357}]}</script>
+</div></div>
+</main>
+<p class="sr-only" id="status" role="status" aria-live="polite"></p>
+<footer class="foot"><div class="foot-in"><p><a href="../about/">About</a> · <a href="../search/">Search</a> · <a href="../stats/">Stats</a> · <a href="../feed.xml">RSS</a> · <a href="../feed.json">JSON Feed</a></p></div></footer>
+</body>
+</html>
