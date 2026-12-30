@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core, page 7</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 190 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core, page 7</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 191 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-04-30-lake-gains-builtin-environment-linting-through-new-lake-lint-fla">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-04-22">Apr 22</time><button class="copy" type="button" hidden data-link="../../../../2026-04-30/#2026-04-30-lake-gains-builtin-environment-linting-through-new-lake-lint-fla" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lake gains builtin environment linting through new lake lint flags</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/13431" rel="noopener">A pull request</a> by Wojciech Różowski, merged on 2026-04-22, adds builtin environment linting support to <a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener">Lake</a>, accessible via <code>lake lint</code> flags such as <code>--builtin-lint</code> and <code>--clippy</code>. It also introduces two builtin linters upstreamed from <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> (<code>defLemma</code> and <code>checkUnivs</code>) and a <code>builtinLint</code> package configuration option.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/13431" rel="noopener">lean4#13431</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-04-30-leo-de-moura-merges-fixes-for-lean-s-sym-framework-and-sym-mode">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -238,15 +247,6 @@
     <h2 class="card-title">Leo de Moura tests Claude-assisted refactoring of Lean's grind and Sym modules</h2>
     <p class="card-text">Leo de Moura opened <a class="inl" href="https://github.com/leanprover/lean4/pull/12448" rel="noopener">leanprover/lean4#12448</a>, a pull request that refactors the <code>grind</code> and <code>Sym</code> modules using Claude-assisted code transformations as an experiment in AI-aided code maintenance. The pull request is marked &quot;do not merge&quot;.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/12448" rel="noopener">lean4#12448</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-02-05-leo-de-moura-s-lean-change-stops-simp-from-simplifying-instances">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-02-05">Feb 5</time><button class="copy" type="button" hidden data-link="../../../../2026-02-05/#2026-02-05-leo-de-moura-s-lean-change-stops-simp-from-simplifying-instances" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Leo de Moura's Lean change stops simp from simplifying instances by default</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/12244" rel="noopener">The pull request</a>, merged on 2026-02-05, ensures simp does not &quot;simplify&quot; instances by default, since doing so creates non-standard instances that cause problems in <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a>. The old behavior can be retrieved with simp +instances, and the backward compatibility flag for dsimp also deactivates the change.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/12244" rel="noopener">lean4#12244</a></p>
   </div>
 </article>
 </div>

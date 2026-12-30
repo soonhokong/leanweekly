@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems](https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs): Lean core, 2026-12-27
 - [Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs](https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori): AI and formalization, 2026-12-28
 - [David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4](https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e): Verification, 2026-12-27
 - [Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws](https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau): Verification, 2026-12-29
@@ -103,7 +104,6 @@
 - [Yanmohan Wang and Ziyuan Zhao prove logarithmic lower bound for longest-path transversals](https://leanweekly.news/2026-12-23/#2026-12-23-yanmohan-wang-and-ziyuan-zhao-prove-logarithmic-lower-bound-for): Papers and events, 2026-12-21
 - [Four authors prove Thompson's group F isn't automatic, using AI and Lean](https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a): AI and formalization, 2026-12-22
 - [Tim Gehrunger proves Nash-Williams' matroid intersection conjecture in Lean with GPT-6.3 Astra](https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu): AI and formalization, 2026-12-19
-- [GPT Astra 6.3 proves superpolynomial secret-sharing lower bound in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound): AI and formalization, 2026-12-19
 
 ## Weeks (Friday to Thursday)
 

@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs",
+   "title": "Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems",
+   "content_html": "<p>Each proof, a few hundred kilobytes and verifiable in milliseconds, shows that a set of Lean definitions and theorems is well-typed. Generating one for all of <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> took 42 minutes on a single RTX PRO 6000 GPU, and reusing it to certify the additional declarations in a Riemann Hypothesis formalization took 25 minutes.</p><p>Sources: <a href=\"https://blog.zksecurity.xyz/posts/vlean/\">blog.zksecurity.xyz</a></p>",
+   "date_published": "2026-12-27T12:00:00Z",
+   "tags": [
+    "Lean core",
+    "proof checking",
+    "cryptography",
+    "mathlib"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori",
    "title": "Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs",
@@ -640,19 +653,6 @@
     "ai",
     "combinatorial optimizati",
     "spanning trees"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje",
-   "title": "Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4",
-   "content_html": "<p>Brian Rabern and Chris Vlessis directed AI agents in developing and <a class=\"inl\" href=\"https://github.com/brianrabern/bkdb\" rel=\"noopener\">formalizing two proofs</a> of the 1977 conjecture on coloring graphs of maximum degree at least nine. The first was completed on 22 December, independently of Wang's proof (submitted to arXiv on 20 December); the second, presented in <a class=\"inl\" href=\"https://arxiv.org/abs/2612.39535\" rel=\"noopener\">the paper</a>, combines ideas from both.</p><p>Sources: <a href=\"https://github.com/brianrabern/bkdb\">brianrabern/bkdb</a>, <a href=\"https://arxiv.org/abs/2612.39535\">arXiv:2612.39535</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "graph coloring",
-    "ai agents",
-    "combinatorics"
    ]
   }
  ]

@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<category>Lean core</category>
+<description>&lt;p&gt;Each proof, a few hundred kilobytes and verifiable in milliseconds, shows that a set of Lean definitions and theorems is well-typed. Generating one for all of &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; took 42 minutes on a single RTX PRO 6000 GPU, and reusing it to certify the additional declarations in a Riemann Hypothesis formalization took 25 minutes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blog.zksecurity.xyz/posts/vlean/"&gt;blog.zksecurity.xyz&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;Prompted by Jannis Blauth and Rico Zenklusen, GPT-Astra 6.3 constructed, for any x in the spanning tree polytope, &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1" rel="noopener"&gt;a tree costing at most x&lt;/a&gt; whose edges on every cut number at most a constant times the cut's x-mass, plus a distribution with exact edge marginals. &lt;a class="inl" href="https://github.com/JannisBl/cost-preserving-thin-trees" rel="noopener"&gt;All 13 numbered results&lt;/a&gt; are formalized, including polynomial-time bounds.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/JannisBl/cost-preserving-thin-trees"&gt;JannisBl/cost-preserving-thin-trees&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000173&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Brian Rabern and Chris Vlessis prove the Borodin-Kostochka conjecture in Lean 4</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-brian-rabern-and-chris-vlessis-prove-the-borodin-kostochka-conje</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Brian Rabern and Chris Vlessis directed AI agents in developing and &lt;a class="inl" href="https://github.com/brianrabern/bkdb" rel="noopener"&gt;formalizing two proofs&lt;/a&gt; of the 1977 conjecture on coloring graphs of maximum degree at least nine. The first was completed on 22 December, independently of Wang's proof (submitted to arXiv on 20 December); the second, presented in &lt;a class="inl" href="https://arxiv.org/abs/2612.39535" rel="noopener"&gt;the paper&lt;/a&gt;, combines ideas from both.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/brianrabern/bkdb"&gt;brianrabern/bkdb&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.39535"&gt;arXiv:2612.39535&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
