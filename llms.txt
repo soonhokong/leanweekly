@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs](https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori): AI and formalization, 2026-12-28
+- [David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4](https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e): Verification, 2026-12-27
 - [Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws](https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau): Verification, 2026-12-29
 - [Lean4FL formalizes Byzantine-robust aggregation guarantees for federated learning in Lean 4](https://leanweekly.news/2026-12-29/#2026-12-29-lean4fl-formalizes-byzantine-robust-aggregation-guarantees-for-f): Verification, 2026-12-29
 - [Andrew V. Sutherland independently checks Lean proofs of Langlands reciprocity for GLn](https://leanweekly.news/2026-12-29/#2026-12-29-andrew-v-sutherland-independently-checks-lean-proofs-of-langland): AI and formalization, 2026-12-29
@@ -102,8 +104,6 @@
 - [Four authors prove Thompson's group F isn't automatic, using AI and Lean](https://leanweekly.news/2026-12-23/#2026-12-23-four-authors-prove-thompson-s-group-f-isn-t-automatic-using-ai-a): AI and formalization, 2026-12-22
 - [Tim Gehrunger proves Nash-Williams' matroid intersection conjecture in Lean with GPT-6.3 Astra](https://leanweekly.news/2026-12-22/#2026-12-22-tim-gehrunger-proves-nash-williams-matroid-intersection-conjectu): AI and formalization, 2026-12-19
 - [GPT Astra 6.3 proves superpolynomial secret-sharing lower bound in Lean](https://leanweekly.news/2026-12-22/#2026-12-22-gpt-astra-6-3-proves-superpolynomial-secret-sharing-lower-bound): AI and formalization, 2026-12-19
-- [AI agent autonomously produces Lean 4 proof of Gell-Mann-Brueckner formula](https://leanweekly.news/2026-12-22/#2026-12-22-ai-agent-autonomously-produces-lean-4-proof-of-gell-mann-brueckn): AI and formalization, 2026-12-21
-- [Keshav Srinivasan answers Yates's Problem negatively, with a Lean formalization](https://leanweekly.news/2026-12-22/#2026-12-22-keshav-srinivasan-answers-yates-s-problem-negatively-with-a-lean): AI and formalization, 2026-12-18
 
 ## Weeks (Friday to Thursday)
 
@@ -151,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 30, 2026](https://leanweekly.news/2026-12-30/items.md)
 - [Published Dec 29, 2026](https://leanweekly.news/2026-12-29/items.md)
 - [Published Dec 28, 2026](https://leanweekly.news/2026-12-28/items.md)
 - [Published Dec 27, 2026](https://leanweekly.news/2026-12-27/items.md)

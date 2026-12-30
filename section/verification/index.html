@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 258 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 259 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-27">Dec 27</time><button class="copy" type="button" hidden data-link="../../2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/David-Berghaus/fastloop" rel="noopener">FastLoop</a>, an inference library for looped language models (which reuse a block of layers several times per token), decodes more than twice as fast as four-loop decoding on Dory1.0-4B. <a class="inl" href="https://arxiv.org/abs/2612.43564" rel="noopener">The Mathlib-based proof</a>, with no admitted lemmas, shows the parallel decoder emits the same tokens as sequential decoding in exact arithmetic, for greedy and top-p sampling.</p>
+    <figure class="media media-paper"><img src="../../assets/img/a2e1a1b0b0ffa702-480.webp" srcset="../../assets/img/a2e1a1b0b0ffa702-480.webp 480w, ../../assets/img/a2e1a1b0b0ffa702-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.43564" rel="noopener">arXiv:2612.43564</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/David-Berghaus/fastloop" rel="noopener">David-Berghaus/fastloop</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.43564.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -248,16 +258,6 @@
     <p class="card-text">Haoran Ding, Zhaoguo Wang, and Martin Rinard's <a class="inl" href="https://arxiv.org/abs/2612.35716" rel="noopener">Anchor</a> generates specifications and proofs top-down and flags trusted external specifications that no function could implement, which hid bugs in every previously verified system tested. On the kernel, Anchor identified seven bugs and two top-level specification issues, confirmed by Lean developers; fixing them produced <a class="inl" href="https://paperswithlean.com/paper/2612.35716.html" rel="noopener">the verification</a>.</p>
     <figure class="media media-paper"><img src="../../assets/img/e61feec138180e9d-480.webp" srcset="../../assets/img/e61feec138180e9d-480.webp 480w, ../../assets/img/e61feec138180e9d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.35716" rel="noopener">arXiv:2612.35716</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.35716.html" rel="noopener">paperswithlean.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-23-son-ho-guillaume-boisseau-and-aymeric-fromherz-prove-borrow-chec">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-21">Dec 21</time><button class="copy" type="button" hidden data-link="../../2026-12-23/#2026-12-23-son-ho-guillaume-boisseau-and-aymeric-fromherz-prove-borrow-chec" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Son Ho, Guillaume Boisseau, and Aymeric Fromherz prove borrow-checking soundness in Lean</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.35978" rel="noopener">Borrow Calculus</a>, a type system for Rust-like borrow checking (a practical approach to memory safety), generalizes mutable borrows by separating a current and a promised type. AI agents helped prove it sound against a low-level, heap-based semantics in <a class="inl" href="https://paperswithlean.com/paper/2612.35978.html" rel="noopener">a Lean development</a> of about 964k lines, and a prototype checker supports most rustc borrow-checking tests.</p>
-    <figure class="media media-paper"><img src="../../assets/img/bce44ee676e76ec7-480.webp" srcset="../../assets/img/bce44ee676e76ec7-480.webp 480w, ../../assets/img/bce44ee676e76ec7-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="949" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.35978" rel="noopener">arXiv:2612.35978</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.35978.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

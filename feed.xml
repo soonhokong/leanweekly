@@ -6,7 +6,23 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;For each fixed t, &lt;a class="inl" href="https://arxiv.org/abs/2612.45155" rel="noopener"&gt;the deterministic algorithm&lt;/a&gt; decides whether a P_t-free graph (with no induced path on t vertices) has a coloring respecting lists drawn from three colors; polynomial algorithms were previously known only up to P_9-free graphs. The proof, developed with ChatGPT, is reported as formally verified in Lean 4, according to &lt;a class="inl" href="https://paperswithlean.com/paper/2612.45155.html" rel="noopener"&gt;paperswithlean.com&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.45155"&gt;arXiv:2612.45155&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.45155.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/David-Berghaus/fastloop" rel="noopener"&gt;FastLoop&lt;/a&gt;, an inference library for looped language models (which reuse a block of layers several times per token), decodes more than twice as fast as four-loop decoding on Dory1.0-4B. &lt;a class="inl" href="https://arxiv.org/abs/2612.43564" rel="noopener"&gt;The Mathlib-based proof&lt;/a&gt;, with no admitted lemmas, shows the parallel decoder emits the same tokens as sequential decoding in exact arithmetic, for greedy and top-p sampling.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.43564"&gt;arXiv:2612.43564&lt;/a&gt;, &lt;a href="https://github.com/David-Berghaus/fastloop"&gt;David-Berghaus/fastloop&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.43564.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws</title>
 <link>https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau</link>
@@ -390,22 +406,6 @@
 <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;Brian Rabern and Chris Vlessis directed AI agents in developing and &lt;a class="inl" href="https://github.com/brianrabern/bkdb" rel="noopener"&gt;formalizing two proofs&lt;/a&gt; of the 1977 conjecture on coloring graphs of maximum degree at least nine. The first was completed on 22 December, independently of Wang's proof (submitted to arXiv on 20 December); the second, presented in &lt;a class="inl" href="https://arxiv.org/abs/2612.39535" rel="noopener"&gt;the paper&lt;/a&gt;, combines ideas from both.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/brianrabern/bkdb"&gt;brianrabern/bkdb&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.39535"&gt;arXiv:2612.39535&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Alex Gu disproves Graham's pebbling conjecture in Lean, with LLM assistance</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Fan R. K. Chung recorded the conjecture in 1989: the pebbling number (the fewest pebbles that, however placed, can reach any vertex) of a Cartesian product of two connected finite graphs never exceeds the product of theirs. Using a graph with two vertices 10^32 apart, &lt;a class="inl" href="https://github.com/fireflyprotector/graham-pebbling-lean" rel="noopener"&gt;the proof&lt;/a&gt; refutes the Formal Conjectures statement as written.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000186&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/fireflyprotector/graham-pebbling-lean"&gt;fireflyprotector/graham-pebbling-lean&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>ChatGPT develops Lean-checked proof answering Grothendieck's 1955 (LF)-space question</title>
-<link>https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;In 1955 Grothendieck asked whether an (LF)-space is complete whenever all its closed bounded subsets are complete. Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner and Jochen Wengenroth answer no over the real and complex fields; ChatGPT generated &lt;a class="inl" href="https://paperswithlean.com/paper/2612.38577.html" rel="noopener"&gt;the Lean 4 formalization&lt;/a&gt;, checked with Lean 4.19.0 and &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.38577"&gt;arXiv:2612.38577&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.38577.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

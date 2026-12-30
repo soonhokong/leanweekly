@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-shenwei-huang-and-yidong-zhou-give-polynomial-time-list-3-colori",
+   "title": "Shenwei Huang and Yidong Zhou give polynomial-time list 3-coloring for P_t-free graphs",
+   "content_html": "<p>For each fixed t, <a class=\"inl\" href=\"https://arxiv.org/abs/2612.45155\" rel=\"noopener\">the deterministic algorithm</a> decides whether a P_t-free graph (with no induced path on t vertices) has a coloring respecting lists drawn from three colors; polynomial algorithms were previously known only up to P_9-free graphs. The proof, developed with ChatGPT, is reported as formally verified in Lean 4, according to <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.45155.html\" rel=\"noopener\">paperswithlean.com</a>.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.45155\">arXiv:2612.45155</a>, <a href=\"https://paperswithlean.com/paper/2612.45155.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "graph coloring",
+    "chatgpt",
+    "algorithms"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e",
+   "title": "David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/David-Berghaus/fastloop\" rel=\"noopener\">FastLoop</a>, an inference library for looped language models (which reuse a block of layers several times per token), decodes more than twice as fast as four-loop decoding on Dory1.0-4B. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.43564\" rel=\"noopener\">The Mathlib-based proof</a>, with no admitted lemmas, shows the parallel decoder emits the same tokens as sequential decoding in exact arithmetic, for greedy and top-p sampling.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.43564\">arXiv:2612.43564</a>, <a href=\"https://github.com/David-Berghaus/fastloop\">David-Berghaus/fastloop</a>, <a href=\"https://paperswithlean.com/paper/2612.43564.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-27T12:00:00Z",
+   "tags": [
+    "Verification",
+    "llm inference",
+    "looped models",
+    "mathlib"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau",
    "url": "https://leanweekly.news/2026-12-29/#2026-12-29-victor-naumik-and-vasily-naumik-prove-russian-and-brazilian-drau",
    "title": "Victor Naumik and Vasily Naumik prove Russian and Brazilian draughts are draws",
@@ -627,32 +653,6 @@
     "graph coloring",
     "ai agents",
     "combinatorics"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-alex-gu-disproves-graham-s-pebbling-conjecture-in-lean-with-llm",
-   "title": "Alex Gu disproves Graham's pebbling conjecture in Lean, with LLM assistance",
-   "content_html": "<p>Fan R. K. Chung recorded the conjecture in 1989: the pebbling number (the fewest pebbles that, however placed, can reach any vertex) of a Cartesian product of two connected finite graphs never exceeds the product of theirs. Using a graph with two vertices 10^32 apart, <a class=\"inl\" href=\"https://github.com/fireflyprotector/graham-pebbling-lean\" rel=\"noopener\">the proof</a> refutes the Formal Conjectures statement as written.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000186&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/fireflyprotector/graham-pebbling-lean\">fireflyprotector/graham-pebbling-lean</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "graph theory",
-    "counterexample",
-    "formal conjectures"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195",
-   "url": "https://leanweekly.news/2026-12-24/#2026-12-24-chatgpt-develops-lean-checked-proof-answering-grothendieck-s-195",
-   "title": "ChatGPT develops Lean-checked proof answering Grothendieck's 1955 (LF)-space question",
-   "content_html": "<p>In 1955 Grothendieck asked whether an (LF)-space is complete whenever all its closed bounded subsets are complete. Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner and Jochen Wengenroth answer no over the real and complex fields; ChatGPT generated <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.38577.html\" rel=\"noopener\">the Lean 4 formalization</a>, checked with Lean 4.19.0 and <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.38577\">arXiv:2612.38577</a>, <a href=\"https://paperswithlean.com/paper/2612.38577.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "chatgpt",
-    "mathlib",
-    "functional analysis"
    ]
   }
  ]
