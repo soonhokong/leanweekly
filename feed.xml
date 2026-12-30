@@ -284,7 +284,7 @@
 <link>https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo</guid>
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
+<category>Verification</category>
 <description>&lt;p&gt;The &lt;a class="inl" href="https://argument.xyz/blog/ix-0-5/" rel="noopener"&gt;alpha release&lt;/a&gt; includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://argument.xyz/blog/ix-0-5/"&gt;argument.xyz&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>

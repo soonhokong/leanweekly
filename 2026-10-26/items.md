@@ -13,9 +13,6 @@ window_end: 2026-10-26
 ## Verification in practice
 
 - **John Zhuoyang Ye and Jens Palsberg verify fault-tolerant quantum compilation in Lean.** The paper introduces QPPM, a language for Pauli-product measurement programs, and verifies lowering of Clifford+T circuits to QPPM and an optimizer that eliminates measurements, fuses and reorders rotations, and schedules logical rounds. On QASMBench, verified fusion and scheduling reduce logical measurement depth by a median of 17.9%. ([arXiv:2610.31694](https://arxiv.org/abs/2610.31694), [paperswithlean.com](https://paperswithlean.com/paper/2610.31694.html))
-
-## Lean core and ecosystem
-
 - **cedar-policy publishes lean-parser-generator, which generates validated LR(1) parsers in Lean.** The tool turns an LR(1) grammar in a .lig file into a compiled Lean parser, plus certificates that Lean checks to prove the parser agrees with a generated dependent specification. It follows the a-posteriori validation architecture also used by Menhir's verified back end, so the automaton construction and code generator need not be trusted. ([cedar-policy/lean-parser-generator](https://github.com/cedar-policy/lean-parser-generator))
 
 ## Papers, events, press

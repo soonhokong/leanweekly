@@ -454,7 +454,7 @@
    "content_html": "<p>The <a class=\"inl\" href=\"https://argument.xyz/blog/ix-0-5/\" rel=\"noopener\">alpha release</a> includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.</p><p>Sources: <a href=\"https://argument.xyz/blog/ix-0-5/\">argument.xyz</a></p>",
    "date_published": "2026-12-24T12:00:00Z",
    "tags": [
-    "Lean core",
+    "Verification",
     "compiler",
     "kernel",
     "zkvm"

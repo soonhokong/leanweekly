@@ -30,7 +30,7 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 190 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Lean core</h1><p class="page-blurb">Lean releases, the compiler, tactics, Lake, Verso, libraries, kernels, and checkers. 177 items, newest first.</p></header>
 <div class="stream">
 <article class="card c-lean-core" id="2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f">
   <span class="avatar" aria-hidden="true">λ</span>
@@ -49,16 +49,6 @@
     <p class="card-text">The <a class="inl" href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener">Lean Kernel Arena entry</a> uses <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the <a class="inl" href="https://github.com/michaelreaton/Diesis" rel="noopener">Diesis kernel</a>.</p>
     <figure class="media"><img src="../../assets/img/c63ec36e10d0d3c0-480.webp" srcset="../../assets/img/c63ec36e10d0d3c0-480.webp 480w, ../../assets/img/c63ec36e10d0d3c0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="600" alt="Prove your C# code right for every input. Independent proof checker for Lean 4. - michaelreaton/Diesis" loading="lazy" decoding="async"><figcaption class="credit">Image: github.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener">arena.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean-kernel-arena/pull/626" rel="noopener">lean-kernel-arena#626</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/michaelreaton/Diesis" rel="noopener">michaelreaton/Diesis</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-24">Dec 24</time><button class="copy" type="button" hidden data-link="../../2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean</h2>
-    <p class="card-text">The <a class="inl" href="https://argument.xyz/blog/ix-0-5/" rel="noopener">alpha release</a> includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.</p>
-    <figure class="media"><img src="../../assets/img/c215124cdfe849c0-480.webp" srcset="../../assets/img/c215124cdfe849c0-480.webp 480w, ../../assets/img/c215124cdfe849c0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="630" alt="Argument Computer Corporation — Accelerate Certified Computing." loading="lazy" decoding="async"><figcaption class="credit">Image: argument.xyz</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://argument.xyz/blog/ix-0-5/" rel="noopener">argument.xyz</a></p>
   </div>
 </article>
 <article class="card c-lean-core" id="2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly">
@@ -106,16 +96,6 @@
     <h2 class="card-title">Lean Kernel Arena adds soulgem checker, proved sound against a kernel specification</h2>
     <p class="card-text">Spec_K, a declarative specification of the kernel's rules, builds on <a class="inl" href="https://github.com/digama0/lean4lean" rel="noopener">lean4lean</a>'s typing judgment and admits no proof of False: every environment it admits has a model in <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>'s set theory. Spec_K admits <a class="inl" href="https://arena.lean-lang.org/checker/soulgem/" rel="noopener">the pinned v4.36.0 Init and Mathlib exports</a> apart from their axioms outside the core; Lean's compiler and runtime are trusted.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-kernel-arena/pull/536" rel="noopener">lean-kernel-arena#536</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/gonercat/soulgem" rel="noopener">gonercat/soulgem</a><span class="dot" aria-hidden="true">·</span><a href="https://arena.lean-lang.org/checker/soulgem/" rel="noopener">arena.lean-lang.org</a></p>
-  </div>
-</article>
-<article class="card c-lean-core" id="2026-12-17-hugging-face-hub-now-renders-lean-4-files-natively-in-all-repos">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-17">Dec 17</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-hugging-face-hub-now-renders-lean-4-files-natively-in-all-repos" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Hugging Face Hub now renders Lean 4 files natively in all repos</h2>
-    <p class="card-text">The default <a class="inl" href="https://huggingface.co/docs/hub/formal-proofs" rel="noopener">Statements view</a> shows what a file defines and proves, with proofs folded behind a toggle and unfinished proofs (sorry, admit, and #exit) highlighted in red. An Outline sidebar on desktop lists every declaration, and Lean 4 syntax highlighting also works in Model Cards, Dataset Cards, Discussions, and Pull Requests.</p>
-    <figure class="media"><img src="../../assets/img/1bf75d3590dd9fcc-480.webp" srcset="../../assets/img/1bf75d3590dd9fcc-480.webp 480w, ../../assets/img/1bf75d3590dd9fcc-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="648" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: huggingface.co</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://huggingface.co/docs/hub/formal-proofs" rel="noopener">huggingface.co</a></p>
   </div>
 </article>
 <article class="card c-lean-core" id="2026-12-17-sebastian-ullrich-replaces-gmp-with-verified-big-number-arithmet">
@@ -199,16 +179,6 @@
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arena.lean-lang.org/checker/slean/" rel="noopener">arena.lean-lang.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/vjeux/slean" rel="noopener">vjeux/slean</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean-kernel-arena/pull/451" rel="noopener">lean-kernel-arena#451</a></p>
   </div>
 </article>
-<article class="card c-lean-core" id="2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe">
-  <span class="avatar" aria-hidden="true">λ</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-10">Dec 10</time><button class="copy" type="button" hidden data-link="../../2026-12-15/#2026-12-15-vaibhav-bajpai-and-oliver-rheinbach-re-check-the-riemann-hypothe" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Vaibhav Bajpai and Oliver Rheinbach re-check the Riemann Hypothesis formalization with QED_LEAF</h2>
-    <p class="card-text">QED_LEAF adds checks atop Lean 4.35.0's validation layer (lake check, lake <a class="inl" href="https://github.com/leanprover/comparator" rel="noopener">comparator</a>): it protects theorem statements, allows only approved axioms and compiled code, and decides through a Lean function with 20 proved theorems. The formalization (70,418 modules including imports) passed in 8 hours 39 minutes, and QED_LEAF rejected or refused all 20 test attacks.</p>
-    <figure class="media media-paper"><img src="../../assets/img/548c4485daa0bed5-480.webp" srcset="../../assets/img/548c4485daa0bed5-480.webp 480w, ../../assets/img/548c4485daa0bed5-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.17783" rel="noopener">arXiv:2612.17783</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/vaibhav-baj/QED_LEAF" rel="noopener">vaibhav-baj/QED_LEAF</a></p>
-  </div>
-</article>
 <article class="card c-lean-core" id="2026-12-09-yoichi-hirai-adds-con-panqueque-a-verified-checker-to-lean-kerne">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -253,6 +223,33 @@
     <h2 class="card-title">Leo de Moura makes equation lemmas keep <code>have</code>s instead of inlining them</h2>
     <p class="card-text">Keeping them avoids duplicating their values and preserves the join points that <code>do</code> notation introduces, which <code>vcgen +jp</code> needs to produce 2 verification conditions instead of 2ⁿ⁺¹ for <code>n</code> sequential <code>if</code>s. Sebastian Graf added <code>@[vcgen_rintro]</code>, <a class="inl" href="https://github.com/leanprover/lean4/pull/16291" rel="noopener">an attribute</a> that tells <code>vcgen</code> how to destructure a binder while it introduces the binders of a goal.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16208" rel="noopener">lean4#16208</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16235" rel="noopener">lean4#16235</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16291" rel="noopener">lean4#16291</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-11-19-julia-himmel-reimplements-lean-s-io-process-spawn-using-libuv">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-16">Nov 16</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-julia-himmel-reimplements-lean-s-io-process-spawn-using-libuv" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Julia Himmel reimplements Lean's IO.Process.spawn using libuv</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/16418" rel="noopener">The merged pull request</a> fixes a number of bugs on all platforms and makes spawning much faster in processes that use a lot of memory. In a breaking change, spawn now throws an error if the command cannot be started; previously, on POSIX platforms, spawn succeeded and the child exited with code 255.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16418" rel="noopener">lean4#16418</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-11-19-lean-s-ci-now-builds-and-tests-lean-beam-on-every-linux-run">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-13">Nov 13</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-lean-s-ci-now-builds-and-tests-lean-beam-on-every-linux-run" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean's CI now builds and tests Lean Beam on every Linux run</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean-beam" rel="noopener">Lean Beam</a> (leanprover/lean-beam) lets AI agents try commands and tactics in a file's context without changing its source. Sebastian Ullrich's <a class="inl" href="https://github.com/leanprover/lean4/pull/16447" rel="noopener">pull request #16447</a> makes PRs that break Lean Beam's build or tests fail before reaching a nightly, and unstamped PR toolchains now bundle it like releases do.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean-beam" rel="noopener">leanprover/lean-beam</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/16447" rel="noopener">lean4#16447</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-11-19-lean-4-repository-has-10-056-github-stars">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-19">Nov 19</time><button class="copy" type="button" hidden data-link="../../2026-11-19/#2026-11-19-lean-4-repository-has-10-056-github-stars" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Lean 4 repository has 10,056 GitHub stars</h2>
+    <p class="card-text">The <a class="inl" href="https://github.com/leanprover/lean4" rel="noopener">leanprover/lean4 repository</a>, home of the Lean 4 programming language and theorem prover, has 10,056 stars on GitHub. The repository was created in April 2018, and GitHub lists its language as Lean.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4" rel="noopener">leanprover/lean4</a></p>
   </div>
 </article>
 </div>

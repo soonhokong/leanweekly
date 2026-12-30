@@ -30,8 +30,17 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 2</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 260 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 2</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 266 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-24-anrg-usc-s-rattle2rust-checks-risc-v-machine-code-from-scalar-ra">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-24">Dec 24</time><button class="copy" type="button" hidden data-link="../../../../2026-12-24/#2026-12-24-anrg-usc-s-rattle2rust-checks-risc-v-machine-code-from-scalar-ra" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">ANRG USC's Rattle2Rust checks RISC-V machine code from scalar Rattle in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/ANRGUSC/rattle2rust" rel="noopener">Rattle2Rust</a>'s experimental route to RV32 (32-bit RISC-V) goes through safe, allocation-free no_std Rust, whereas Anthropic's pinned compiler supports x86-64 Linux only. All 14 upstream functions with explicit postcondition proofs have AnTT and Lean checks, and Lean verified domains and result relations for 28 RV32 images; whole-crate resolution, MIR simulation and program effects remain open.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/ANRGUSC/rattle2rust" rel="noopener">ANRGUSC/rattle2rust</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-23-llm-based-system-anchor-produces-the-first-verification-of-lean">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -250,16 +259,6 @@
     <h2 class="card-title">Shreyas Srinivas releases LeanVHDL, which embeds and simulates VHDL in Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/Shreyas4991/LeanVHDL" rel="noopener">The GPL-3.0-only project</a> currently supports a subset of VHDL-2008 and renders waveforms in the Infoview. The embedding was largely written by AI under Shreyas Srinivas's step-by-step guidance; the end goal is to make <a class="inl" href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/LeanVHDL.20.3A.20VHDL.20in.20Lean/with/653372912" rel="noopener">LeanVHDL</a> a complete replacement for GHDL and to export enough information for downstream repositories to verify circuits.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/Shreyas4991/LeanVHDL" rel="noopener">Shreyas4991/LeanVHDL</a><span class="dot" aria-hidden="true">·</span><a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/LeanVHDL.20.3A.20VHDL.20in.20Lean/with/653372912" rel="noopener">leanprover.zulipchat.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-22-jonas-lindstr-m-and-coauthors-machine-check-lottery-fairness-pro">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-20">Dec 20</time><button class="copy" type="button" hidden data-link="../../../../2026-12-22/#2026-12-22-jonas-lindstr-m-and-coauthors-machine-check-lottery-fairness-pro" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Jonas Lindstrøm and coauthors machine-check lottery fairness proofs in Lean 4</h2>
-    <p class="card-text">Jonas Lindstrøm, Kostas Kryptos Chalkias, and Lam-Anh Phan prove fairness for <a class="inl" href="https://arxiv.org/abs/2612.32948" rel="noopener">an on-chain lottery</a> built from hash-only commit-reveal duels and implement it on the Sui blockchain. Lean 4 checks <a class="inl" href="https://paperswithlean.com/paper/2612.32948.html" rel="noopener">a composition theorem</a> lifting duel fairness to multiplayer lotteries (apart from one lemma) and the classical random-oracle proofs; quantum proofs are by hand.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/9fd069b33585014a-480.webp" srcset="../../../../assets/img/9fd069b33585014a-480.webp 480w, ../../../../assets/img/9fd069b33585014a-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.32948" rel="noopener">arXiv:2612.32948</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.32948.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>
