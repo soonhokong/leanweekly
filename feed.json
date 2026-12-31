@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally",
+   "title": "Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.46499\" rel=\"noopener\">The paper</a> bounds the number of unit circles containing at least k of N points in the plane and deduces an explicit improvement of the 4/3 exponent in Erdős's unit-distance problem, following the key ideas of the 2026 OpenAI proof. Its main results are formalized in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a>, with no placeholders.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.46499.html\">paperswithlean.com</a>, <a href=\"https://arxiv.org/abs/2612.46499\">arXiv:2612.46499</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "combinatorics",
+    "erdős problems",
+    "mathlib"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali",
+   "title": "Silvio Franz, Giorgio Parisi and Federico Ricci-Tersenghi formalize spin-glass proof in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.47081\" rel=\"noopener\">The paper</a> proves replica symmetry breaking (non-concentration of the overlap of two replicas) at low temperature in two long-range spin glasses, with or without a random field. The whole paper is formalized in Lean 4 and checked with <a class=\"inl\" href=\"https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/\" rel=\"noopener\">Lake</a> in paranoid mode; a Zenodo artifact contains source files, verification scripts and axiom audits.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.47081\">arXiv:2612.47081</a>, <a href=\"https://paperswithlean.com/paper/2612.47081.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-29T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "spin glasses",
+    "mathematical physics",
+    "formalization"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with",
    "title": "Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization",
@@ -627,32 +653,6 @@
     "graph theory",
     "coloring",
     "formalization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-gabriel-aiden-and-coauthors-formalize-the-intrexagon-theorem-on",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-gabriel-aiden-and-coauthors-formalize-the-intrexagon-theorem-on",
-   "title": "Gabriel Aiden and coauthors formalize the Intrexagon theorem on knots in Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000013&amp;version=1\" rel=\"noopener\">The theorem</a> says every nontrivial knot, tame or wild, has six points that, joined in order by straight segments, form an inscribed hexagonal trefoil. The authors used ChatGPT to develop and formalize <a class=\"inl\" href=\"https://github.com/FloatingRobotHead/Intrexagon\" rel=\"noopener\">the proof</a>; corollaries such as Fáry–Milnor (total curvature strictly greater than 4π) are verified with Lean and the <a class=\"inl\" href=\"https://github.com/leanprover/con-ron\" rel=\"noopener\">con-ron</a> kernel.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000013&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/FloatingRobotHead/Intrexagon\">FloatingRobotHead/Intrexagon</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "knot theory",
-    "chatgpt",
-    "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-answer-simon-thomas-s-question-on-finite-groups-with-l",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-answer-simon-thomas-s-question-on-finite-groups-with-l",
-   "title": "AI agents answer Simon Thomas's question on finite groups, with Lean proof",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.41408\" rel=\"noopener\">Hazel Mak's paper</a> answers a question of Simon Thomas in the negative: if some iterated automorphism group of a finite group is isomorphic to the group, its automorphism group already is. A system of AI agents found the argument and produced a complete <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.41408.html\" rel=\"noopener\">13,451-line Lean proof</a> that uses <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> and only the standard axioms.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.41408\">arXiv:2612.41408</a>, <a href=\"https://paperswithlean.com/paper/2612.41408.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "ai agents",
-    "group theory",
-    "mathlib"
    ]
   }
  ]

@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally): AI and formalization, 2026-12-29
+- [Silvio Franz, Giorgio Parisi and Federico Ricci-Tersenghi formalize spin-glass proof in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali): AI and formalization, 2026-12-29
 - [Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization](https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with): Papers and events, 2026-12-30
 - [Taifeng Yi proves Kinyon's conjecture on automorphic loops in Lean 4](https://leanweekly.news/2026-12-30/#2026-12-30-taifeng-yi-proves-kinyon-s-conjecture-on-automorphic-loops-in-le): AI and formalization, 2026-12-25
 - [Radosław Szwedek shows H^∞ fails the compact approximation property, checked in Lean](https://leanweekly.news/2026-12-30/#2026-12-30-rados-aw-szwedek-shows-h-fails-the-compact-approximation-propert): AI and formalization, 2026-12-30
@@ -102,8 +104,6 @@
 - [Harmonic's Aristotle, an AI that formally verifies code, now supports C++](https://leanweekly.news/2026-12-23/#2026-12-23-harmonic-s-aristotle-an-ai-that-formally-verifies-code-now-suppo): Verification, 2026-12-21
 - [Lei Yang and coauthors formalize adaptive clinical trial theory in Lean 4](https://leanweekly.news/2026-12-23/#2026-12-23-lei-yang-and-coauthors-formalize-adaptive-clinical-trial-theory): Verification, 2026-12-22
 - [Bram Cohen publishes Lean 4 certification of few-time signature coverage bound](https://leanweekly.news/2026-12-23/#2026-12-23-bram-cohen-publishes-lean-4-certification-of-few-time-signature): Verification, 2026-12-23
-- [Mark Harman, Peter O'Hearn and coauthors argue verified software still needs testing](https://leanweekly.news/2026-12-23/#2026-12-23-mark-harman-peter-o-hearn-and-coauthors-argue-verified-software): Verification, 2026-12-19
-- [The-Anh Vu-Le reports a NumPy Poisson sampler bias, partly checked in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-the-anh-vu-le-reports-a-numpy-poisson-sampler-bias-partly-checke): Verification, 2026-12-23
 
 ## Weeks (Friday to Thursday)
 
@@ -151,6 +151,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Dec 31, 2026](https://leanweekly.news/2026-12-31/items.md)
 - [Published Dec 30, 2026](https://leanweekly.news/2026-12-30/items.md)
 - [Published Dec 29, 2026](https://leanweekly.news/2026-12-29/items.md)
 - [Published Dec 28, 2026](https://leanweekly.news/2026-12-28/items.md)

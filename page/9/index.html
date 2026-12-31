@@ -32,6 +32,24 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 9</h1></header>
 <div class="stream">
+<article class="card c-lean-core" id="2026-12-17-sebastian-ullrich-cuts-import-lean-instructions-and-mathlib-buil">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-11">Dec 11</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-sebastian-ullrich-cuts-import-lean-instructions-and-mathlib-buil" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Sebastian Ullrich cuts <code>import Lean</code> instructions and Mathlib build time</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/leanprover/lean4/pull/17073" rel="noopener">One pull request</a> stops importing the compiler's specialization cache, so <code>import Lean</code> in a non-module file uses 31% fewer instructions (unchanged in a module file). <a class="inl" href="https://github.com/leanprover/lean4/pull/17009" rel="noopener">Another</a> reduces <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> build wall-clock time by 2.1% and build instructions by 0.85%.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/17073" rel="noopener">lean4#17073</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/leanprover/lean4/pull/17009" rel="noopener">lean4#17009</a></p>
+  </div>
+</article>
+<article class="card c-lean-core" id="2026-12-17-henrik-b-ving-added-stratified-epr-support-to-the-epr-tactic">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-04">Dec 4</time><button class="copy" type="button" hidden data-link="../../2026-12-17/#2026-12-17-henrik-b-ving-added-stratified-epr-support-to-the-epr-tactic" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Henrik Böving added stratified EPR support to the <code>epr</code> tactic</h2>
+    <p class="card-text">The tactic now supports functions on uninterpreted types, as long as the functions cannot create infinitely many ground terms. A new option, <code>eprRepairStratification</code>, heuristically tries to cut out parts of a problem to bring it into this form, and <a class="inl" href="https://github.com/leanprover/lean4/pull/16986" rel="noopener">the pull request</a> reports substantial progress on the <a class="inl" href="https://veil.dev/" rel="noopener">Veil</a> benchmark.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/16986" rel="noopener">lean4#16986</a></p>
+  </div>
+</article>
 <article class="card c-lean-core" id="2026-12-17-leo-de-moura-fixes-and-speeds-up-match-and-smart-unfolding">
   <span class="avatar" aria-hidden="true">λ</span>
   <div class="card-main">
@@ -244,25 +262,6 @@
     <p class="card-text">Vasily Ionin, Artem Kuzminskiy, Roman Mikhailov and Artem Semidetnov prove that for the smash product of the mod-four Moore space and the quaternionic projective plane, the identity has order four while the 102nd homotopy group has exponent sixteen. The conjectured bound is eight; <a class="inl" href="https://github.com/madoka-wizard/barratt-conjecture" rel="noopener">the Lean formalization</a> constructs a class whose eighth multiple is nonzero.</p>
     <figure class="media media-paper"><img src="../../assets/img/d14ce8fb7736230c-480.webp" srcset="../../assets/img/d14ce8fb7736230c-480.webp 480w, ../../assets/img/d14ce8fb7736230c-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.20276" rel="noopener">arXiv:2612.20276</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/madoka-wizard/barratt-conjecture" rel="noopener">madoka-wizard/barratt-conjecture</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-16-claude-and-codex-agents-formalize-h-a-helfgott-s-major-arcs-theo">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-15">Dec 15</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-claude-and-codex-agents-formalize-h-a-helfgott-s-major-arcs-theo" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Claude and Codex agents formalize H. A. Helfgott's major arcs theorem</h2>
-    <p class="card-text">Steve Hubbard's <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000064&amp;version=1" rel="noopener">Palomar registry entry</a> proves Theorem 1.1 of &quot;Major arcs for Goldbach's problem&quot; with two inputs as explicit hypotheses, never axioms: Platt's verification of the generalized Riemann hypothesis for Dirichlet L-functions and a zero counting bound from H. A. Helfgott's book. The entry, offered for human audit, claims neither ternary nor binary Goldbach.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000064&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/sthubbar/goldbach-lean" rel="noopener">sthubbar/goldbach-lean</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-16-sidhartha-mani-and-pj-prove-kahn-s-2001-conjecture-on-independen">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-16">Dec 16</time><button class="copy" type="button" hidden data-link="../../2026-12-16/#2026-12-16-sidhartha-mani-and-pj-prove-kahn-s-2001-conjecture-on-independen" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Sidhartha Mani and Pj prove Kahn's 2001 conjecture on independent sets</h2>
-    <p class="card-text">The conjecture says that among d-regular graphs on 2dr vertices, r disjoint copies of K_{d,d} have the most independent sets of every size. It was known only for large graphs; Pj's <a class="inl" href="https://mastodon.social/@pj_is_your_boi/117793300292211122" rel="noopener">Mastodon post</a> says the new proof covers every regular graph and was checked by computer.</p>
-    <figure class="media"><img src="../../assets/img/01776fd9bd29c84d-480.webp" srcset="../../assets/img/01776fd9bd29c84d-480.webp 480w, ../../assets/img/01776fd9bd29c84d-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="1200" height="1553" alt="First page of the paper &quot;Kahn&#x27;s conjecture on independent sets of a fixed size in regular graphs&quot; by Sidhartha Mani and Pranjal Mittal, showing the title, authors and abstract." loading="lazy" decoding="async"><figcaption class="credit">Image: mastodon.social</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://mastodon.social/@pj_is_your_boi/117793300292211122" rel="noopener">mastodon.social</a></p>
   </div>
 </article>
 </div>

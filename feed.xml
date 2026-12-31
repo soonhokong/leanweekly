@@ -6,7 +6,23 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.46499" rel="noopener"&gt;The paper&lt;/a&gt; bounds the number of unit circles containing at least k of N points in the plane and deduces an explicit improvement of the 4/3 exponent in Erdős's unit-distance problem, following the key ideas of the 2026 OpenAI proof. Its main results are formalized in Lean 4 with &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt;, with no placeholders.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://paperswithlean.com/paper/2612.46499.html"&gt;paperswithlean.com&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.46499"&gt;arXiv:2612.46499&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Silvio Franz, Giorgio Parisi and Federico Ricci-Tersenghi formalize spin-glass proof in Lean</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.47081" rel="noopener"&gt;The paper&lt;/a&gt; proves replica symmetry breaking (non-concentration of the overlap of two replicas) at low temperature in two long-range spin glasses, with or without a random field. The whole paper is formalized in Lean 4 and checked with &lt;a class="inl" href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/" rel="noopener"&gt;Lake&lt;/a&gt; in paranoid mode; a Zenodo artifact contains source files, verification scripts and axiom audits.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.47081"&gt;arXiv:2612.47081&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.47081.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with</link>
@@ -390,22 +406,6 @@
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The conjecture, previously proved only for very large degrees, says every finite simple graph with maximum degree at least nine is colorable with one color fewer than that degree unless it contains a clique of that order. &lt;a class="inl" href="https://paperswithlean.com/paper/2612.33470.html" rel="noopener"&gt;The paper&lt;/a&gt; credits a Lean 4 formalization and an independent Lean 4 proof by Rabern and Vlessis.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://paperswithlean.com/paper/2612.33470.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gabriel Aiden and coauthors formalize the Intrexagon theorem on knots in Lean</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-gabriel-aiden-and-coauthors-formalize-the-intrexagon-theorem-on</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-gabriel-aiden-and-coauthors-formalize-the-intrexagon-theorem-on</guid>
-<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000013&amp;amp;version=1" rel="noopener"&gt;The theorem&lt;/a&gt; says every nontrivial knot, tame or wild, has six points that, joined in order by straight segments, form an inscribed hexagonal trefoil. The authors used ChatGPT to develop and formalize &lt;a class="inl" href="https://github.com/FloatingRobotHead/Intrexagon" rel="noopener"&gt;the proof&lt;/a&gt;; corollaries such as Fáry–Milnor (total curvature strictly greater than 4π) are verified with Lean and the &lt;a class="inl" href="https://github.com/leanprover/con-ron" rel="noopener"&gt;con-ron&lt;/a&gt; kernel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000013&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/FloatingRobotHead/Intrexagon"&gt;FloatingRobotHead/Intrexagon&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI agents answer Simon Thomas's question on finite groups, with Lean proof</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-answer-simon-thomas-s-question-on-finite-groups-with-l</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-answer-simon-thomas-s-question-on-finite-groups-with-l</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.41408" rel="noopener"&gt;Hazel Mak's paper&lt;/a&gt; answers a question of Simon Thomas in the negative: if some iterated automorphism group of a finite group is isomorphic to the group, its automorphism group already is. A system of AI agents found the argument and produced a complete &lt;a class="inl" href="https://paperswithlean.com/paper/2612.41408.html" rel="noopener"&gt;13,451-line Lean proof&lt;/a&gt; that uses &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; and only the standard axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.41408"&gt;arXiv:2612.41408&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.41408.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
