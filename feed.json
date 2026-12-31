@@ -6,6 +6,45 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with",
+   "title": "Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization",
+   "content_html": "<p>The conjecture asserts a space lower bound for data structures reporting set intersections within a given query time; <a class=\"inl\" href=\"https://arxiv.org/abs/2612.48857\" rel=\"noopener\">Brandon Smith's deterministic word-RAM structure</a> uses polynomially less space. The <a class=\"inl\" href=\"https://github.com/BrandonSmithJ/SSI-disproof\" rel=\"noopener\">Lean development</a> covers the construction, reporting correctness, and asymptotic bounds in an explicit cost model, builds on Przemysław Uznański's matrix multiplication formalization, and contains no admitted statements.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.48857\">arXiv:2612.48857</a>, <a href=\"https://github.com/BrandonSmithJ/SSI-disproof\">BrandonSmithJ/SSI-disproof</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "Papers and events",
+    "data structures",
+    "complexity",
+    "formalization"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-taifeng-yi-proves-kinyon-s-conjecture-on-automorphic-loops-in-le",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-taifeng-yi-proves-kinyon-s-conjecture-on-automorphic-loops-in-le",
+   "title": "Taifeng Yi proves Kinyon's conjecture on automorphic loops in Lean 4",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://arxiv.org/abs/2612.48658\" rel=\"noopener\">preprint</a> shows that every finite simple automorphic loop (a possibly nonassociative structure sharing a symmetry that groups have) is a group, so Lagrange's and Cauchy's theorems hold for all finite automorphic loops. The <a class=\"inl\" href=\"https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops\" rel=\"noopener\">Lean 4 proof</a>, developed with extensive use of GPT 6.3 Astra in Codex, avoids the classification of finite simple groups.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.48658\">arXiv:2612.48658</a>, <a href=\"https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops\">TaifengYi/Finite-Simple-Automorphic-Loops</a></p>",
+   "date_published": "2026-12-25T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "algebra",
+    "ai-assisted proof",
+    "conjecture"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-rados-aw-szwedek-shows-h-fails-the-compact-approximation-propert",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-rados-aw-szwedek-shows-h-fails-the-compact-approximation-propert",
+   "title": "Radosław Szwedek shows H^∞ fails the compact approximation property, checked in Lean",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://arxiv.org/abs/2612.48940\" rel=\"noopener\">paper</a> exhibits a norm-compact set on which every weakly compact operator misses the identity by at least 62/67, answering a question left open after Liu and Shen proved H^∞ fails the approximation property. A <a class=\"inl\" href=\"https://arxiv.org/src/2612.48940v1/anc\" rel=\"noopener\">Lean 4 companion</a> formalizes all sixteen numbered results, including both proofs of the main theorem.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.48940\">arXiv:2612.48940</a>, <a href=\"https://paperswithlean.com/paper/2612.48940.html\">paperswithlean.com</a>, <a href=\"https://arxiv.org/src/2612.48940v1/anc\">arXiv:2612.48940v1</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "functional analysis",
+    "formalization",
+    "arxiv"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r",
    "title": "Scott Moeller and Bhaskar Krishnamachari prove Stateright-TL's Rust kernel sound in Lean",
@@ -614,45 +653,6 @@
     "ai agents",
     "group theory",
     "mathlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-dave-goel-proves-in-lean-that-smale-s-mean-value-constant-exceed",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-dave-goel-proves-in-lean-that-smale-s-mean-value-constant-exceed",
-   "title": "Dave Goel proves in Lean that Smale's mean value constant exceeds 1.1559837",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559\" rel=\"noopener\">The constant</a> is the smallest factor in an inequality relating a complex polynomial's values at a point and at some critical point; the previous best lower bound, 1.1018, is due to Aneesh Jatar and Tuen Wai Ng. The <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000285&amp;version=1\" rel=\"noopener\">Palomar registry</a> checked four theorems, none with a hypothesis from the literature or from a computation.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000285&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559\">david44hello/paper_smale-mean-value-constant-exceeds-1-1559</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "complex analysis",
-    "polynomials",
-    "palomar"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-anthropic-s-claude-finds-a-new-ppt-squared-counterexample-in-bre",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-anthropic-s-claude-finds-a-new-ppt-squared-counterexample-in-bre",
-   "title": "Anthropic's Claude finds a new PPT-squared counterexample in Brett Kuprel's Lean project",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/Kuprel/oqm-c12\" rel=\"noopener\">Claude's PPT (positive partial transpose) maps</a>, through dimensions 6, 25 and 10, refute the conjecture that the composition of two PPT maps is always entanglement breaking. <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000080&amp;version=1\" rel=\"noopener\">A finite check modulo the prime 7001</a>, evaluated by the Lean kernel, proves this; OpenAI, and Tomás Correia and Islam Faisal, had already disproved the conjecture in 2026.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000080&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/Kuprel/oqm-c12\">Kuprel/oqm-c12</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "quantum",
-    "counterexample",
-    "claude"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-saurabh-kumar-formalizes-elliptic-curve-pairings-and-miller-s-al",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-saurabh-kumar-formalizes-elliptic-curve-pairings-and-miller-s-al",
-   "title": "Saurabh Kumar formalizes elliptic curve pairings and Miller's algorithm in Lean",
-   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/sorukumar/ec-pairings-miller-lean\" rel=\"noopener\">Mathlib-based formalization</a> proves ten theorems on Weil reciprocity and the Weil, Tate and Ate pairings, ending with a kernel-checked evaluation of the optimal Ate pairing on BLS12-381, a curve used by Ethereum, Zcash and Filecoin. The proofs, 17,989 lines with no sorry or native_decide, were mostly drafted by AI agents (Gemini and Claude).</p><p>Sources: <a href=\"https://github.com/sorukumar/ec-pairings-miller-lean\">sorukumar/ec-pairings-miller-lean</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000194&amp;version=1\">palomar-registry.org</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "elliptic curves",
-    "cryptography",
-    "ai-assisted"
    ]
   }
  ]

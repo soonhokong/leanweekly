@@ -4,6 +4,9 @@
 
 ## Latest items
 
+- [Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization](https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with): Papers and events, 2026-12-30
+- [Taifeng Yi proves Kinyon's conjecture on automorphic loops in Lean 4](https://leanweekly.news/2026-12-30/#2026-12-30-taifeng-yi-proves-kinyon-s-conjecture-on-automorphic-loops-in-le): AI and formalization, 2026-12-25
+- [Radosław Szwedek shows H^∞ fails the compact approximation property, checked in Lean](https://leanweekly.news/2026-12-30/#2026-12-30-rados-aw-szwedek-shows-h-fails-the-compact-approximation-propert): AI and formalization, 2026-12-30
 - [Scott Moeller and Bhaskar Krishnamachari prove Stateright-TL's Rust kernel sound in Lean](https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r): Verification, 2026-12-30
 - [Peking University's AI for Math team releases ReasLib and ReasAtlas](https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat): AI and formalization, 2026-12-30
 - [Honghao Fu and coauthors prove LIN-MIP* = RE, with a Lean formalization](https://leanweekly.news/2026-12-30/#2026-12-30-honghao-fu-and-coauthors-prove-lin-mip-re-with-a-lean-formalizat): AI and formalization, 2026-12-30
@@ -101,9 +104,6 @@
 - [Bram Cohen publishes Lean 4 certification of few-time signature coverage bound](https://leanweekly.news/2026-12-23/#2026-12-23-bram-cohen-publishes-lean-4-certification-of-few-time-signature): Verification, 2026-12-23
 - [Mark Harman, Peter O'Hearn and coauthors argue verified software still needs testing](https://leanweekly.news/2026-12-23/#2026-12-23-mark-harman-peter-o-hearn-and-coauthors-argue-verified-software): Verification, 2026-12-19
 - [The-Anh Vu-Le reports a NumPy Poisson sampler bias, partly checked in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-the-anh-vu-le-reports-a-numpy-poisson-sampler-bias-partly-checke): Verification, 2026-12-23
-- [qwopqwop200 releases AIRLean, a Metal GPU bug finder with Lean 4 deciders](https://leanweekly.news/2026-12-23/#2026-12-23-qwopqwop200-releases-airlean-a-metal-gpu-bug-finder-with-lean-4): Verification, 2026-12-23
-- [Anders Houlberg certifies collision-free, singularity-free UR5e robot motions in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-anders-houlberg-certifies-collision-free-singularity-free-ur5e-r): Verification, 2026-12-23
-- [SAIR opens Stage 2 of the Lean Kernel Challenge](https://leanweekly.news/2026-12-23/#2026-12-23-sair-opens-stage-2-of-the-lean-kernel-challenge): Lean core, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 
