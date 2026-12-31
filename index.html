@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <h1 class="sr-only">Lean Weekly: the latest news</h1>
 <div class="stream">
+<article class="card c-verification" id="2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="./section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-30">Dec 30</time><button class="copy" type="button" hidden data-link="./2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Refactory automates TypeScript refactoring with Lean 4 equivalence proofs</h2>
+    <p class="card-text"><a class="inl" href="https://refactory.uriv.me/" rel="noopener">Refactory</a> finds messy hotspots with static analysis, rewrites them with 31 written rules, and uses reproof to verify equivalence in Lean before opening a pull request. Of its pull requests accepted on public repositories, 7 had refactored functions proved equivalent in Lean; 3 multi-file deduplications were checked only with compilers, linters, and tests.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://refactory.uriv.me/" rel="noopener">refactory.uriv.me</a><span class="dot" aria-hidden="true">·</span><a href="https://news.ycombinator.com/item?id=51125453" rel="noopener">news.ycombinator.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-30-lasso-a-lean-verified-linear-temporal-logic-model-checker-accept">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -257,16 +266,6 @@
     <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.42169" rel="noopener">Ashraf Alam, Louis-Emile Ploix and Thomas Melham</a> translated model-checked lemmas about the open-source C910/FPNew unit into Lean, where the AI tool Aristotle produced most of <a class="inl" href="https://github.com/OX-FV/fpnew-sqrt-formal" rel="noopener">the proof of compliance</a> with the IEEE-754 floating-point standard. A key non-linear equality that timed out after 24 hours in a model checker was discharged in Lean.</p>
     <figure class="media media-paper"><img src="./assets/img/c01e03b670ce38a6-480.webp" srcset="./assets/img/c01e03b670ce38a6-480.webp 480w, ./assets/img/c01e03b670ce38a6-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.42169" rel="noopener">arXiv:2612.42169</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/OX-FV/fpnew-sqrt-formal" rel="noopener">OX-FV/fpnew-sqrt-formal</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.42169.html" rel="noopener">paperswithlean.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="./section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-28">Dec 28</time><button class="copy" type="button" hidden data-link="./2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">ArchLean uses Lean 4 to audit 44 open-source simulators, finding 23 bugs</h2>
-    <p class="card-text">Zekai Chen and coauthors built <a class="inl" href="https://arxiv.org/abs/2612.44098" rel="noopener">ArchLean</a> for pre-RTL computer architecture simulation and auditing; <a class="inl" href="https://paperswithlean.com/paper/2612.44098.html" rel="noopener">its kernel</a> (6,438 lines, no <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> dependency, no sorry, no custom axioms) derives contention and quota primitives and a timing algebra from two postulates. In 192 agentic co-design rounds across four LLM families, ArchLean cut final violations from 56.3% to 0%.</p>
-    <figure class="media media-paper"><img src="./assets/img/d4d6786ce04d3cef-480.webp" srcset="./assets/img/d4d6786ce04d3cef-480.webp 480w, ./assets/img/d4d6786ce04d3cef-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.44098" rel="noopener">arXiv:2612.44098</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.44098.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

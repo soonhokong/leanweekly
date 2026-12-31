@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Refactory automates TypeScript refactoring with Lean 4 equivalence proofs</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://refactory.uriv.me/" rel="noopener"&gt;Refactory&lt;/a&gt; finds messy hotspots with static analysis, rewrites them with 31 written rules, and uses reproof to verify equivalence in Lean before opening a pull request. Of its pull requests accepted on public repositories, 7 had refactored functions proved equivalent in Lean; 3 multi-file deduplications were checked only with compilers, linters, and tests.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://refactory.uriv.me/"&gt;refactory.uriv.me&lt;/a&gt;, &lt;a href="https://news.ycombinator.com/item?id=51125453"&gt;news.ycombinator.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Lasso, a Lean-verified Linear Temporal Logic model checker, accepted at TACAS'27</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-lasso-a-lean-verified-linear-temporal-logic-model-checker-accept</link>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://vihren.dev/belay" rel="noopener"&gt;Belay&lt;/a&gt;, an &lt;a class="inl" href="https://github.com/vihren-dev/belay" rel="noopener"&gt;MIT-licensed semantic model of SQLite&lt;/a&gt; in Lean 4, lets users state and prove facts about SQL schemas, migrations and queries: a search finds the rows that break a claim, and Lean's kernel checks proofs that a coding agent can write. The model is checked against 5,525 cases replayed on native SQLite.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/vihren-dev/belay"&gt;vihren-dev/belay&lt;/a&gt;, &lt;a href="https://reservoir.lean-lang.org/@vihren-dev/belay"&gt;reservoir.lean-lang.org&lt;/a&gt;, &lt;a href="https://vihren.dev/belay"&gt;vihren.dev&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Hao Wu and Honghui Shang verify FeMoco quantum circuit costs in Lean</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-hao-wu-and-honghui-shang-verify-femoco-quantum-circuit-costs-in</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-hao-wu-and-honghui-shang-verify-femoco-quantum-circuit-costs-in</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://paperswithlean.com/paper/2612.41007.html" rel="noopener"&gt;Lean 4 proofs&lt;/a&gt;, using only standard axioms, certify energy-readout error bounds and T-gate counts of three &lt;a class="inl" href="https://arxiv.org/abs/2612.41007" rel="noopener"&gt;quantum phase estimation circuits for FeMoco&lt;/a&gt;, the nitrogenase cofactor. AI coding agents assisted with circuit search and proof development, and the final circuit uses 2,498,773,056 T gates on 734 logical qubits, 9.02% fewer than the baseline.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.41007"&gt;arXiv:2612.41007&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.41007.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

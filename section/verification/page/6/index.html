@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 6</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 268 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 6</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 269 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-03">Dec 3</time><button class="copy" type="button" hidden data-link="../../../../2026-12-04/#2026-12-04-hiroki-fukui-audits-four-open-source-dive-planners-with-lean-pro" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Hiroki Fukui audits four open-source dive planners with Lean-proved theorems</h2>
+    <p class="card-text">Hiroki Fukui built an <a class="inl" href="https://arxiv.org/abs/2612.05016" rel="noopener">interval-arithmetic scorer</a> on <a class="inl" href="https://github.com/hirokifukui/zhl16c-gf-verify" rel="noopener">Lean 4 theorems</a> showing when endpoint ceiling checks certify a whole constant-rate ascent. All four planners violated the gradient-factor line from their own settings (dive-deco in 372 of 720 schedules, Subsurface in 64 through a 1-mbar rounding); single code changes removed most or all violations.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/8390090d2024fbbf-480.webp" srcset="../../../../assets/img/8390090d2024fbbf-480.webp 480w, ../../../../assets/img/8390090d2024fbbf-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.05016" rel="noopener">arXiv:2612.05016</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/hirokifukui/zhl16c-gf-verify" rel="noopener">hirokifukui/zhl16c-gf-verify</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.05016.html" rel="noopener">paperswithlean.com</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-04-fran-ois-garillot-formalizes-zero-knowledge-results-for-starks-i">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -252,16 +262,6 @@
     <h2 class="card-title">José Valim's Lynx lets developers write proofs about Erlang/Elixir programs in Lean</h2>
     <p class="card-text"><a class="inl" href="https://github.com/josevalim/lynx" rel="noopener">Lynx</a> translates the whole program and its properties, written in Elixir or Erlang, to Lean, where Lean's kernel checks the proofs and concurrent properties must hold for every interleaving of processes. The README warns users to expect bugs and says coding agents produced the project's proofs, while humans designed and reviewed the translation layer.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/josevalim/lynx" rel="noopener">josevalim/lynx</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-28-gabriel-ebner-proves-in-lean-4-that-safejit-s-shipped-binaries-n">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-21">Nov 21</time><button class="copy" type="button" hidden data-link="../../../../2026-11-28/#2026-11-28-gabriel-ebner-proves-in-lean-4-that-safejit-s-shipped-binaries-n" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Gabriel Ebner proves in Lean 4 that SafeJIT's shipped binaries never crash</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.28436" rel="noopener">SafeJIT</a> is a small JavaScript engine with a speculating baseline JIT; the theorem covers its RISC-V and x86-64 executables on any input, executed instruction by instruction on Sail ISA models. The proof uses separation logic (iris-lean) over a model of a Linux user process and does not trust the C compiler, assembler or linker.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/1ffb21d9fd4f69f7-480.webp" srcset="../../../../assets/img/1ffb21d9fd4f69f7-480.webp 480w, ../../../../assets/img/1ffb21d9fd4f69f7-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.28436" rel="noopener">arXiv:2611.28436</a></p>
   </div>
 </article>
 </div>

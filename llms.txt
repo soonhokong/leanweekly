@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Refactory automates TypeScript refactoring with Lean 4 equivalence proofs](https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen): Verification, 2026-12-30
 - [Lasso, a Lean-verified Linear Temporal Logic model checker, accepted at TACAS'27](https://leanweekly.news/2026-12-30/#2026-12-30-lasso-a-lean-verified-linear-temporal-logic-model-checker-accept): Verification, 2026-12-23
 - [Yoichi Hirai publishes tally, a Lean 4 tactic for fast kernel computation](https://leanweekly.news/2026-12-30/#2026-12-30-yoichi-hirai-publishes-tally-a-lean-4-tactic-for-fast-kernel-com): Verification, 2026-12-30
 - [Giorgio Dell'Immagine presents VLean, short cryptographic proofs of Lean theorems](https://leanweekly.news/2026-12-30/#2026-12-30-giorgio-dell-immagine-presents-vlean-short-cryptographic-proofs): Verification, 2026-12-27
@@ -103,7 +104,6 @@
 - [SAIR Foundation publishes Stage 1 leaderboard and report for Lean Kernel Challenge](https://leanweekly.news/2026-12-23/#2026-12-23-sair-foundation-publishes-stage-1-leaderboard-and-report-for-lea): Lean core, 2026-11-21
 - [&Truth is donating $1 million to Lean FRO](https://leanweekly.news/2026-12-23/#2026-12-23-truth-is-donating-1-million-to-lean-fro): Papers and events, 2026-12-21
 - [Alex Kontorovich posts a YouTube walkthrough of Lean elaboration by hand](https://leanweekly.news/2026-12-23/#2026-12-23-alex-kontorovich-posts-a-youtube-walkthrough-of-lean-elaboration): Papers and events, 2026-12-21
-- [Yanmohan Wang and Ziyuan Zhao prove logarithmic lower bound for longest-path transversals](https://leanweekly.news/2026-12-23/#2026-12-23-yanmohan-wang-and-ziyuan-zhao-prove-logarithmic-lower-bound-for): Papers and events, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 

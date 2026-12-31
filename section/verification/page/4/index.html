@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 268 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 269 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-15-bhuvanesh-s-kayarabettu-s-axilicon-proves-chip-netlists-meet-the">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-11">Dec 11</time><button class="copy" type="button" hidden data-link="../../../../2026-12-15/#2026-12-15-bhuvanesh-s-kayarabettu-s-axilicon-proves-chip-netlists-meet-the" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Bhuvanesh S Kayarabettu's Axilicon proves chip netlists meet their specifications in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/WrathofBhuvan11/Axilicon" rel="noopener">Axilicon's Lean Chip Engine</a> compiles Yosys netlists into executable Lean models, and refinement proofs link RTL, gate, and routed netlists. The whole chain holds for a 2x2 systolic multiplier, a dual-clock FIFO's RTL meets twelve documented properties under all synchronizer resolutions, and an AXI4-Lite crossbar with 2,244 flip-flops tests how refinement proofs scale.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/866c91ddfeece44f-480.webp" srcset="../../../../assets/img/866c91ddfeece44f-480.webp 480w, ../../../../assets/img/866c91ddfeece44f-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.18767" rel="noopener">arXiv:2612.18767</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/WrathofBhuvan11/Axilicon" rel="noopener">WrathofBhuvan11/Axilicon</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-15-zhenyuan-zhou-and-coauthors-verify-reinforcement-learning-contro">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -246,15 +256,6 @@
     <h2 class="card-title">GitHub user sneek verifies dead store elimination for a small imperative language</h2>
     <p class="card-text"><a class="inl" href="https://github.com/sneeker/liveness" rel="noopener">The Lean 4 proof</a> shows that the optimised program terminates exactly when the original does and ends with the same value in every observed variable. Liveness is computed backwards, with loops solved as a least fixed point by Kleene iteration, the method from Kildall's 1973 POPL paper.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/sneeker/liveness" rel="noopener">sneeker/liveness</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-09-ethereum-publishes-leansphincs-signature-scheme-with-a-lean-4-se">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-09">Dec 9</time><button class="copy" type="button" hidden data-link="../../../../2026-12-09/#2026-12-09-ethereum-publishes-leansphincs-signature-scheme-with-a-lean-4-se" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Ethereum publishes leanSphincs signature scheme with a Lean 4 security proof</h2>
-    <p class="card-text">The <a class="inl" href="https://github.com/ethereum/lean-sphincs" rel="noopener">stateless hash-based scheme</a> claims 143-bit SUF-CMA security in the random permutation model, with 5,646-byte signatures and 36-byte public keys; its Lean specification is authoritative, and the Python signer and EVM verifier are reference implementations. The scheme is under audit, may change for security reasons, and should not be used in production.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/ethereum/lean-sphincs" rel="noopener">ethereum/lean-sphincs</a></p>
   </div>
 </article>
 </div>
