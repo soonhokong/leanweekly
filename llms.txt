@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Seunggi KIM shares dxmt9, a Direct3D-to-Metal layer with Lean proofs](https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro): Verification, 2026-12-31
 - [Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally): AI and formalization, 2026-12-29
 - [Silvio Franz, Giorgio Parisi and Federico Ricci-Tersenghi formalize spin-glass proof in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali): AI and formalization, 2026-12-29
 - [Brandon Smith refutes the Strong SetIntersection Conjecture, with a Lean 4 formalization](https://leanweekly.news/2026-12-30/#2026-12-30-brandon-smith-refutes-the-strong-setintersection-conjecture-with): Papers and events, 2026-12-30
@@ -103,7 +104,6 @@
 - [Son Ho, Guillaume Boisseau, and Aymeric Fromherz prove borrow-checking soundness in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-son-ho-guillaume-boisseau-and-aymeric-fromherz-prove-borrow-chec): Verification, 2026-12-21
 - [Harmonic's Aristotle, an AI that formally verifies code, now supports C++](https://leanweekly.news/2026-12-23/#2026-12-23-harmonic-s-aristotle-an-ai-that-formally-verifies-code-now-suppo): Verification, 2026-12-21
 - [Lei Yang and coauthors formalize adaptive clinical trial theory in Lean 4](https://leanweekly.news/2026-12-23/#2026-12-23-lei-yang-and-coauthors-formalize-adaptive-clinical-trial-theory): Verification, 2026-12-22
-- [Bram Cohen publishes Lean 4 certification of few-time signature coverage bound](https://leanweekly.news/2026-12-23/#2026-12-23-bram-cohen-publishes-lean-4-certification-of-few-time-signature): Verification, 2026-12-23
 
 ## Weeks (Friday to Thursday)
 

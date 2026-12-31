@@ -32,6 +32,16 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 2</h1></header>
 <div class="stream">
+<article class="card c-ai" id="2026-12-29-zhen-he-and-zhiwu-lin-verify-short-time-newtonian-mean-field-lim">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-27">Dec 27</time><button class="copy" type="button" hidden data-link="../../2026-12-29/#2026-12-29-zhen-he-and-zhiwu-lin-verify-short-time-newtonian-mean-field-lim" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Zhen He and Zhiwu Lin verify short-time Newtonian mean-field limit in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.43694" rel="noopener">The arXiv paper</a> proves the limit for point masses under the attractive inverse-square law with no cutoff, starting from independent samples of one smooth, compactly supported density. The complete proof is verified in Lean 4 on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a>, and <a class="inl" href="https://github.com/d3c9dent/newton-i-lean" rel="noopener">the repository's verification script</a> audits axiom use and replays all local declarations with the Lean kernel.</p>
+    <figure class="media media-paper"><img src="../../assets/img/9a4b22ce7d3e0449-480.webp" srcset="../../assets/img/9a4b22ce7d3e0449-480.webp 480w, ../../assets/img/9a4b22ce7d3e0449-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.43694" rel="noopener">arXiv:2612.43694</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/d3c9dent/newton-i-lean" rel="noopener">d3c9dent/newton-i-lean</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2026-12-29-tejasvi-singh-tomar-formalizes-six-body-case-of-smale-s-sixth-pr">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -253,15 +263,6 @@
     <h2 class="card-title">AI agents write Doppio, a Lean proof checker in x86-64 assembly</h2>
     <p class="card-text"><a class="inl" href="https://github.com/leanprover/doppio" rel="noopener">Doppio</a>'s machine code comes with a Lean proof: when Doppio accepts a file, the theorems and definitions in it have a model in every set theory, and none of them proves False. The leanprover research preview checks by the rules of <a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener">con-leche</a>, a proof checker written in Lean, and accepted <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> in 55.76 seconds.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/doppio" rel="noopener">leanprover/doppio</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-25-mistral-releases-llverim-formal-semantics-of-low-level-languages">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-25">Dec 25</time><button class="copy" type="button" hidden data-link="../../2026-12-25/#2026-12-25-mistral-releases-llverim-formal-semantics-of-low-level-languages" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Mistral releases LLVeriM, formal semantics of low-level languages in Lean 4</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/mistral/LLVeriM" rel="noopener">LLVeriM</a>, built on FVM (a formal virtual machine), starts with LLVM IR, which C, C++, Rust and other languages compile to; its goal is that people or agents can prove code has no undefined behaviour. The LLVM IR semantics, still work in progress, has 49 known cases where a safety proof can be false.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/mistral/LLVeriM" rel="noopener">mistral/LLVeriM</a></p>
   </div>
 </article>
 </div>

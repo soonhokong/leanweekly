@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Seunggi KIM shares dxmt9, a Direct3D-to-Metal layer with Lean proofs</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/dfdgsdfg/dxmt9" rel="noopener"&gt;dxmt9&lt;/a&gt;, aimed at classic Windows games under Wine on Apple Silicon Macs, uses Lean 4 and TLA+ as a formal backbone behind a C++ runtime. State machines and lookup tables proved in Lean 4 (1,698 core theorems) compile into 19 generated C++ headers, and Lean validators check the output of its C++ shader compiler.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/dxmt9.3A.20Lean.204.20.2B.20TLA.2B.20verified.20D3D9.20to.20Apple.20Metal4.20Layer/with/657346319"&gt;leanprover.zulipchat.com&lt;/a&gt;, &lt;a href="https://github.com/dfdgsdfg/dxmt9"&gt;dfdgsdfg/dxmt9&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean</title>
 <link>https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally</link>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;Dividing all corners plus holes by 3 and rounding down gives enough corner guards for any polygon with holes and edges in any direction. This is &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000270&amp;amp;version=1" rel="noopener"&gt;Conjecture 5.1&lt;/a&gt; in Joseph O'Rourke's 1987 book, usually attributed to Thomas C. Shermer; as far as &lt;a class="inl" href="https://github.com/Nicholas-Amirsoleimani/vertex-guards-polygons-holes" rel="noopener"&gt;Nicholas Amirsoleimani&lt;/a&gt; knows, it was open in general for two or more holes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/Nicholas-Amirsoleimani/vertex-guards-polygons-holes"&gt;Nicholas-Amirsoleimani/vertex-guards-polygons-holes&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000270&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Hongyang Wang proves the 1977 Borodin–Kostochka conjecture, checked in Lean 4</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-hongyang-wang-proves-the-1977-borodin-kostochka-conjecture-check</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-hongyang-wang-proves-the-1977-borodin-kostochka-conjecture-check</guid>
-<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;The conjecture, previously proved only for very large degrees, says every finite simple graph with maximum degree at least nine is colorable with one color fewer than that degree unless it contains a clique of that order. &lt;a class="inl" href="https://paperswithlean.com/paper/2612.33470.html" rel="noopener"&gt;The paper&lt;/a&gt; credits a Lean 4 formalization and an independent Lean 4 proof by Rabern and Vlessis.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://paperswithlean.com/paper/2612.33470.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro",
+   "title": "Seunggi KIM shares dxmt9, a Direct3D-to-Metal layer with Lean proofs",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/dfdgsdfg/dxmt9\" rel=\"noopener\">dxmt9</a>, aimed at classic Windows games under Wine on Apple Silicon Macs, uses Lean 4 and TLA+ as a formal backbone behind a C++ runtime. State machines and lookup tables proved in Lean 4 (1,698 core theorems) compile into 19 generated C++ headers, and Lean validators check the output of its C++ shader compiler.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/dxmt9.3A.20Lean.204.20.2B.20TLA.2B.20verified.20D3D9.20to.20Apple.20Metal4.20Layer/with/657346319\">leanprover.zulipchat.com</a>, <a href=\"https://github.com/dfdgsdfg/dxmt9\">dfdgsdfg/dxmt9</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "Verification",
+    "graphics",
+    "translation validation",
+    "tla+"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally",
    "url": "https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally",
    "title": "Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean",
@@ -640,19 +653,6 @@
     "art gallery problem",
     "geometry",
     "claude"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-hongyang-wang-proves-the-1977-borodin-kostochka-conjecture-check",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-hongyang-wang-proves-the-1977-borodin-kostochka-conjecture-check",
-   "title": "Hongyang Wang proves the 1977 Borodin–Kostochka conjecture, checked in Lean 4",
-   "content_html": "<p>The conjecture, previously proved only for very large degrees, says every finite simple graph with maximum degree at least nine is colorable with one color fewer than that degree unless it contains a clique of that order. <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.33470.html\" rel=\"noopener\">The paper</a> credits a Lean 4 formalization and an independent Lean 4 proof by Rabern and Vlessis.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.33470.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-20T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "graph theory",
-    "coloring",
-    "formalization"
    ]
   }
  ]
