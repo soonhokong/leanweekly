@@ -8,6 +8,22 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Peking University's AI for Math team releases ReasLib and ReasAtlas</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/optpku/ReasLib" rel="noopener"&gt;ReasLib&lt;/a&gt;, a shared mathematical library with over 8.2 million lines of Lean code, integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects. &lt;a class="inl" href="https://atlas.reaslab.io/" rel="noopener"&gt;ReasAtlas&lt;/a&gt;, a knowledge graph connecting mathematical literature with Lean formalizations, has over 1.4 million searchable entries, supports natural language search, and provides an API for AI agents.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/with/657109434"&gt;leanprover.zulipchat.com&lt;/a&gt;, &lt;a href="https://github.com/optpku/ReasLib"&gt;optpku/ReasLib&lt;/a&gt;, &lt;a href="https://atlas.reaslab.io/"&gt;atlas.reaslab.io&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Honghao Fu and coauthors prove LIN-MIP* = RE, with a Lean formalization</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-honghao-fu-and-coauthors-prove-lin-mip-re-with-a-lean-formalizat</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-honghao-fu-and-coauthors-prove-lin-mip-re-with-a-lean-formalizat</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Honghao Fu, Nengkun Yu, Xingjian Zhang and Tianrun Zhao prove that LIN-MIP* (languages with two-prover entangled interactive proofs whose verifier checks only linear constraints) equals RE, yielding an algebraic proof of MIP* = RE without recursive compression and a finitely presented non-hyperlinear group. The &lt;a class="inl" href="https://github.com/trzstony/BCS_Halting_Lean_4.36.0" rel="noopener"&gt;Lean 4.36.0 formalization&lt;/a&gt; relies only on Lean's standard axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/trzstony/BCS_Halting_Lean_4.36.0"&gt;trzstony/BCS_Halting_Lean_4.36.0&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.47621"&gt;arXiv:2612.47621&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Refactory automates TypeScript refactoring with Lean 4 equivalence proofs</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen</guid>
@@ -390,22 +406,6 @@
 <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;The formal semantics for the Tamarin Prover's language, described in Cryptology ePrint Archive Paper 2026/3385, enables proof methods and Tamarin proof certification. In the &lt;a class="inl" href="https://github.com/cascremers/tamarin-lean" rel="noopener"&gt;repository&lt;/a&gt;, an optional Python converter lets Lean read users' own theories, and an example proof shows that a linear token can be used at most once.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cascremers/tamarin-lean"&gt;cascremers/tamarin-lean&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lambek previews a formally verified systems compiler stack built in Lean 4</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-lambek-previews-a-formally-verified-systems-compiler-stack-built</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-lambek-previews-a-formally-verified-systems-compiler-stack-built</guid>
-<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/lambek-lang/lambek" rel="noopener"&gt;GC-free, zero-reference-counting stack&lt;/a&gt; compiles pure Lean 4 and Isabelle/HOL into freestanding, zero-libc native binaries, and self-hosts bit-identically across x86-64, aarch64, Wasm32, and a 512 MiB Raspberry Pi Zero W. Closed, single-threaded scalar x86-64 Linux ELFs are proved correct down to machine bytes against Anthropic's x86-model, and a standalone proof kernel audits .olean files.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/lambek-lang/lambek"&gt;lambek-lang/lambek&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Vihren publishes Belay, a Lean library for verifying SQLite schema migrations</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://vihren.dev/belay" rel="noopener"&gt;Belay&lt;/a&gt;, an &lt;a class="inl" href="https://github.com/vihren-dev/belay" rel="noopener"&gt;MIT-licensed semantic model of SQLite&lt;/a&gt; in Lean 4, lets users state and prove facts about SQL schemas, migrations and queries: a search finds the rows that break a claim, and Lean's kernel checks proofs that a coding agent can write. The model is checked against 5,525 cases replayed on native SQLite.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/vihren-dev/belay"&gt;vihren-dev/belay&lt;/a&gt;, &lt;a href="https://reservoir.lean-lang.org/@vihren-dev/belay"&gt;reservoir.lean-lang.org&lt;/a&gt;, &lt;a href="https://vihren.dev/belay"&gt;vihren.dev&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

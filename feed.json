@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat",
+   "title": "Peking University's AI for Math team releases ReasLib and ReasAtlas",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/optpku/ReasLib\" rel=\"noopener\">ReasLib</a>, a shared mathematical library with over 8.2 million lines of Lean code, integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects. <a class=\"inl\" href=\"https://atlas.reaslab.io/\" rel=\"noopener\">ReasAtlas</a>, a knowledge graph connecting mathematical literature with Lean formalizations, has over 1.4 million searchable entries, supports natural language search, and provides an API for AI agents.</p><p>Sources: <a href=\"https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/with/657109434\">leanprover.zulipchat.com</a>, <a href=\"https://github.com/optpku/ReasLib\">optpku/ReasLib</a>, <a href=\"https://atlas.reaslab.io/\">atlas.reaslab.io</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "libraries",
+    "theorem search",
+    "ai agents"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-honghao-fu-and-coauthors-prove-lin-mip-re-with-a-lean-formalizat",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-honghao-fu-and-coauthors-prove-lin-mip-re-with-a-lean-formalizat",
+   "title": "Honghao Fu and coauthors prove LIN-MIP* = RE, with a Lean formalization",
+   "content_html": "<p>Honghao Fu, Nengkun Yu, Xingjian Zhang and Tianrun Zhao prove that LIN-MIP* (languages with two-prover entangled interactive proofs whose verifier checks only linear constraints) equals RE, yielding an algebraic proof of MIP* = RE without recursive compression and a finitely presented non-hyperlinear group. The <a class=\"inl\" href=\"https://github.com/trzstony/BCS_Halting_Lean_4.36.0\" rel=\"noopener\">Lean 4.36.0 formalization</a> relies only on Lean's standard axioms.</p><p>Sources: <a href=\"https://github.com/trzstony/BCS_Halting_Lean_4.36.0\">trzstony/BCS_Halting_Lean_4.36.0</a>, <a href=\"https://arxiv.org/abs/2612.47621\">arXiv:2612.47621</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "complexity theory",
+    "quantum",
+    "formalization"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-refactory-automates-typescript-refactoring-with-lean-4-equivalen",
    "title": "Refactory automates TypeScript refactoring with Lean 4 equivalence proofs",
@@ -627,32 +653,6 @@
     "tamarin",
     "formal semantics",
     "proof certification"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-lambek-previews-a-formally-verified-systems-compiler-stack-built",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-lambek-previews-a-formally-verified-systems-compiler-stack-built",
-   "title": "Lambek previews a formally verified systems compiler stack built in Lean 4",
-   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/lambek-lang/lambek\" rel=\"noopener\">GC-free, zero-reference-counting stack</a> compiles pure Lean 4 and Isabelle/HOL into freestanding, zero-libc native binaries, and self-hosts bit-identically across x86-64, aarch64, Wasm32, and a 512 MiB Raspberry Pi Zero W. Closed, single-threaded scalar x86-64 Linux ELFs are proved correct down to machine bytes against Anthropic's x86-model, and a standalone proof kernel audits .olean files.</p><p>Sources: <a href=\"https://github.com/lambek-lang/lambek\">lambek-lang/lambek</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "Verification",
-    "verified compiler",
-    "proof kernel",
-    "x86-64"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-vihren-publishes-belay-a-lean-library-for-verifying-sqlite-schem",
-   "title": "Vihren publishes Belay, a Lean library for verifying SQLite schema migrations",
-   "content_html": "<p><a class=\"inl\" href=\"https://vihren.dev/belay\" rel=\"noopener\">Belay</a>, an <a class=\"inl\" href=\"https://github.com/vihren-dev/belay\" rel=\"noopener\">MIT-licensed semantic model of SQLite</a> in Lean 4, lets users state and prove facts about SQL schemas, migrations and queries: a search finds the rows that break a claim, and Lean's kernel checks proofs that a coding agent can write. The model is checked against 5,525 cases replayed on native SQLite.</p><p>Sources: <a href=\"https://github.com/vihren-dev/belay\">vihren-dev/belay</a>, <a href=\"https://reservoir.lean-lang.org/@vihren-dev/belay\">reservoir.lean-lang.org</a>, <a href=\"https://vihren.dev/belay\">vihren.dev</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "sqlite",
-    "databases",
-    "agents"
    ]
   }
  ]
