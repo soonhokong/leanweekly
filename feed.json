@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r",
+   "url": "https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r",
+   "title": "Scott Moeller and Bhaskar Krishnamachari prove Stateright-TL's Rust kernel sound in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/ANRGUSC/stateright-tl\" rel=\"noopener\">Stateright-TL</a> adds LTL (linear temporal logic), CTL and CTL* checking under fairness to Stateright, a Rust actor library with an embedded model checker; the LTL kernel is translated to Lean with Charon and <a class=\"inl\" href=\"https://github.com/AeneasVerif/aeneas\" rel=\"noopener\">Aeneas</a>. Lasso, a model checker verified in Lean, can cross-check results, and the largest Malachite consensus run explored 1,732,712 states.</p><p>Sources: <a href=\"https://paperswithlean.com/paper/2612.47874.html\">paperswithlean.com</a>, <a href=\"https://github.com/ANRGUSC/stateright-tl\">ANRGUSC/stateright-tl</a></p>",
+   "date_published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "Verification",
+    "model checking",
+    "aeneas",
+    "rust"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat",
    "url": "https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat",
    "title": "Peking University's AI for Math team releases ReasLib and ReasAtlas",
@@ -640,19 +653,6 @@
     "elliptic curves",
     "cryptography",
     "ai-assisted"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-cas-cremers-kevin-milner-and-th-ophile-wallez-formalize-tamarin",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-cas-cremers-kevin-milner-and-th-ophile-wallez-formalize-tamarin",
-   "title": "Cas Cremers, Kevin Milner, and Théophile Wallez formalize Tamarin's semantics in Lean",
-   "content_html": "<p>The formal semantics for the Tamarin Prover's language, described in Cryptology ePrint Archive Paper 2026/3385, enables proof methods and Tamarin proof certification. In the <a class=\"inl\" href=\"https://github.com/cascremers/tamarin-lean\" rel=\"noopener\">repository</a>, an optional Python converter lets Lean read users' own theories, and an example proof shows that a linear token can be used at most once.</p><p>Sources: <a href=\"https://github.com/cascremers/tamarin-lean\">cascremers/tamarin-lean</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "Verification",
-    "tamarin",
-    "formal semantics",
-    "proof certification"
    ]
   }
  ]

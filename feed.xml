@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Scott Moeller and Bhaskar Krishnamachari prove Stateright-TL's Rust kernel sound in Lean</title>
+<link>https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-scott-moeller-and-bhaskar-krishnamachari-prove-stateright-tl-s-r</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/ANRGUSC/stateright-tl" rel="noopener"&gt;Stateright-TL&lt;/a&gt; adds LTL (linear temporal logic), CTL and CTL* checking under fairness to Stateright, a Rust actor library with an embedded model checker; the LTL kernel is translated to Lean with Charon and &lt;a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener"&gt;Aeneas&lt;/a&gt;. Lasso, a model checker verified in Lean, can cross-check results, and the largest Malachite consensus run explored 1,732,712 states.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://paperswithlean.com/paper/2612.47874.html"&gt;paperswithlean.com&lt;/a&gt;, &lt;a href="https://github.com/ANRGUSC/stateright-tl"&gt;ANRGUSC/stateright-tl&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Peking University's AI for Math team releases ReasLib and ReasAtlas</title>
 <link>https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat</guid>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI and formalization</category>
 <description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/sorukumar/ec-pairings-miller-lean" rel="noopener"&gt;Mathlib-based formalization&lt;/a&gt; proves ten theorems on Weil reciprocity and the Weil, Tate and Ate pairings, ending with a kernel-checked evaluation of the optimal Ate pairing on BLS12-381, a curve used by Ethereum, Zcash and Filecoin. The proofs, 17,989 lines with no sorry or native_decide, were mostly drafted by AI agents (Gemini and Claude).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/sorukumar/ec-pairings-miller-lean"&gt;sorukumar/ec-pairings-miller-lean&lt;/a&gt;, &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000194&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Cas Cremers, Kevin Milner, and Théophile Wallez formalize Tamarin's semantics in Lean</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-cas-cremers-kevin-milner-and-th-ophile-wallez-formalize-tamarin</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-cas-cremers-kevin-milner-and-th-ophile-wallez-formalize-tamarin</guid>
-<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;The formal semantics for the Tamarin Prover's language, described in Cryptology ePrint Archive Paper 2026/3385, enables proof methods and Tamarin proof certification. In the &lt;a class="inl" href="https://github.com/cascremers/tamarin-lean" rel="noopener"&gt;repository&lt;/a&gt;, an optional Python converter lets Lean read users' own theories, and an example proof shows that a linear token can be used at most once.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cascremers/tamarin-lean"&gt;cascremers/tamarin-lean&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

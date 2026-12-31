@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <header class="page-head"><h1 class="page-title">The latest, page 5</h1></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-23-the-anh-vu-le-reports-a-numpy-poisson-sampler-bias-partly-checke">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-23">Dec 23</time><button class="copy" type="button" hidden data-link="../../2026-12-23/#2026-12-23-the-anh-vu-le-reports-a-numpy-poisson-sampler-bias-partly-checke" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">The-Anh Vu-Le reports a NumPy Poisson sampler bias, partly checked in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://github.com/formal-audit/lean4-numpy-poisson-rng" rel="noopener">NumPy 2.5.4's Generator.poisson</a> uses the printed center shift of 0.43 for PTRS (transformed rejection with a squeeze), lowering the mean slightly at some rates. At rate 26.01, Lean proves the sampler accepts 16 more often and 35 less often than prescribed; the global rate and shift classifications use interval calculations outside Lean.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/formal-audit/lean4-numpy-poisson-rng" rel="noopener">formal-audit/lean4-numpy-poisson-rng</a><span class="dot" aria-hidden="true">·</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000082&amp;version=1" rel="noopener">palomar-registry.org</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-23-qwopqwop200-releases-airlean-a-metal-gpu-bug-finder-with-lean-4">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -248,15 +257,6 @@
     <h2 class="card-title">formal-js publishes lean262, an AI-written Lean formalization of the JavaScript specification</h2>
     <p class="card-text"><a class="inl" href="https://github.com/formal-js/lean262" rel="noopener">The formalization</a> runs JavaScript, and each result carries a proof that the semantics produces it; its code is only partially reviewed, and proofs use only Lean's three standard axioms. On the ECMAScript 2027 draft's Test262 tests, 98.1% of files and 99.9% of conclusive runs pass; failures occur where Test262 and the draft's text disagree.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/formal-js/lean262" rel="noopener">formal-js/lean262</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-22-rahil-banthia-uses-gpt-6-3-astra-to-prove-hickerson-s-conjecture">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-21">Dec 21</time><button class="copy" type="button" hidden data-link="../../2026-12-22/#2026-12-22-rahil-banthia-uses-gpt-6-3-astra-to-prove-hickerson-s-conjecture" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Rahil Banthia uses GPT 6.3 Astra to prove Hickerson's conjecture (Erdős 373)</h2>
-    <p class="card-text">Exactly four identities express n factorial as a product of factorials with arguments between 2 and n−2 (one at 9, two at 10, one at 16), as Dean Hickerson conjectured and Chufeng Xiao already proved. <a class="inl" href="https://github.com/anotb/power-factorials" rel="noopener">Rahil Banthia's Lean proofs</a> also show that only finitely many n work across all powers of n factorial.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000040&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/anotb/power-factorials" rel="noopener">anotb/power-factorials</a></p>
   </div>
 </article>
 </div>

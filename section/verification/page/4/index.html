@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 269 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 4</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 270 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-15-anthony-leverrier-posts-lean-checked-security-proof-for-quantum">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-11">Dec 11</time><button class="copy" type="button" hidden data-link="../../../../2026-12-15/#2026-12-15-anthony-leverrier-posts-lean-checked-security-proof-for-quantum" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Anthony Leverrier posts Lean-checked security proof for quantum key distribution</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2612.19372" rel="noopener">The paper</a> establishes composable finite-key security against general attacks for Gaussian-modulated continuous-variable quantum key distribution with heterodyne detection, without active symmetrisation. Its <a class="inl" href="https://github.com/aleverrier/cvqkd" rel="noopener">448-module Lean 4 proof</a>, built on <a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener">Mathlib</a> and Physlib, covers security and correctness for the complete protocol, though the full asymptotic rate limit remains outside the checked theorem.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/d09a33e3894447e0-480.webp" srcset="../../../../assets/img/d09a33e3894447e0-480.webp 480w, ../../../../assets/img/d09a33e3894447e0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.19372" rel="noopener">arXiv:2612.19372</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/aleverrier/cvqkd" rel="noopener">aleverrier/cvqkd</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-15-bhuvanesh-s-kayarabettu-s-axilicon-proves-chip-netlists-meet-the">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -247,15 +257,6 @@
     <h2 class="card-title">sneek verifies CPS compilation for a language with closures and recursion</h2>
     <p class="card-text">Three theorems in <a class="inl" href="https://github.com/sneeker/continuance" rel="noopener">the continuance repository</a> show that, for a closed program, the compiled program returns a value, diverges, or gets stuck exactly when the source does. The compiler is Danvy and Filinski's 1992 one-pass transform, which names a continuation only where a call needs one.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/sneeker/continuance" rel="noopener">sneeker/continuance</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-12-github-user-sneek-verifies-dead-store-elimination-for-a-small-im">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-12">Dec 12</time><button class="copy" type="button" hidden data-link="../../../../2026-12-12/#2026-12-12-github-user-sneek-verifies-dead-store-elimination-for-a-small-im" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">GitHub user sneek verifies dead store elimination for a small imperative language</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/sneeker/liveness" rel="noopener">The Lean 4 proof</a> shows that the optimised program terminates exactly when the original does and ends with the same value in every observed variable. Liveness is computed backwards, with loops solved as a least fixed point by Kleene iteration, the method from Kildall's 1973 POPL paper.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/sneeker/liveness" rel="noopener">sneeker/liveness</a></p>
   </div>
 </article>
 </div>
