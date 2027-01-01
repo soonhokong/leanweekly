@@ -6,6 +6,45 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean",
+   "title": "Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/jjpark-qalg/frozen-dynamic-circuit-lean\" rel=\"noopener\">The circuit</a> (38,376 instructions, frozen before any proof) has 133 measurements whose sign corrections come many gates later. <a class=\"inl\" href=\"https://arxiv.org/abs/2612.49592\" rel=\"noopener\">A chain rule</a> derives quantum correctness from a condition on a classical run, which Lean verifies for every input with clean ancillas, without native_decide; the formal-quantum-computation benchmark's judging tool accepted both benchmark theorems.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.49592\">arXiv:2612.49592</a>, <a href=\"https://github.com/jjpark-qalg/frozen-dynamic-circuit-lean\">jjpark-qalg/frozen-dynamic-circuit-lean</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "Verification",
+    "quantum",
+    "circuit verification",
+    "benchmarks"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-allan-macgregor-builds-an-executable-lean-4-specification-of-can",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-allan-macgregor-builds-an-executable-lean-4-specification-of-can",
+   "title": "Allan MacGregor builds an executable Lean 4 specification of Canadian payroll deductions",
+   "content_html": "<p>In <a class=\"inl\" href=\"https://arxiv.org/abs/2612.49502\" rel=\"noopener\">Allan MacGregor's paper</a>, checks on the specification, <a class=\"inl\" href=\"https://github.com/amacgregor/lean-payroll-ca\" rel=\"noopener\">lean-payroll-ca</a>, rejected all 239 seeded amount errors; Lean proofs that published constants follow from rates and thresholds stopped 178 on their own. An AI agent re-entering the January 2027 edition matched every amount, and official calculators showed 20 documented departures from the published formulas.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.49502\">arXiv:2612.49502</a>, <a href=\"https://github.com/amacgregor/lean-payroll-ca\">amacgregor/lean-payroll-ca</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "Verification",
+    "payroll",
+    "tax",
+    "specification"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-andreas-andreakis-verifies-zerocdc-s-safety-and-convergence-in-l",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-andreas-andreakis-verifies-zerocdc-s-safety-and-convergence-in-l",
+   "title": "Andreas Andreakis verifies ZeroCDC's safety and convergence in Lean 4 and TLA+",
+   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.49671\" rel=\"noopener\">ZeroCDC</a>, written in Rust, replicates a primary database's current state to many sinks, such as a search index, using read-only primary-key queries without a change log. Lean 4 checks 225 theorems across seven protocol modules with zero sorry placeholders and only the standard axioms, and bounded multi-sink concurrent executions are model-checked in TLA+.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.49671\">arXiv:2612.49671</a>, <a href=\"https://paperswithlean.com/paper/2612.49671.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "Verification",
+    "databases",
+    "replication",
+    "tla+"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro",
    "url": "https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro",
    "title": "Seunggi KIM shares dxmt9, a Direct3D-to-Metal layer with Lean proofs",
@@ -614,45 +653,6 @@
     "compiler",
     "kernel",
     "zkvm"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-ai-agents-write-doppio-a-lean-proof-checker-in-x86-64-assembly",
-   "title": "AI agents write Doppio, a Lean proof checker in x86-64 assembly",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/leanprover/doppio\" rel=\"noopener\">Doppio</a>'s machine code comes with a Lean proof: when Doppio accepts a file, the theorems and definitions in it have a model in every set theory, and none of them proves False. The leanprover research preview checks by the rules of <a class=\"inl\" href=\"https://github.com/leanprover/con-leche\" rel=\"noopener\">con-leche</a>, a proof checker written in Lean, and accepted <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> in 55.76 seconds.</p><p>Sources: <a href=\"https://github.com/leanprover/doppio\">leanprover/doppio</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "proof checker",
-    "ai agents",
-    "assembly"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-mistral-releases-llverim-formal-semantics-of-low-level-languages",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-mistral-releases-llverim-formal-semantics-of-low-level-languages",
-   "title": "Mistral releases LLVeriM, formal semantics of low-level languages in Lean 4",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/mistral/LLVeriM\" rel=\"noopener\">LLVeriM</a>, built on FVM (a formal virtual machine), starts with LLVM IR, which C, C++, Rust and other languages compile to; its goal is that people or agents can prove code has no undefined behaviour. The LLVM IR semantics, still work in progress, has 49 known cases where a safety proof can be false.</p><p>Sources: <a href=\"https://github.com/mistral/LLVeriM\">mistral/LLVeriM</a></p>",
-   "date_published": "2026-12-25T12:00:00Z",
-   "tags": [
-    "Verification",
-    "llvm",
-    "semantics",
-    "mistral"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-nicholas-amirsoleimani-proves-a-1980s-art-gallery-conjecture-in",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-nicholas-amirsoleimani-proves-a-1980s-art-gallery-conjecture-in",
-   "title": "Nicholas Amirsoleimani proves a 1980s art gallery conjecture in Lean using Claude",
-   "content_html": "<p>Dividing all corners plus holes by 3 and rounding down gives enough corner guards for any polygon with holes and edges in any direction. This is <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000270&amp;version=1\" rel=\"noopener\">Conjecture 5.1</a> in Joseph O'Rourke's 1987 book, usually attributed to Thomas C. Shermer; as far as <a class=\"inl\" href=\"https://github.com/Nicholas-Amirsoleimani/vertex-guards-polygons-holes\" rel=\"noopener\">Nicholas Amirsoleimani</a> knows, it was open in general for two or more holes.</p><p>Sources: <a href=\"https://github.com/Nicholas-Amirsoleimani/vertex-guards-polygons-holes\">Nicholas-Amirsoleimani/vertex-guards-polygons-holes</a>, <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000270&amp;version=1\">palomar-registry.org</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "art gallery problem",
-    "geometry",
-    "claude"
    ]
   }
  ]

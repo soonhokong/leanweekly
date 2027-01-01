@@ -4,6 +4,9 @@
 
 ## Latest items
 
+- [Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean): Verification, 2026-12-31
+- [Allan MacGregor builds an executable Lean 4 specification of Canadian payroll deductions](https://leanweekly.news/2026-12-31/#2026-12-31-allan-macgregor-builds-an-executable-lean-4-specification-of-can): Verification, 2026-12-31
+- [Andreas Andreakis verifies ZeroCDC's safety and convergence in Lean 4 and TLA+](https://leanweekly.news/2026-12-31/#2026-12-31-andreas-andreakis-verifies-zerocdc-s-safety-and-convergence-in-l): Verification, 2026-12-31
 - [Seunggi KIM shares dxmt9, a Direct3D-to-Metal layer with Lean proofs](https://leanweekly.news/2026-12-31/#2026-12-31-seunggi-kim-shares-dxmt9-a-direct3d-to-metal-layer-with-lean-pro): Verification, 2026-12-31
 - [Jozsef Solymosi proves an explicit unit-distance bound, formally verified in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jozsef-solymosi-proves-an-explicit-unit-distance-bound-formally): AI and formalization, 2026-12-29
 - [Silvio Franz, Giorgio Parisi and Federico Ricci-Tersenghi formalize spin-glass proof in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-silvio-franz-giorgio-parisi-and-federico-ricci-tersenghi-formali): AI and formalization, 2026-12-29
@@ -101,9 +104,6 @@
 - [Daidipya Mathur formalizes Invariant Subset Problem counterexamples on reflexive L^p spaces](https://leanweekly.news/2026-12-23/#2026-12-23-daidipya-mathur-formalizes-invariant-subset-problem-counterexamp): AI and formalization, 2026-12-23
 - [Guantao Chen and coauthors prove the Average Degree Conjecture, formalized in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-guantao-chen-and-coauthors-prove-the-average-degree-conjecture-f): AI and formalization, 2026-12-22
 - [LLM-based system Anchor produces the first verification of Lean's C++ kernel](https://leanweekly.news/2026-12-23/#2026-12-23-llm-based-system-anchor-produces-the-first-verification-of-lean): Verification, 2026-12-21
-- [Son Ho, Guillaume Boisseau, and Aymeric Fromherz prove borrow-checking soundness in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-son-ho-guillaume-boisseau-and-aymeric-fromherz-prove-borrow-chec): Verification, 2026-12-21
-- [Harmonic's Aristotle, an AI that formally verifies code, now supports C++](https://leanweekly.news/2026-12-23/#2026-12-23-harmonic-s-aristotle-an-ai-that-formally-verifies-code-now-suppo): Verification, 2026-12-21
-- [Lei Yang and coauthors formalize adaptive clinical trial theory in Lean 4](https://leanweekly.news/2026-12-23/#2026-12-23-lei-yang-and-coauthors-formalize-adaptive-clinical-trial-theory): Verification, 2026-12-22
 
 ## Weeks (Friday to Thursday)
 
