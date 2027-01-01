@@ -8,6 +8,14 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Jeffrey Champion, Valerio Cini and Giulio Malavolta formalize compact functional encryption</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;The &lt;a class="inl" href="https://github.com/positivesemidefinite/FE_Lean" rel="noopener"&gt;AI-assisted Lean proof&lt;/a&gt; covers polynomial-size Boolean circuits under a subexponential decisional Learning with Errors assumption, with a uniform family for each of the selective and adaptive security games. Public key length, ciphertext length and encryption circuit size are bounded independently of the circuits requested and the number of keys issued.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000227&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/positivesemidefinite/FE_Lean"&gt;positivesemidefinite/FE_Lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean</title>
 <link>https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture</link>
 <guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture</guid>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/peregrine-project/hydropus" rel="noopener"&gt;Hydropus&lt;/a&gt; targets the LLVM dialect of VeIR, a formalisation of MLIR in Lean, from which LLVM produces machine code. A Lean theorem states that if a checked program has a value and its run handles fewer than 2³² references, the module returns that value and frees its memory, or the model of the run fails.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/peregrine-project/hydropus"&gt;peregrine-project/hydropus&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Distillery, from leanprover, automates specification abstraction for Lean</title>
-<link>https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f</guid>
-<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/leanprover/distillery" rel="noopener"&gt;Distillery&lt;/a&gt; turns a concrete program into a simpler abstract program and proves that the concrete program refines it, so properties proved of the abstract program also hold for the concrete one. It builds on Lean's vcgen tactic and generalizes AutoCorres2; a demo chains refinements from x86-64 machine code to a program over arrays.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/distillery"&gt;leanprover/distillery&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

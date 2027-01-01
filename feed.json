@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com",
+   "title": "Jeffrey Champion, Valerio Cini and Giulio Malavolta formalize compact functional encryption",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://github.com/positivesemidefinite/FE_Lean\" rel=\"noopener\">AI-assisted Lean proof</a> covers polynomial-size Boolean circuits under a subexponential decisional Learning with Errors assumption, with a uniform family for each of the selective and adaptive security games. Public key length, ciphertext length and encryption circuit size are bounded independently of the circuits requested and the number of keys issued.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000227&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/positivesemidefinite/FE_Lean\">positivesemidefinite/FE_Lean</a></p>",
+   "date_published": "2027-01-01T12:00:00Z",
+   "tags": [
+    "Verification",
+    "cryptography",
+    "palomar",
+    "ai-assisted"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture",
    "url": "https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture",
    "title": "Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean",
@@ -640,19 +653,6 @@
     "compiler",
     "llvm",
     "peregrine"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f",
-   "url": "https://leanweekly.news/2026-12-27/#2026-12-27-distillery-from-leanprover-automates-specification-abstraction-f",
-   "title": "Distillery, from leanprover, automates specification abstraction for Lean",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/leanprover/distillery\" rel=\"noopener\">Distillery</a> turns a concrete program into a simpler abstract program and proves that the concrete program refines it, so properties proved of the abstract program also hold for the concrete one. It builds on Lean's vcgen tactic and generalizes AutoCorres2; a demo chains refinements from x86-64 machine code to a program over arrays.</p><p>Sources: <a href=\"https://github.com/leanprover/distillery\">leanprover/distillery</a></p>",
-   "date_published": "2026-12-27T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "refinement",
-    "vcgen",
-    "machine code"
    ]
   }
  ]

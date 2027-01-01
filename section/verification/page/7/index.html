@@ -30,8 +30,18 @@
 </header>
 <main id="main">
 <div class="frame"><div class="timeline">
-<header class="page-head"><h1 class="page-title">Verification, page 7</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 276 items, newest first.</p></header>
+<header class="page-head"><h1 class="page-title">Verification, page 7</h1><p class="page-blurb">Software, hardware, protocols, and cryptography verified with Lean. 277 items, newest first.</p></header>
 <div class="stream">
+<article class="card c-verification" id="2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a">
+  <span class="avatar" aria-hidden="true">⊨</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-30">Nov 30, 2026</time><button class="copy" type="button" hidden data-link="../../../../2026-12-01/#2026-12-01-konstantinos-karagiannis-machine-checks-grover-attack-costs-on-a" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Konstantinos Karagiannis machine-checks Grover attack costs on AES and SHA-2 in Lean</h2>
+    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.41529" rel="noopener">The paper</a>, built on DeepMind's Lean 4 formal-quantum-computation library, bounds Grover search costs when a depth cap (NIST's MAXDEPTH) forces attackers to parallelise, and shows recent AI-discovered parallel-search protocols give no gain for single-target key search. It verifies the Boyar-Peralta AES S-box against the FIPS-197 table on all 256 inputs; no proof uses sorry.</p>
+    <figure class="media media-paper"><img src="../../../../assets/img/397f89e88cd849c4-480.webp" srcset="../../../../assets/img/397f89e88cd849c4-480.webp 480w, ../../../../assets/img/397f89e88cd849c4-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.41529" rel="noopener">arXiv:2611.41529</a></p>
+  </div>
+</article>
 <article class="card c-verification" id="2026-12-01-kiran-gopinathan-s-llm-agents-build-a-lean-verified-fizzbuzz-bea">
   <span class="avatar" aria-hidden="true">⊨</span>
   <div class="card-main">
@@ -251,16 +261,6 @@
     <h2 class="card-title">@rasidency publishes heresy, a Fil-C to Haskell compiler with Lean-checked output</h2>
     <p class="card-text"><a class="inl" href="https://github.com/rasidency/heresy" rel="noopener">The compiler</a> itself is written in OCaml; for accepted programs, Lean proves that the source and lowered models agree on completed observations, including exit status and stdout. A separate native backend emits a 132-byte x86-64 Linux executable for a closed integer expression and proves its exit status in the machine model.</p>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/rasidency/heresy" rel="noopener">rasidency/heresy</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-11-21-long-qian-and-andr-platzer-check-ode-reachability-proofs-with-le">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="../../../../section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-11-18">Nov 18, 2026</time><button class="copy" type="button" hidden data-link="../../../../2026-11-21/#2026-11-21-long-qian-and-andr-platzer-check-ode-reachability-proofs-with-le" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Long Qian and André Platzer check ODE reachability proofs with Lean 4</h2>
-    <p class="card-text"><a class="inl" href="https://arxiv.org/abs/2611.25303" rel="noopener">The paper's</a> differential dynamic logic proofs certify ordinary differential equation (ODE) reachability, like UNSAT proofs in satisfiability solving, and any approximation correctly computed via Taylor models (a technique for rigorous ODE bounds), even by untrusted algorithms, provably yields one. The checker, implemented in Lean 4 for improved performance, can formally verify ARCH competition benchmarks.</p>
-    <figure class="media media-paper"><img src="../../../../assets/img/c80b3db7ccc93b0c-480.webp" srcset="../../../../assets/img/c80b3db7ccc93b0c-480.webp 480w, ../../../../assets/img/c80b3db7ccc93b0c-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2611.25303" rel="noopener">arXiv:2611.25303</a></p>
   </div>
 </article>
 </div>
