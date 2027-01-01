@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in",
+   "title": "Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean",
+   "content_html": "<p>Registered with <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000056&amp;version=1\" rel=\"noopener\">Palomar</a>, the proof determines the maximum number of edges in a k-uniform hypergraph on n vertices with no t pairwise disjoint edges, for every nonnegative integer n and all positive integers k and t. <a class=\"inl\" href=\"https://github.com/lingium/EMC-full\" rel=\"noopener\">The formalization</a> reconstructs and simplifies Rasmus Hjulskov's proof, relying on computational certificates verified by the Lean kernel.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000056&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/lingium/EMC-full\">lingium/EMC-full</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "combinatorics",
+    "hypergraphs",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i",
+   "title": "Christopher Chedeau is building lean-web, the whole web browser in Lean",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/vjeux/lean-web\" rel=\"noopener\">The browser</a> is being written to its specifications and Node to what its release does, for model checking (trying every order of events and input within bounds) and proofs, such as one that a button click causes no network request in any state an app can reach. JavaScript runs; pages do not yet.</p><p>Sources: <a href=\"https://github.com/vjeux/lean-web\">vjeux/lean-web</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "Verification",
+    "web browser",
+    "javascript",
+    "model checking"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean",
    "url": "https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean",
    "title": "Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean",
@@ -627,32 +653,6 @@
     "cryptography",
     "claude",
     "critique"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures",
-   "title": "Niels Martin Møller disproves Calabi's hypersurface conjectures in an AI-assisted, Lean-formalized paper",
-   "content_html": "<p>Calabi conjectured in 1965 that complete smooth minimal hypersurfaces are unbounded; counterexamples were known only for surfaces, and <a class=\"inl\" href=\"https://arxiv.org/abs/2612.41446\" rel=\"noopener\">the paper</a> constructs counterexamples inside the unit ball for every dimension from 3 up. Its most technical constructions were discovered with help from publicly available AI models, and the <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.41446.html\" rel=\"noopener\">Lean 4 formalization</a> using <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> is public.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.41446\">arXiv:2612.41446</a>, <a href=\"https://paperswithlean.com/paper/2612.41446.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "differential geometry",
-    "ai-assisted math",
-    "mathlib"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo",
-   "url": "https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo",
-   "title": "Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean",
-   "content_html": "<p>The <a class=\"inl\" href=\"https://argument.xyz/blog/ix-0-5/\" rel=\"noopener\">alpha release</a> includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.</p><p>Sources: <a href=\"https://argument.xyz/blog/ix-0-5/\">argument.xyz</a></p>",
-   "date_published": "2026-12-24T12:00:00Z",
-   "tags": [
-    "Verification",
-    "compiler",
-    "kernel",
-    "zkvm"
    ]
   }
  ]

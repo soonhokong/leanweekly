@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in): AI and formalization, 2026-12-31
+- [Christopher Chedeau is building lean-web, the whole web browser in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i): Verification, 2026-12-31
 - [Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean): Verification, 2026-12-31
 - [Allan MacGregor builds an executable Lean 4 specification of Canadian payroll deductions](https://leanweekly.news/2026-12-31/#2026-12-31-allan-macgregor-builds-an-executable-lean-4-specification-of-can): Verification, 2026-12-31
 - [Andreas Andreakis verifies ZeroCDC's safety and convergence in Lean 4 and TLA+](https://leanweekly.news/2026-12-31/#2026-12-31-andreas-andreakis-verifies-zerocdc-s-safety-and-convergence-in-l): Verification, 2026-12-31
@@ -102,8 +104,6 @@
 - [Serge Gaspers's paper refuting #ETH has all formal statements proved in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-serge-gaspers-s-paper-refuting-eth-has-all-formal-statements-pro): AI and formalization, 2026-12-21
 - [Zhengbo Chen and Xiao-Dong Zhang prove Alon-Krivelevich-Sudakov conjecture, with Lean 4 formalization](https://leanweekly.news/2026-12-23/#2026-12-23-zhengbo-chen-and-xiao-dong-zhang-prove-alon-krivelevich-sudakov): AI and formalization, 2026-12-20
 - [Daidipya Mathur formalizes Invariant Subset Problem counterexamples on reflexive L^p spaces](https://leanweekly.news/2026-12-23/#2026-12-23-daidipya-mathur-formalizes-invariant-subset-problem-counterexamp): AI and formalization, 2026-12-23
-- [Guantao Chen and coauthors prove the Average Degree Conjecture, formalized in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-guantao-chen-and-coauthors-prove-the-average-degree-conjecture-f): AI and formalization, 2026-12-22
-- [LLM-based system Anchor produces the first verification of Lean's C++ kernel](https://leanweekly.news/2026-12-23/#2026-12-23-llm-based-system-anchor-produces-the-first-verification-of-lean): Verification, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 

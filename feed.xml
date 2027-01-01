@@ -8,6 +8,22 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;Registered with &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000056&amp;amp;version=1" rel="noopener"&gt;Palomar&lt;/a&gt;, the proof determines the maximum number of edges in a k-uniform hypergraph on n vertices with no t pairwise disjoint edges, for every nonnegative integer n and all positive integers k and t. &lt;a class="inl" href="https://github.com/lingium/EMC-full" rel="noopener"&gt;The formalization&lt;/a&gt; reconstructs and simplifies Rasmus Hjulskov's proof, relying on computational certificates verified by the Lean kernel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000056&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/lingium/EMC-full"&gt;lingium/EMC-full&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Christopher Chedeau is building lean-web, the whole web browser in Lean</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/vjeux/lean-web" rel="noopener"&gt;The browser&lt;/a&gt; is being written to its specifications and Node to what its release does, for model checking (trying every order of events and input within bounds) and proofs, such as one that a button click causes no network request in any state an app can reach. JavaScript runs; pages do not yet.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/vjeux/lean-web"&gt;vjeux/lean-web&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean</title>
 <link>https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean</guid>
@@ -390,22 +406,6 @@
 <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
 <category>Papers and events</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/" rel="noopener"&gt;Symbolic Software&lt;/a&gt; argues the &amp;quot;proved in Lean&amp;quot; label on the Claude-written cryptography notes Anthropic posted on GitHub often claims more than the proofs deliver, mostly quoting limits the notes state themselves. In a Lean security proof for NIST's ML-DSA signature standard (FIPS 204), the firm says, no theorem bounds the reductions' running time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/"&gt;mlq.ai&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Niels Martin Møller disproves Calabi's hypersurface conjectures in an AI-assisted, Lean-formalized paper</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-niels-martin-m-ller-disproves-calabi-s-hypersurface-conjectures</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;Calabi conjectured in 1965 that complete smooth minimal hypersurfaces are unbounded; counterexamples were known only for surfaces, and &lt;a class="inl" href="https://arxiv.org/abs/2612.41446" rel="noopener"&gt;the paper&lt;/a&gt; constructs counterexamples inside the unit ball for every dimension from 3 up. Its most technical constructions were discovered with help from publicly available AI models, and the &lt;a class="inl" href="https://paperswithlean.com/paper/2612.41446.html" rel="noopener"&gt;Lean 4 formalization&lt;/a&gt; using &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; is public.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.41446"&gt;arXiv:2612.41446&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.41446.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Argument releases Ix 0.5, a certified compiler, kernel and zkVM for Lean</title>
-<link>https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-25/#2026-12-25-argument-releases-ix-0-5-a-certified-compiler-kernel-and-zkvm-fo</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://argument.xyz/blog/ix-0-5/" rel="noopener"&gt;alpha release&lt;/a&gt; includes IxCC, which compiles Lean source to standalone x86-64 binaries with performance comparable to CompCert, and IxCK, a kernel that checks IxON, a compact content-addressed export format for Lean objects. IxVM, a zkSTARK virtual machine, cryptographically proves typechecking and execution of Lean in zero knowledge.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://argument.xyz/blog/ix-0-5/"&gt;argument.xyz&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
