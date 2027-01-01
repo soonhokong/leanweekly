@@ -8,6 +8,22 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The conjecture concerns the slice genus of torus knots, and &lt;a class="inl" href="https://arxiv.org/abs/2612.49896" rel="noopener"&gt;the approach&lt;/a&gt;, with Freedman's and Quinn's theorems, also recovers an exotic R^4 without gauge theory or link homology. The main theorem is &lt;a class="inl" href="https://paperswithlean.com/paper/2612.49896.html" rel="noopener"&gt;formalized in Lean 4&lt;/a&gt;, building on the Quantum topology in Lean project, with proof scripts generated and revised using ChatGPT and Codex.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.49896"&gt;arXiv:2612.49896&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.49896.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Miles Cranmer's julia2lean translates Julia code into Lean 4, bugs included</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<category>Verification</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/MilesCranmer/julia2lean" rel="noopener"&gt;The research prototype&lt;/a&gt; for Julia 1.13.3 runs Julia's lowered IR, the form Julia's interpreter executes, in a small-step machine written in Lean. Its &lt;code&gt;import_julia&lt;/code&gt; command adds a readable Lean function per supported method, proved to match that machine on every input and tested against real Julia; people or agents prove laws that Lean checks.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/MilesCranmer/julia2lean"&gt;MilesCranmer/julia2lean&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean</title>
 <link>https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo</guid>
@@ -390,22 +406,6 @@
 <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
 <category>Lean core</category>
 <description>&lt;p&gt;The &lt;a class="inl" href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener"&gt;Lean Kernel Arena entry&lt;/a&gt; uses &lt;a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener"&gt;con-leche&lt;/a&gt;'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the &lt;a class="inl" href="https://github.com/michaelreaton/Diesis" rel="noopener"&gt;Diesis kernel&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arena.lean-lang.org/checker/diesis-largo/"&gt;arena.lean-lang.org&lt;/a&gt;, &lt;a href="https://github.com/leanprover/lean-kernel-arena/pull/626"&gt;lean-kernel-arena#626&lt;/a&gt;, &lt;a href="https://github.com/michaelreaton/Diesis"&gt;michaelreaton/Diesis&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof</title>
-<link>https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/" rel="noopener"&gt;Kim Morrison&lt;/a&gt; modified the original C code of Brendan McKay's nauty, keeping a proof that, under CompCert's C semantics, it implements the same algorithm as HexGraphIso, a proved-correct Lean implementation. Compiled with unverified gcc, the proved C runs 2.0× faster than gcc-compiled nauty on dense graphs and 1.15× on sparse graphs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/"&gt;kim-em.github.io&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>eunomia-bpf publishes rupti, a Lean-verified Rust GPU profiler replacing NVIDIA CUPTI</title>
-<link>https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re</guid>
-<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/eunomia-bpf/rupti" rel="noopener"&gt;rupti&lt;/a&gt; replaces libcupti via LD_PRELOAD for PyTorch and native CUDA applications, and the project reports 2.2 to 28 times lower profiling overhead than NVIDIA CUPTI. Its dual-layer Lean 4 verification, built on Charon and Hax/&lt;a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener"&gt;Aeneas&lt;/a&gt; extraction, has 1,720 theorems across 21,610 audited declarations and covers all 43 Rust files with zero proof holes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/eunomia-bpf/rupti"&gt;eunomia-bpf/rupti&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

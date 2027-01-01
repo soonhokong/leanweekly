@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec",
+   "title": "Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture",
+   "content_html": "<p>The conjecture concerns the slice genus of torus knots, and <a class=\"inl\" href=\"https://arxiv.org/abs/2612.49896\" rel=\"noopener\">the approach</a>, with Freedman's and Quinn's theorems, also recovers an exotic R^4 without gauge theory or link homology. The main theorem is <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.49896.html\" rel=\"noopener\">formalized in Lean 4</a>, building on the Quantum topology in Lean project, with proof scripts generated and revised using ChatGPT and Codex.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.49896\">arXiv:2612.49896</a>, <a href=\"https://paperswithlean.com/paper/2612.49896.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "topology",
+    "formalization",
+    "ai-assisted"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug",
+   "title": "Miles Cranmer's julia2lean translates Julia code into Lean 4, bugs included",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/MilesCranmer/julia2lean\" rel=\"noopener\">The research prototype</a> for Julia 1.13.3 runs Julia's lowered IR, the form Julia's interpreter executes, in a small-step machine written in Lean. Its <code>import_julia</code> command adds a readable Lean function per supported method, proved to match that machine on every input and tested against real Julia; people or agents prove laws that Lean checks.</p><p>Sources: <a href=\"https://github.com/MilesCranmer/julia2lean\">MilesCranmer/julia2lean</a></p>",
+   "date_published": "2027-01-01T12:00:00Z",
+   "tags": [
+    "Verification",
+    "julia",
+    "software verification",
+    "agents"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo",
    "url": "https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo",
    "title": "Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean",
@@ -627,32 +653,6 @@
     "kernel arena",
     "checkers",
     "c#"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving",
-   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-kim-morrison-optimizes-graph-isomorphism-solver-nauty-preserving",
-   "title": "Kim Morrison optimizes graph isomorphism solver nauty, preserving its correctness proof",
-   "content_html": "<p><a class=\"inl\" href=\"https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/\" rel=\"noopener\">Kim Morrison</a> modified the original C code of Brendan McKay's nauty, keeping a proof that, under CompCert's C semantics, it implements the same algorithm as HexGraphIso, a proved-correct Lean implementation. Compiled with unverified gcc, the proved C runs 2.0× faster than gcc-compiled nauty on dense graphs and 1.15× on sparse graphs.</p><p>Sources: <a href=\"https://kim-em.github.io/blog/2026-12-22-optimizing-c-libraries-using-lean/\">kim-em.github.io</a></p>",
-   "date_published": "2026-12-22T12:00:00Z",
-   "tags": [
-    "Verification",
-    "nauty",
-    "compcert",
-    "optimization"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re",
-   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-eunomia-bpf-publishes-rupti-a-lean-verified-rust-gpu-profiler-re",
-   "title": "eunomia-bpf publishes rupti, a Lean-verified Rust GPU profiler replacing NVIDIA CUPTI",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/eunomia-bpf/rupti\" rel=\"noopener\">rupti</a> replaces libcupti via LD_PRELOAD for PyTorch and native CUDA applications, and the project reports 2.2 to 28 times lower profiling overhead than NVIDIA CUPTI. Its dual-layer Lean 4 verification, built on Charon and Hax/<a class=\"inl\" href=\"https://github.com/AeneasVerif/aeneas\" rel=\"noopener\">Aeneas</a> extraction, has 1,720 theorems across 21,610 audited declarations and covers all 43 Rust files with zero proof holes.</p><p>Sources: <a href=\"https://github.com/eunomia-bpf/rupti\">eunomia-bpf/rupti</a></p>",
-   "date_published": "2026-12-26T12:00:00Z",
-   "tags": [
-    "Verification",
-    "rust",
-    "gpu",
-    "aeneas"
    ]
   }
  ]

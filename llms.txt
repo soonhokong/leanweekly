@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture](https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec): AI and formalization, 2026-12-31
+- [Miles Cranmer's julia2lean translates Julia code into Lean 4, bugs included](https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug): Verification, 2027-01-01
 - [Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo): AI and formalization, 2026-12-31
 - [Yifeng Qin's ResCert catches gamed Lean specifications that pass kernel verification](https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass): AI and formalization, 2026-12-31
 - [Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in): AI and formalization, 2026-12-31
@@ -102,11 +104,10 @@
 - [Claude Code formalizes every numbered theorem of Claude E. Shannon's 1948 paper](https://leanweekly.news/2026-12-23/#2026-12-23-claude-code-formalizes-every-numbered-theorem-of-claude-e-shanno): AI and formalization, 2026-12-22
 - [Daniel Kmita and Carlos Lizama formalize invariant subspace theorems for hyponormal operators](https://leanweekly.news/2026-12-23/#2026-12-23-daniel-kmita-and-carlos-lizama-formalize-invariant-subspace-theo): AI and formalization, 2026-12-22
 - [Erik D. Demaine and Stefan Langerman prove and formalize single-polyomino tiling undecidability](https://leanweekly.news/2026-12-23/#2026-12-23-erik-d-demaine-and-stefan-langerman-prove-and-formalize-single-p): AI and formalization, 2026-12-21
-- [Yoshihiro Maruyama and Kiyoshi Seya present Lean proof of internal language conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-yoshihiro-maruyama-and-kiyoshi-seya-present-lean-proof-of-intern): AI and formalization, 2026-12-22
-- [Serge Gaspers's paper refuting #ETH has all formal statements proved in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-serge-gaspers-s-paper-refuting-eth-has-all-formal-statements-pro): AI and formalization, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 
+- [Lean news, Jan 1 to Jan 7, 2027](https://leanweekly.news/week/2027-01-07/)
 - [Lean news, Dec 25 to Dec 31, 2026](https://leanweekly.news/week/2026-12-31/)
 - [Lean news, Dec 18 to Dec 24, 2026](https://leanweekly.news/week/2026-12-24/)
 - [Lean news, Dec 11 to Dec 17, 2026](https://leanweekly.news/week/2026-12-17/)
@@ -151,6 +152,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Jan 1, 2027](https://leanweekly.news/2027-01-01/items.md)
 - [Published Dec 31, 2026](https://leanweekly.news/2026-12-31/items.md)
 - [Published Dec 30, 2026](https://leanweekly.news/2026-12-30/items.md)
 - [Published Dec 29, 2026](https://leanweekly.news/2026-12-29/items.md)
