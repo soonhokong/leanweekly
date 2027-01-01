@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean](https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture): AI and formalization, 2027-01-01
 - [Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture](https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec): AI and formalization, 2026-12-31
 - [Miles Cranmer's julia2lean translates Julia code into Lean 4, bugs included](https://leanweekly.news/2027-01-01/#2027-01-01-miles-cranmer-s-julia2lean-translates-julia-code-into-lean-4-bug): Verification, 2027-01-01
 - [Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo): AI and formalization, 2026-12-31
@@ -103,7 +104,6 @@
 - [PNT+ archived after all its material moved into Mathlib and Tau Ceti](https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c): AI and formalization, 2026-12-22
 - [Claude Code formalizes every numbered theorem of Claude E. Shannon's 1948 paper](https://leanweekly.news/2026-12-23/#2026-12-23-claude-code-formalizes-every-numbered-theorem-of-claude-e-shanno): AI and formalization, 2026-12-22
 - [Daniel Kmita and Carlos Lizama formalize invariant subspace theorems for hyponormal operators](https://leanweekly.news/2026-12-23/#2026-12-23-daniel-kmita-and-carlos-lizama-formalize-invariant-subspace-theo): AI and formalization, 2026-12-22
-- [Erik D. Demaine and Stefan Langerman prove and formalize single-polyomino tiling undecidability](https://leanweekly.news/2026-12-23/#2026-12-23-erik-d-demaine-and-stefan-langerman-prove-and-formalize-single-p): AI and formalization, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 

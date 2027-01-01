@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The complete &lt;a class="inl" href="https://github.com/AlexxRussell/erdos-556" rel="noopener"&gt;Lean 4 proof of Erdős Problem 556&lt;/a&gt;, registered in the &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;amp;version=1" rel="noopener"&gt;Palomar registry&lt;/a&gt;, shows that the three-colour Ramsey number of a cycle of length n is at most 4n − 3 whenever n is at least 4, with equality when n is odd and at least 5. It avoids Szemerédi's regularity lemma.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/AlexxRussell/erdos-556"&gt;AlexxRussell/erdos-556&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture</title>
 <link>https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
 <category>Lean core</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/leanprover/distillery" rel="noopener"&gt;Distillery&lt;/a&gt; turns a concrete program into a simpler abstract program and proves that the concrete program refines it, so properties proved of the abstract program also hold for the concrete one. It builds on Lean's vcgen tactic and generalizes AutoCorres2; a demo chains refinements from x86-64 machine code to a program over arrays.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/distillery"&gt;leanprover/distillery&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Michael Eaton adds Diesis Largo, a C# checker with a consistency proof</title>
-<link>https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p</guid>
-<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-<category>Lean core</category>
-<description>&lt;p&gt;The &lt;a class="inl" href="https://arena.lean-lang.org/checker/diesis-largo/" rel="noopener"&gt;Lean Kernel Arena entry&lt;/a&gt; uses &lt;a class="inl" href="https://github.com/leanprover/con-leche" rel="noopener"&gt;con-leche&lt;/a&gt;'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the &lt;a class="inl" href="https://github.com/michaelreaton/Diesis" rel="noopener"&gt;Diesis kernel&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arena.lean-lang.org/checker/diesis-largo/"&gt;arena.lean-lang.org&lt;/a&gt;, &lt;a href="https://github.com/leanprover/lean-kernel-arena/pull/626"&gt;lean-kernel-arena#626&lt;/a&gt;, &lt;a href="https://github.com/michaelreaton/Diesis"&gt;michaelreaton/Diesis&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <h1 class="sr-only">Lean Weekly: the latest news</h1>
 <div class="stream">
+<article class="card c-ai" id="2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture">
+  <span class="avatar" aria-hidden="true">∃</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="./section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2027-01-01">Jan 1</time><button class="copy" type="button" hidden data-link="./2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean</h2>
+    <p class="card-text">The complete <a class="inl" href="https://github.com/AlexxRussell/erdos-556" rel="noopener">Lean 4 proof of Erdős Problem 556</a>, registered in the <a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;version=1" rel="noopener">Palomar registry</a>, shows that the three-colour Ramsey number of a cycle of length n is at most 4n − 3 whenever n is at least 4, with equality when n is odd and at least 5. It avoids Szemerédi's regularity lemma.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;version=1" rel="noopener">palomar-registry.org</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/AlexxRussell/erdos-556" rel="noopener">AlexxRussell/erdos-556</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -253,16 +262,6 @@
     <p class="card-text">For each fixed t, <a class="inl" href="https://arxiv.org/abs/2612.45155" rel="noopener">the deterministic algorithm</a> decides whether a P_t-free graph (with no induced path on t vertices) has a coloring respecting lists drawn from three colors; polynomial algorithms were previously known only up to P_9-free graphs. The proof, developed with ChatGPT, is reported as formally verified in Lean 4, according to <a class="inl" href="https://paperswithlean.com/paper/2612.45155.html" rel="noopener">paperswithlean.com</a>.</p>
     <figure class="media media-paper"><img src="./assets/img/31dbfc6ac9a47e7b-480.webp" srcset="./assets/img/31dbfc6ac9a47e7b-480.webp 480w, ./assets/img/31dbfc6ac9a47e7b-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.45155" rel="noopener">arXiv:2612.45155</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.45155.html" rel="noopener">paperswithlean.com</a></p>
-  </div>
-</article>
-<article class="card c-verification" id="2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e">
-  <span class="avatar" aria-hidden="true">⊨</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="./section/verification/">Verification</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-27">Dec 27, 2026</time><button class="copy" type="button" hidden data-link="./2026-12-30/#2026-12-30-david-berghaus-and-coauthors-prove-fastloop-s-parallel-decoder-e" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">David Berghaus and coauthors prove FastLoop's parallel decoder exact in Lean 4</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/David-Berghaus/fastloop" rel="noopener">FastLoop</a>, an inference library for looped language models (which reuse a block of layers several times per token), decodes more than twice as fast as four-loop decoding on Dory1.0-4B. <a class="inl" href="https://arxiv.org/abs/2612.43564" rel="noopener">The Mathlib-based proof</a>, with no admitted lemmas, shows the parallel decoder emits the same tokens as sequential decoding in exact arithmetic, for greedy and top-p sampling.</p>
-    <figure class="media media-paper"><img src="./assets/img/a2e1a1b0b0ffa702-480.webp" srcset="./assets/img/a2e1a1b0b0ffa702-480.webp 480w, ./assets/img/a2e1a1b0b0ffa702-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="906" alt="First page of the paper" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://arxiv.org/abs/2612.43564" rel="noopener">arXiv:2612.43564</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/David-Berghaus/fastloop" rel="noopener">David-Berghaus/fastloop</a><span class="dot" aria-hidden="true">·</span><a href="https://paperswithlean.com/paper/2612.43564.html" rel="noopener">paperswithlean.com</a></p>
   </div>
 </article>
 </div>

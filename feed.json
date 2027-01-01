@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture",
+   "title": "Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean",
+   "content_html": "<p>The complete <a class=\"inl\" href=\"https://github.com/AlexxRussell/erdos-556\" rel=\"noopener\">Lean 4 proof of Erdős Problem 556</a>, registered in the <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;version=1\" rel=\"noopener\">Palomar registry</a>, shows that the three-colour Ramsey number of a cycle of length n is at most 4n − 3 whenever n is at least 4, with equality when n is odd and at least 5. It avoids Szemerédi's regularity lemma.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/AlexxRussell/erdos-556\">AlexxRussell/erdos-556</a></p>",
+   "date_published": "2027-01-01T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "erdos problems",
+    "ramsey theory",
+    "combinatorics"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec",
    "url": "https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec",
    "title": "Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture",
@@ -640,19 +653,6 @@
     "refinement",
     "vcgen",
     "machine code"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p",
-   "url": "https://leanweekly.news/2026-12-27/#2026-12-27-michael-eaton-adds-diesis-largo-a-c-checker-with-a-consistency-p",
-   "title": "Michael Eaton adds Diesis Largo, a C# checker with a consistency proof",
-   "content_html": "<p>The <a class=\"inl\" href=\"https://arena.lean-lang.org/checker/diesis-largo/\" rel=\"noopener\">Lean Kernel Arena entry</a> uses <a class=\"inl\" href=\"https://github.com/leanprover/con-leche\" rel=\"noopener\">con-leche</a>'s rules and their consistency proof, and a Lean proof shows that its compiled code gives only what con-leche's check gives. The export-format reader and the step from compiled C# to the Lean model are tested but unproved, and the proof says nothing about the <a class=\"inl\" href=\"https://github.com/michaelreaton/Diesis\" rel=\"noopener\">Diesis kernel</a>.</p><p>Sources: <a href=\"https://arena.lean-lang.org/checker/diesis-largo/\">arena.lean-lang.org</a>, <a href=\"https://github.com/leanprover/lean-kernel-arena/pull/626\">lean-kernel-arena#626</a>, <a href=\"https://github.com/michaelreaton/Diesis\">michaelreaton/Diesis</a></p>",
-   "date_published": "2026-12-27T12:00:00Z",
-   "tags": [
-    "Lean core",
-    "kernel arena",
-    "checkers",
-    "c#"
    ]
   }
  ]

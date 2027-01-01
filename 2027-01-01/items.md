@@ -8,6 +8,7 @@ window_end: 2027-01-01
 ## Headlines
 
 - **Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture.** The conjecture concerns the slice genus of torus knots, and the approach, with Freedman's and Quinn's theorems, also recovers an exotic R^4 without gauge theory or link homology. The main theorem is formalized in Lean 4, building on the Quantum topology in Lean project, with proof scripts generated and revised using ChatGPT and Codex. ([arXiv:2612.49896](https://arxiv.org/abs/2612.49896), [paperswithlean.com](https://paperswithlean.com/paper/2612.49896.html))
+- **Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean.** The complete Lean 4 proof of Erdős Problem 556, registered in the Palomar registry, shows that the three-colour Ramsey number of a cycle of length n is at most 4n − 3 whenever n is at least 4, with equality when n is odd and at least 5. It avoids Szemerédi's regularity lemma. ([palomar-registry.org](https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000101&version=1), [AlexxRussell/erdos-556](https://github.com/AlexxRussell/erdos-556))
 
 ## Verification in practice
 
