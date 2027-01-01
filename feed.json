@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo",
+   "title": "Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean",
+   "content_html": "<p>For a passive scalar (such as a dye's concentration) stirred by a random, self-similar incompressible flow, <a class=\"inl\" href=\"https://arxiv.org/abs/2612.50939\" rel=\"noopener\">the paper</a> derives the scaling law of Kolmogorov and Obukhov's lognormal theory of turbulence and computes the intermittency coefficient, a free parameter in that theory. The theorems of five companion papers are also <a class=\"inl\" href=\"https://github.com/scottnarmstrong/Intermittency\" rel=\"noopener\">proved in Lean</a>.</p><p>Sources: <a href=\"https://github.com/scottnarmstrong/Intermittency\">scottnarmstrong/Intermittency</a>, <a href=\"https://arxiv.org/abs/2612.50939\">arXiv:2612.50939</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "formalization",
+    "mathematical physics",
+    "probability"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass",
+   "url": "https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass",
+   "title": "Yifeng Qin's ResCert catches gamed Lean specifications that pass kernel verification",
+   "content_html": "<p>When a coding agent writes a program and its Lean specification, kernel verification does not test whether that specification captures the intended task. On real agent submissions admitted by SafeVerify, a kernel checker, <a class=\"inl\" href=\"https://arxiv.org/abs/2612.50385\" rel=\"noopener\">ResCert</a>'s full mode catches every gamed specification, and the paper's audit of the CLEVER benchmark certifies 13 defective human reference specifications.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.50385\">arXiv:2612.50385</a>, <a href=\"https://paperswithlean.com/paper/2612.50385.html\">paperswithlean.com</a></p>",
+   "date_published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "specification gaming",
+    "coding agents",
+    "proof-carrying code"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in",
    "url": "https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in",
    "title": "Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean",
@@ -627,32 +653,6 @@
     "rust",
     "gpu",
     "aeneas"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru",
-   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru",
-   "title": "Janaka's anicut compiles formally verified Lean 4 backends to Rust",
-   "content_html": "<p>Humans lock domain invariants in Lean 4 specs (<code>Spec.lean</code>), engineers or AI agents implement stateful machines and discharge the proofs, and the verified core compiles into a generic multi-port Rust TCP runtime, with PostgreSQL, Kafka/Redpanda, Aklivity Zilla, and React as external clients. The <a class=\"inl\" href=\"https://github.com/janakact/anicut\" rel=\"noopener\">Apache-2.0 repository</a> reports zero <code>sorry</code> and zero custom axioms.</p><p>Sources: <a href=\"https://github.com/janakact/anicut\">janakact/anicut</a>, <a href=\"https://janakact.github.io/anicut/\">janakact.github.io</a></p>",
-   "date_published": "2026-12-26T12:00:00Z",
-   "tags": [
-    "Verification",
-    "rust",
-    "ai agents",
-    "backends"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr",
-   "url": "https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr",
-   "title": "Cryptography firm Symbolic Software says Claude's Lean-proved crypto notes overstate security",
-   "content_html": "<p><a class=\"inl\" href=\"https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/\" rel=\"noopener\">Symbolic Software</a> argues the &quot;proved in Lean&quot; label on the Claude-written cryptography notes Anthropic posted on GitHub often claims more than the proofs deliver, mostly quoting limits the notes state themselves. In a Lean security proof for NIST's ML-DSA signature standard (FIPS 204), the firm says, no theorem bounds the reductions' running time.</p><p>Sources: <a href=\"https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/\">mlq.ai</a></p>",
-   "date_published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "Papers and events",
-    "cryptography",
-    "claude",
-    "critique"
    ]
   }
  ]

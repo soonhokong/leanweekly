@@ -8,6 +8,22 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;For a passive scalar (such as a dye's concentration) stirred by a random, self-similar incompressible flow, &lt;a class="inl" href="https://arxiv.org/abs/2612.50939" rel="noopener"&gt;the paper&lt;/a&gt; derives the scaling law of Kolmogorov and Obukhov's lognormal theory of turbulence and computes the intermittency coefficient, a free parameter in that theory. The theorems of five companion papers are also &lt;a class="inl" href="https://github.com/scottnarmstrong/Intermittency" rel="noopener"&gt;proved in Lean&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/scottnarmstrong/Intermittency"&gt;scottnarmstrong/Intermittency&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2612.50939"&gt;arXiv:2612.50939&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Yifeng Qin's ResCert catches gamed Lean specifications that pass kernel verification</title>
+<link>https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass</link>
+<guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;When a coding agent writes a program and its Lean specification, kernel verification does not test whether that specification captures the intended task. On real agent submissions admitted by SafeVerify, a kernel checker, &lt;a class="inl" href="https://arxiv.org/abs/2612.50385" rel="noopener"&gt;ResCert&lt;/a&gt;'s full mode catches every gamed specification, and the paper's audit of the CLEVER benchmark certifies 13 defective human reference specifications.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.50385"&gt;arXiv:2612.50385&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.50385.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean</title>
 <link>https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in</link>
 <guid isPermaLink="true">https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in</guid>
@@ -390,22 +406,6 @@
 <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://github.com/eunomia-bpf/rupti" rel="noopener"&gt;rupti&lt;/a&gt; replaces libcupti via LD_PRELOAD for PyTorch and native CUDA applications, and the project reports 2.2 to 28 times lower profiling overhead than NVIDIA CUPTI. Its dual-layer Lean 4 verification, built on Charon and Hax/&lt;a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener"&gt;Aeneas&lt;/a&gt; extraction, has 1,720 theorems across 21,610 audited declarations and covers all 43 Rust files with zero proof holes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/eunomia-bpf/rupti"&gt;eunomia-bpf/rupti&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Janaka's anicut compiles formally verified Lean 4 backends to Rust</title>
-<link>https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-26/#2026-12-26-janaka-s-anicut-compiles-formally-verified-lean-4-backends-to-ru</guid>
-<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;Humans lock domain invariants in Lean 4 specs (&lt;code&gt;Spec.lean&lt;/code&gt;), engineers or AI agents implement stateful machines and discharge the proofs, and the verified core compiles into a generic multi-port Rust TCP runtime, with PostgreSQL, Kafka/Redpanda, Aklivity Zilla, and React as external clients. The &lt;a class="inl" href="https://github.com/janakact/anicut" rel="noopener"&gt;Apache-2.0 repository&lt;/a&gt; reports zero &lt;code&gt;sorry&lt;/code&gt; and zero custom axioms.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/janakact/anicut"&gt;janakact/anicut&lt;/a&gt;, &lt;a href="https://janakact.github.io/anicut/"&gt;janakact.github.io&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Cryptography firm Symbolic Software says Claude's Lean-proved crypto notes overstate security</title>
-<link>https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-26/#2026-12-26-cryptography-firm-symbolic-software-says-claude-s-lean-proved-cr</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-<category>Papers and events</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/" rel="noopener"&gt;Symbolic Software&lt;/a&gt; argues the &amp;quot;proved in Lean&amp;quot; label on the Claude-written cryptography notes Anthropic posted on GitHub often claims more than the proofs deliver, mostly quoting limits the notes state themselves. In a Lean security proof for NIST's ML-DSA signature standard (FIPS 204), the firm says, no theorem bounds the reductions' running time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://mlq.ai/news/cryptography-firm-says-claudes-lean-proved-crypto-notes-overstate-security/"&gt;mlq.ai&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

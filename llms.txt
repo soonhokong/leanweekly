@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Scott Armstrong and Shayan Zahedi release 77-page paper fully formalized in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-scott-armstrong-and-shayan-zahedi-release-77-page-paper-fully-fo): AI and formalization, 2026-12-31
+- [Yifeng Qin's ResCert catches gamed Lean specifications that pass kernel verification](https://leanweekly.news/2026-12-31/#2026-12-31-yifeng-qin-s-rescert-catches-gamed-lean-specifications-that-pass): AI and formalization, 2026-12-31
 - [Zhi Ling formalizes a proof of the Erdős matching conjecture in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-zhi-ling-formalizes-a-proof-of-the-erd-s-matching-conjecture-in): AI and formalization, 2026-12-31
 - [Christopher Chedeau is building lean-web, the whole web browser in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-christopher-chedeau-is-building-lean-web-the-whole-web-browser-i): Verification, 2026-12-31
 - [Jung Jun Park proves a 108-qubit arcsine circuit correct in Lean](https://leanweekly.news/2026-12-31/#2026-12-31-jung-jun-park-proves-a-108-qubit-arcsine-circuit-correct-in-lean): Verification, 2026-12-31
@@ -102,8 +104,6 @@
 - [Erik D. Demaine and Stefan Langerman prove and formalize single-polyomino tiling undecidability](https://leanweekly.news/2026-12-23/#2026-12-23-erik-d-demaine-and-stefan-langerman-prove-and-formalize-single-p): AI and formalization, 2026-12-21
 - [Yoshihiro Maruyama and Kiyoshi Seya present Lean proof of internal language conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-yoshihiro-maruyama-and-kiyoshi-seya-present-lean-proof-of-intern): AI and formalization, 2026-12-22
 - [Serge Gaspers's paper refuting #ETH has all formal statements proved in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-serge-gaspers-s-paper-refuting-eth-has-all-formal-statements-pro): AI and formalization, 2026-12-21
-- [Zhengbo Chen and Xiao-Dong Zhang prove Alon-Krivelevich-Sudakov conjecture, with Lean 4 formalization](https://leanweekly.news/2026-12-23/#2026-12-23-zhengbo-chen-and-xiao-dong-zhang-prove-alon-krivelevich-sudakov): AI and formalization, 2026-12-20
-- [Daidipya Mathur formalizes Invariant Subset Problem counterexamples on reflexive L^p spaces](https://leanweekly.news/2026-12-23/#2026-12-23-daidipya-mathur-formalizes-invariant-subset-problem-counterexamp): AI and formalization, 2026-12-23
 
 ## Weeks (Friday to Thursday)
 
