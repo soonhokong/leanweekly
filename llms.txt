@@ -4,6 +4,8 @@
 
 ## Latest items
 
+- [Andrew Kim registers a Lean proof of the GNRS conjecture](https://leanweekly.news/2027-01-01/#2027-01-01-andrew-kim-registers-a-lean-proof-of-the-gnrs-conjecture): AI and formalization, 2027-01-01
+- [Davin Hemmila publishes AI-written Lean proof about infinite free Burnside groups](https://leanweekly.news/2027-01-01/#2027-01-01-davin-hemmila-publishes-ai-written-lean-proof-about-infinite-fre): AI and formalization, 2027-01-01
 - [Jeffrey Champion, Valerio Cini and Giulio Malavolta formalize compact functional encryption](https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com): Verification, 2027-01-01
 - [Alexander J. D. Russell proves Bondy-Erdős cycle Ramsey conjecture in Lean](https://leanweekly.news/2027-01-01/#2027-01-01-alexander-j-d-russell-proves-bondy-erd-s-cycle-ramsey-conjecture): AI and formalization, 2027-01-01
 - [Vyacheslav Krushkal gives a geometric proof of the Milnor conjecture](https://leanweekly.news/2027-01-01/#2027-01-01-vyacheslav-krushkal-gives-a-geometric-proof-of-the-milnor-conjec): AI and formalization, 2026-12-31
@@ -102,8 +104,6 @@
 - [Jack McCarthy and collaborators resolve Hilbert's tenth problem over ℚ in Lean](https://leanweekly.news/2026-12-23/#2026-12-23-jack-mccarthy-and-collaborators-resolve-hilbert-s-tenth-problem): AI and formalization, 2026-12-23
 - [Angela A. Albanese and coauthors answer Grothendieck-era question with Lean-checked counterexample](https://leanweekly.news/2026-12-23/#2026-12-23-angela-a-albanese-and-coauthors-answer-grothendieck-era-question): AI and formalization, 2026-12-21
 - [Artem Chernikov publishes Lean proof that a transexponential o-minimal structure exists](https://leanweekly.news/2026-12-23/#2026-12-23-artem-chernikov-publishes-lean-proof-that-a-transexponential-o-m): AI and formalization, 2026-12-20
-- [PNT+ archived after all its material moved into Mathlib and Tau Ceti](https://leanweekly.news/2026-12-23/#2026-12-23-pnt-archived-after-all-its-material-moved-into-mathlib-and-tau-c): AI and formalization, 2026-12-22
-- [Claude Code formalizes every numbered theorem of Claude E. Shannon's 1948 paper](https://leanweekly.news/2026-12-23/#2026-12-23-claude-code-formalizes-every-numbered-theorem-of-claude-e-shanno): AI and formalization, 2026-12-22
 
 ## Weeks (Friday to Thursday)
 

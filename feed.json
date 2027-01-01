@@ -6,6 +6,32 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-andrew-kim-registers-a-lean-proof-of-the-gnrs-conjecture",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-andrew-kim-registers-a-lean-proof-of-the-gnrs-conjecture",
+   "title": "Andrew Kim registers a Lean proof of the GNRS conjecture",
+   "content_html": "<p>The <a class=\"inl\" href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000270&amp;version=1\" rel=\"noopener\">Palomar registry entry</a> states the <a class=\"inl\" href=\"https://github.com/akim330/gnrs\" rel=\"noopener\">Gupta–Newman–Rabinovich–Sinclair conjecture</a>: for each finite graph H, shortest-path metrics of finite connected graphs with no H minor and positive edge lengths embed into L1 with distortion at most a constant depending only on H. A second theorem covers proper minor-closed families, and neither has unproved hypotheses.</p><p>Sources: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000270&amp;version=1\">palomar-registry.org</a>, <a href=\"https://github.com/akim330/gnrs\">akim330/gnrs</a></p>",
+   "date_published": "2027-01-01T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "combinatorics",
+    "metric embeddings",
+    "palomar"
+   ]
+  },
+  {
+   "id": "https://leanweekly.news/2027-01-01/#2027-01-01-davin-hemmila-publishes-ai-written-lean-proof-about-infinite-fre",
+   "url": "https://leanweekly.news/2027-01-01/#2027-01-01-davin-hemmila-publishes-ai-written-lean-proof-about-infinite-fre",
+   "title": "Davin Hemmila publishes AI-written Lean proof about infinite free Burnside groups",
+   "content_html": "<p><a class=\"inl\" href=\"https://github.com/DlHemmila/infinite-burnside-groups\" rel=\"noopener\">The proof</a> shows that B(m,n), the free group on m generators with every n-th power set to 1, is infinite for m at least 2, odd n from 97 and even n from 382, including powers of two from 512. Claude and Codex wrote it under human direction; no outside expert has read it.</p><p>Sources: <a href=\"https://github.com/DlHemmila/infinite-burnside-groups\">DlHemmila/infinite-burnside-groups</a>, <a href=\"https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Unrestricted.20Burnside.20problem/with/657992421\">leanprover.zulipchat.com</a></p>",
+   "date_published": "2027-01-01T12:00:00Z",
+   "tags": [
+    "AI and formalization",
+    "group theory",
+    "burnside problem",
+    "ai proofs"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com",
    "url": "https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com",
    "title": "Jeffrey Champion, Valerio Cini and Giulio Malavolta formalize compact functional encryption",
@@ -627,32 +653,6 @@
     "pleb",
     "programming languages",
     "proof certificates"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
-   "url": "https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm",
-   "title": "Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample",
-   "content_html": "<p><a class=\"inl\" href=\"https://arxiv.org/abs/2612.43062\" rel=\"noopener\">The paper's</a> first example, an endomorphism of the second Weyl algebra, is proven nonbijective in Lean 4 with <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> using <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.43062.html\" rel=\"noopener\">AI-written code</a>, refuting the conjecture's claim that every endomorphism of the Weyl algebra is bijective. A second example, defined over the rationals, also disproves the Poisson and Jacobian conjectures PC_2 and JC_4.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.43062\">arXiv:2612.43062</a>, <a href=\"https://paperswithlean.com/paper/2612.43062.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-26T12:00:00Z",
-   "tags": [
-    "AI and formalization",
-    "dixmier conjecture",
-    "mathlib",
-    "ai"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea",
-   "url": "https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea",
-   "title": "peregrine-project publishes Hydropus, a verified compiler for Lean 4",
-   "content_html": "<p><a class=\"inl\" href=\"https://github.com/peregrine-project/hydropus\" rel=\"noopener\">Hydropus</a> targets the LLVM dialect of VeIR, a formalisation of MLIR in Lean, from which LLVM produces machine code. A Lean theorem states that if a checked program has a value and its run handles fewer than 2³² references, the module returns that value and frees its memory, or the model of the run fails.</p><p>Sources: <a href=\"https://github.com/peregrine-project/hydropus\">peregrine-project/hydropus</a></p>",
-   "date_published": "2026-12-27T12:00:00Z",
-   "tags": [
-    "Verification",
-    "compiler",
-    "llvm",
-    "peregrine"
    ]
   }
  ]

@@ -8,6 +8,22 @@
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
 <item>
+<title>Andrew Kim registers a Lean proof of the GNRS conjecture</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-andrew-kim-registers-a-lean-proof-of-the-gnrs-conjecture</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-andrew-kim-registers-a-lean-proof-of-the-gnrs-conjecture</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;The &lt;a class="inl" href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000270&amp;amp;version=1" rel="noopener"&gt;Palomar registry entry&lt;/a&gt; states the &lt;a class="inl" href="https://github.com/akim330/gnrs" rel="noopener"&gt;Gupta–Newman–Rabinovich–Sinclair conjecture&lt;/a&gt;: for each finite graph H, shortest-path metrics of finite connected graphs with no H minor and positive edge lengths embed into L1 with distortion at most a constant depending only on H. A second theorem covers proper minor-closed families, and neither has unproved hypotheses.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000270&amp;amp;version=1"&gt;palomar-registry.org&lt;/a&gt;, &lt;a href="https://github.com/akim330/gnrs"&gt;akim330/gnrs&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Davin Hemmila publishes AI-written Lean proof about infinite free Burnside groups</title>
+<link>https://leanweekly.news/2027-01-01/#2027-01-01-davin-hemmila-publishes-ai-written-lean-proof-about-infinite-fre</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-davin-hemmila-publishes-ai-written-lean-proof-about-infinite-fre</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<category>AI and formalization</category>
+<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/DlHemmila/infinite-burnside-groups" rel="noopener"&gt;The proof&lt;/a&gt; shows that B(m,n), the free group on m generators with every n-th power set to 1, is infinite for m at least 2, odd n from 97 and even n from 382, including powers of two from 512. Claude and Codex wrote it under human direction; no outside expert has read it.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/DlHemmila/infinite-burnside-groups"&gt;DlHemmila/infinite-burnside-groups&lt;/a&gt;, &lt;a href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI-authored-projects/topic/Unrestricted.20Burnside.20problem/with/657992421"&gt;leanprover.zulipchat.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Jeffrey Champion, Valerio Cini and Giulio Malavolta formalize compact functional encryption</title>
 <link>https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com</link>
 <guid isPermaLink="true">https://leanweekly.news/2027-01-01/#2027-01-01-jeffrey-champion-valerio-cini-and-giulio-malavolta-formalize-com</guid>
@@ -390,22 +406,6 @@
 <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://pleblang.org/" rel="noopener"&gt;Pleb&lt;/a&gt; is statically typed, with ownership and borrowing, explicit (value, err) error handling and no recursion, and its 59 standard library modules carry 326 laws (blocks that verify pure, loop-free functions). Its &lt;a class="inl" href="https://github.com/pleblang/pleb" rel="noopener"&gt;ownership and borrow checker&lt;/a&gt; is formally proved in Lean 4.34.0, while parsing, type checking and native code emission are tested.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/pleblang/pleb"&gt;pleblang/pleb&lt;/a&gt;, &lt;a href="https://pleblang.org/"&gt;pleblang.org&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Daniil Kuptsov and Artem Khapilov construct a Lean-verified Dixmier conjecture counterexample</title>
-<link>https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-28/#2026-12-28-daniil-kuptsov-and-artem-khapilov-construct-a-lean-verified-dixm</guid>
-<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-<category>AI and formalization</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.43062" rel="noopener"&gt;The paper's&lt;/a&gt; first example, an endomorphism of the second Weyl algebra, is proven nonbijective in Lean 4 with &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; using &lt;a class="inl" href="https://paperswithlean.com/paper/2612.43062.html" rel="noopener"&gt;AI-written code&lt;/a&gt;, refuting the conjecture's claim that every endomorphism of the Weyl algebra is bijective. A second example, defined over the rationals, also disproves the Poisson and Jacobian conjectures PC_2 and JC_4.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.43062"&gt;arXiv:2612.43062&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.43062.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>peregrine-project publishes Hydropus, a verified compiler for Lean 4</title>
-<link>https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-27/#2026-12-27-peregrine-project-publishes-hydropus-a-verified-compiler-for-lea</guid>
-<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;&lt;a class="inl" href="https://github.com/peregrine-project/hydropus" rel="noopener"&gt;Hydropus&lt;/a&gt; targets the LLVM dialect of VeIR, a formalisation of MLIR in Lean, from which LLVM produces machine code. A Lean theorem states that if a checked program has a value and its run handles fewer than 2³² references, the module returns that value and frees its memory, or the model of the run fails.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/peregrine-project/hydropus"&gt;peregrine-project/hydropus&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
