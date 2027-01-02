@@ -6,7 +6,15 @@
 <description>News about Lean, the theorem prover and programming language.</description>
 <language>en</language>
 <atom:link href="https://leanweekly.news/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Sebastian Graf replaces Lean's tree interpreter with a bytecode interpreter</title>
+<link>https://leanweekly.news/2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode</link>
+<guid isPermaLink="true">https://leanweekly.news/2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+<category>Lean core</category>
+<description>&lt;p&gt;The new interpreter, written in Lean, cuts wall time on the 12 benchmark programs run with &lt;code&gt;lean --run&lt;/code&gt; to 29% of its previous value (geometric mean), and calls between bytecode functions do not grow the native stack. The &lt;a class="inl" href="https://github.com/leanprover/lean4/pull/17388" rel="noopener"&gt;merged pull request&lt;/a&gt; is marked as generated with Claude Code.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/leanprover/lean4/pull/17388"&gt;lean4#17388&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI systems produce a complete Lean proof bounding four-term progression-free sets</title>
 <link>https://leanweekly.news/2027-01-01/#2027-01-01-ai-systems-produce-a-complete-lean-proof-bounding-four-term-prog</link>
@@ -398,14 +406,6 @@
 <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
 <category>Verification</category>
 <description>&lt;p&gt;&lt;a class="inl" href="https://arxiv.org/abs/2612.42169" rel="noopener"&gt;Ashraf Alam, Louis-Emile Ploix and Thomas Melham&lt;/a&gt; translated model-checked lemmas about the open-source C910/FPNew unit into Lean, where the AI tool Aristotle produced most of &lt;a class="inl" href="https://github.com/OX-FV/fpnew-sqrt-formal" rel="noopener"&gt;the proof of compliance&lt;/a&gt; with the IEEE-754 floating-point standard. A key non-linear equality that timed out after 24 hours in a model checker was discharged in Lean.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.42169"&gt;arXiv:2612.42169&lt;/a&gt;, &lt;a href="https://github.com/OX-FV/fpnew-sqrt-formal"&gt;OX-FV/fpnew-sqrt-formal&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.42169.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>ArchLean uses Lean 4 to audit 44 open-source simulators, finding 23 bugs</title>
-<link>https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding</link>
-<guid isPermaLink="true">https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<category>Verification</category>
-<description>&lt;p&gt;Zekai Chen and coauthors built &lt;a class="inl" href="https://arxiv.org/abs/2612.44098" rel="noopener"&gt;ArchLean&lt;/a&gt; for pre-RTL computer architecture simulation and auditing; &lt;a class="inl" href="https://paperswithlean.com/paper/2612.44098.html" rel="noopener"&gt;its kernel&lt;/a&gt; (6,438 lines, no &lt;a class="inl" href="https://github.com/leanprover-community/mathlib4" rel="noopener"&gt;Mathlib&lt;/a&gt; dependency, no sorry, no custom axioms) derives contention and quota primitives and a timing algebra from two postulates. In 192 agentic co-design rounds across four LLM families, ArchLean cut final violations from 56.3% to 0%.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.44098"&gt;arXiv:2612.44098&lt;/a&gt;, &lt;a href="https://paperswithlean.com/paper/2612.44098.html"&gt;paperswithlean.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

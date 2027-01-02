@@ -4,6 +4,7 @@
 
 ## Latest items
 
+- [Sebastian Graf replaces Lean's tree interpreter with a bytecode interpreter](https://leanweekly.news/2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode): Lean core, 2027-01-02
 - [AI systems produce a complete Lean proof bounding four-term progression-free sets](https://leanweekly.news/2027-01-01/#2027-01-01-ai-systems-produce-a-complete-lean-proof-bounding-four-term-prog): AI and formalization, 2027-01-01
 - [Lucas Alves de Almeida proves the circle-midset conjecture in Lean](https://leanweekly.news/2027-01-01/#2027-01-01-lucas-alves-de-almeida-proves-the-circle-midset-conjecture-in-le): AI and formalization, 2027-01-01
 - [Brice Pouly formalizes own Kloosterman fractions paper in Lean with OpenAI Codex](https://leanweekly.news/2027-01-01/#2027-01-01-brice-pouly-formalizes-own-kloosterman-fractions-paper-in-lean-w): AI and formalization, 2027-01-01
@@ -103,7 +104,6 @@
 - [Haruhisa Enomoto's Lean project refutes the Gorenstein symmetry conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-haruhisa-enomoto-s-lean-project-refutes-the-gorenstein-symmetry): AI and formalization, 2026-12-23
 - [Gabriel P. Paternain posts AI-assisted tensor tomography proof with Lean certificates](https://leanweekly.news/2026-12-23/#2026-12-23-gabriel-p-paternain-posts-ai-assisted-tensor-tomography-proof-wi): AI and formalization, 2026-12-21
 - [AI develops and formalizes a proof of the strong nonlinear Carleson conjecture](https://leanweekly.news/2026-12-23/#2026-12-23-ai-develops-and-formalizes-a-proof-of-the-strong-nonlinear-carle): AI and formalization, 2026-12-23
-- [Axiom Math releases a Lean formalization of BCHM](https://leanweekly.news/2026-12-23/#2026-12-23-axiom-math-releases-a-lean-formalization-of-bchm): AI and formalization, 2026-12-21
 
 ## Weeks (Friday to Thursday)
 
@@ -152,6 +152,7 @@
 
 ## Items in Markdown, by publication date
 
+- [Published Jan 2, 2027](https://leanweekly.news/2027-01-02/items.md)
 - [Published Jan 1, 2027](https://leanweekly.news/2027-01-01/items.md)
 - [Published Dec 31, 2026](https://leanweekly.news/2026-12-31/items.md)
 - [Published Dec 30, 2026](https://leanweekly.news/2026-12-30/items.md)

@@ -32,6 +32,15 @@
 <div class="frame"><div class="timeline">
 <h1 class="sr-only">Lean Weekly: the latest news</h1>
 <div class="stream">
+<article class="card c-lean-core" id="2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode">
+  <span class="avatar" aria-hidden="true">λ</span>
+  <div class="card-main">
+    <p class="card-head"><a class="topic" href="./section/lean-core/">Lean core</a><span class="sep" aria-hidden="true">·</span><time datetime="2027-01-02">Jan 2</time><button class="copy" type="button" hidden data-link="./2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
+    <h2 class="card-title">Sebastian Graf replaces Lean's tree interpreter with a bytecode interpreter</h2>
+    <p class="card-text">The new interpreter, written in Lean, cuts wall time on the 12 benchmark programs run with <code>lean --run</code> to 29% of its previous value (geometric mean), and calls between bytecode functions do not grow the native stack. The <a class="inl" href="https://github.com/leanprover/lean4/pull/17388" rel="noopener">merged pull request</a> is marked as generated with Claude Code.</p>
+    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://github.com/leanprover/lean4/pull/17388" rel="noopener">lean4#17388</a></p>
+  </div>
+</article>
 <article class="card c-ai" id="2027-01-01-ai-systems-produce-a-complete-lean-proof-bounding-four-term-prog">
   <span class="avatar" aria-hidden="true">∃</span>
   <div class="card-main">
@@ -249,15 +258,6 @@
     <p class="card-text"><a class="inl" href="https://github.com/ANRGUSC/stateright-tl" rel="noopener">Stateright-TL</a> adds LTL (linear temporal logic), CTL and CTL* checking under fairness to Stateright, a Rust actor library with an embedded model checker; the LTL kernel is translated to Lean with Charon and <a class="inl" href="https://github.com/AeneasVerif/aeneas" rel="noopener">Aeneas</a>. Lasso, a model checker verified in Lean, can cross-check results, and the largest Malachite consensus run explored 1,732,712 states.</p>
     <figure class="media media-paper"><img src="./assets/img/af863fbaf37d9cb0-480.webp" srcset="./assets/img/af863fbaf37d9cb0-480.webp 480w, ./assets/img/af863fbaf37d9cb0-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 632px" width="640" height="829" alt="" loading="lazy" decoding="async"><figcaption class="credit">Image: paperswithlean.com</figcaption></figure>
     <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://paperswithlean.com/paper/2612.47874.html" rel="noopener">paperswithlean.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/ANRGUSC/stateright-tl" rel="noopener">ANRGUSC/stateright-tl</a></p>
-  </div>
-</article>
-<article class="card c-ai" id="2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat">
-  <span class="avatar" aria-hidden="true">∃</span>
-  <div class="card-main">
-    <p class="card-head"><a class="topic" href="./section/ai/">AI and formalization</a><span class="sep" aria-hidden="true">·</span><time datetime="2026-12-30">Dec 30, 2026</time><button class="copy" type="button" hidden data-link="./2026-12-30/#2026-12-30-peking-university-s-ai-for-math-team-releases-reaslib-and-reasat" aria-label="Copy link to this item"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg></button></p>
-    <h2 class="card-title">Peking University's AI for Math team releases ReasLib and ReasAtlas</h2>
-    <p class="card-text"><a class="inl" href="https://github.com/optpku/ReasLib" rel="noopener">ReasLib</a>, a shared mathematical library with over 8.2 million lines of Lean code, integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects. <a class="inl" href="https://atlas.reaslab.io/" rel="noopener">ReasAtlas</a>, a knowledge graph connecting mathematical literature with Lean formalizations, has over 1.4 million searchable entries, supports natural language search, and provides an API for AI agents.</p>
-    <p class="proof" title="The public sources this item was checked against"><span class="turnstile" aria-hidden="true">⊢</span><span class="sr-only">Checked against: </span><a href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project-announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/with/657109434" rel="noopener">leanprover.zulipchat.com</a><span class="dot" aria-hidden="true">·</span><a href="https://github.com/optpku/ReasLib" rel="noopener">optpku/ReasLib</a><span class="dot" aria-hidden="true">·</span><a href="https://atlas.reaslab.io/" rel="noopener">atlas.reaslab.io</a></p>
   </div>
 </article>
 </div>

@@ -6,6 +6,19 @@
  "description": "News about Lean, the theorem prover and programming language.",
  "items": [
   {
+   "id": "https://leanweekly.news/2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode",
+   "url": "https://leanweekly.news/2027-01-02/#2027-01-02-sebastian-graf-replaces-lean-s-tree-interpreter-with-a-bytecode",
+   "title": "Sebastian Graf replaces Lean's tree interpreter with a bytecode interpreter",
+   "content_html": "<p>The new interpreter, written in Lean, cuts wall time on the 12 benchmark programs run with <code>lean --run</code> to 29% of its previous value (geometric mean), and calls between bytecode functions do not grow the native stack. The <a class=\"inl\" href=\"https://github.com/leanprover/lean4/pull/17388\" rel=\"noopener\">merged pull request</a> is marked as generated with Claude Code.</p><p>Sources: <a href=\"https://github.com/leanprover/lean4/pull/17388\">lean4#17388</a></p>",
+   "date_published": "2027-01-02T12:00:00Z",
+   "tags": [
+    "Lean core",
+    "compiler",
+    "interpreter",
+    "performance"
+   ]
+  },
+  {
    "id": "https://leanweekly.news/2027-01-01/#2027-01-01-ai-systems-produce-a-complete-lean-proof-bounding-four-term-prog",
    "url": "https://leanweekly.news/2027-01-01/#2027-01-01-ai-systems-produce-a-complete-lean-proof-bounding-four-term-prog",
    "title": "AI systems produce a complete Lean proof bounding four-term progression-free sets",
@@ -640,19 +653,6 @@
     "hardware",
     "floating-point",
     "aristotle"
-   ]
-  },
-  {
-   "id": "https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding",
-   "url": "https://leanweekly.news/2026-12-29/#2026-12-29-archlean-uses-lean-4-to-audit-44-open-source-simulators-finding",
-   "title": "ArchLean uses Lean 4 to audit 44 open-source simulators, finding 23 bugs",
-   "content_html": "<p>Zekai Chen and coauthors built <a class=\"inl\" href=\"https://arxiv.org/abs/2612.44098\" rel=\"noopener\">ArchLean</a> for pre-RTL computer architecture simulation and auditing; <a class=\"inl\" href=\"https://paperswithlean.com/paper/2612.44098.html\" rel=\"noopener\">its kernel</a> (6,438 lines, no <a class=\"inl\" href=\"https://github.com/leanprover-community/mathlib4\" rel=\"noopener\">Mathlib</a> dependency, no sorry, no custom axioms) derives contention and quota primitives and a timing algebra from two postulates. In 192 agentic co-design rounds across four LLM families, ArchLean cut final violations from 56.3% to 0%.</p><p>Sources: <a href=\"https://arxiv.org/abs/2612.44098\">arXiv:2612.44098</a>, <a href=\"https://paperswithlean.com/paper/2612.44098.html\">paperswithlean.com</a></p>",
-   "date_published": "2026-12-28T12:00:00Z",
-   "tags": [
-    "Verification",
-    "computer architecture",
-    "simulation",
-    "llm agents"
    ]
   }
  ]
